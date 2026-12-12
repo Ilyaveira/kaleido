@@ -330,5 +330,881 @@
         }
       ]
     }
+  },
+  {
+    "id": "dp-essencerie",
+    "format": "devine-pays",
+    "categorie": "societe",
+    "sousCategorie": "Langue française",
+    "difficulte": 2,
+    "consigne": "Dans quel pays francophone appelle-t-on couramment une station-service une « essencerie » ?",
+    "extrait": "« Essencerie » : station-service",
+    "choix": [
+      "Belgique",
+      "Sénégal",
+      "Suisse",
+      "Québec (Canada)"
+    ],
+    "bonneReponse": 1,
+    "explication": "« Essencerie » est un mot courant du français du Sénégal pour désigner la station-service. Il est formé sur le mot français « essence ». L'Office québécois de la langue française le signale plus largement comme un terme employé surtout en Afrique francophone. Au Québec, les termes recommandés sont « poste d'essence » et « station d'essence ».",
+    "regards": [
+      {
+        "pays": "Sénégal",
+        "code": "SN",
+        "recit": "Les lexiques du français parlé au Sénégal rangent « essencerie » parmi les mots usuels, avec le sens de « station-service ».",
+        "sources": [
+          {
+            "titre": "Lexique du français parlé au Sénégal (titre descriptif)",
+            "editeur": "Le Petit Journal (Dakar)",
+            "url": "https://lepetitjournal.com/dakar/comprendre-le-senegal/langage-les-tresors-du-sene-francais-155107",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Lexique sénégalais, wolof, diola (titre descriptif)",
+            "editeur": "Au Sénégal",
+            "url": "https://www.au-senegal.com/lexique-senegalais-wolof-diola,054.html?debut_comments=-1",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Québec (Canada)",
+        "code": "CA",
+        "recit": "Le Grand dictionnaire terminologique de l'OQLF recommande « poste d'essence » ou « station d'essence », et mentionne « essencerie » comme un terme employé surtout en Afrique francophone.",
+        "sources": [
+          {
+            "titre": "poste d'essence",
+            "editeur": "Office québécois de la langue française",
+            "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/1199712/poste-dessence",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-huitante",
+    "format": "qcm",
+    "categorie": "societe",
+    "sousCategorie": "Langue française",
+    "difficulte": 2,
+    "question": "En Belgique et en Suisse romande, on dit « septante » pour 70 et « nonante » pour 90. Où dit-on aussi « huitante » pour 80 ?",
+    "choix": [
+      "En Wallonie et à Bruxelles",
+      "Dans les cantons de Vaud, du Valais et de Fribourg",
+      "Au Québec",
+      "À Genève et à Neuchâtel"
+    ],
+    "bonneReponse": 1,
+    "explication": "« Huitante » s'emploie dans les cantons de Vaud, du Valais et de Fribourg. Genève, Neuchâtel et le Jura disent « quatre-vingts », comme la Belgique et la France. Selon l'Académie française, septante, octante et nonante sont en usage en Belgique et en Suisse, mais « octante » y a été remplacé par « quatre-vingts » et, en Suisse, par « huitante ».",
+    "ailleurs": [
+      {
+        "pays": "Belgique",
+        "code": "BE",
+        "recit": "Le français de Belgique dit « septante » et « nonante », mais garde « quatre-vingts » pour 80.",
+        "sources": [
+          {
+            "titre": "Questions de langue",
+            "editeur": "Académie française",
+            "url": "https://dictionnaire-academie.fr/article/QDL078",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Belgian French",
+            "editeur": "Wikipédia (en)",
+            "url": "https://wikipedia.com/wiki/Belgian_French",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Suisse",
+        "code": "CH",
+        "recit": "En Suisse romande, l'usage varie selon les cantons : « huitante » à Vaud, en Valais et à Fribourg, « quatre-vingts » à Genève, à Neuchâtel et dans le Jura. Une enquête de l'université de Lausanne étudie le choix entre « huitante » et « quatre-vingts ».",
+        "sources": [
+          {
+            "titre": "Enquête sur « huitante » et « quatre-vingts » (titre descriptif)",
+            "editeur": "Université de Lausanne (Serval)",
+            "url": "https://serval.unil.ch/resource/serval:BIB_B331DD1F2F5A.P001/REF",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Swiss French",
+            "editeur": "Wikipédia (en)",
+            "url": "https://Www.wikipedia.org/wiki/Swiss-French",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Questions de langue",
+        "editeur": "Académie française",
+        "url": "https://dictionnaire-academie.fr/article/QDL078",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-courriel-quebec",
+    "format": "vrai-faux-selon",
+    "categorie": "societe",
+    "sousCategorie": "Langue française",
+    "difficulte": 2,
+    "affirmation": "« Courriel » est un mot créé en France pour remplacer l'anglais « e-mail ».",
+    "enFrance": "En France, « courriel » est le terme officiellement recommandé depuis 2003 à la place de « e-mail ».",
+    "verdict": "faux",
+    "explication": "Le mot vient du Québec. L'Académie française le présente comme « d'origine québécoise ». Au Québec, il a fait l'objet d'un avis d'officialisation publié à la Gazette officielle en 1998. La France ne l'a recommandé officiellement qu'en 2003 (liste de vocabulaire du 20 juin 2003).",
+    "regards": [
+      {
+        "pays": "Québec (Canada)",
+        "code": "CA",
+        "recit": "Selon l'Office québécois de la langue française, « courriel » a fait l'objet d'un avis d'officialisation publié à la Gazette officielle du Québec en 1998.",
+        "sources": [
+          {
+            "titre": "Fiche « courriel », Grand dictionnaire terminologique (titre descriptif)",
+            "editeur": "Office québécois de la langue française",
+            "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8353974/courriel",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Questions de langue",
+            "editeur": "Académie française",
+            "url": "https://dictionnaire-academie.fr/article/QDL026",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "La liste de vocabulaire du courrier électronique du 20 juin 2003, reprise au Bulletin officiel de l'Éducation nationale, retient « courriel ». L'OQLF note que le terme est recommandé en France par la Commission d'enrichissement de la langue française depuis 2003.",
+        "sources": [
+          {
+            "titre": "Vocabulaire du courrier électronique, liste du 20-6-2003 (titre descriptif)",
+            "editeur": "Bulletin officiel de l'Éducation nationale",
+            "url": "https://www.education.gouv.fr/bo/2003/31/CTNX0306622X.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Fiche « courriel », Grand dictionnaire terminologique (titre descriptif)",
+            "editeur": "Office québécois de la langue française",
+            "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8353974/courriel",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-calendrier-gregorien",
+    "format": "qui-dit-quoi",
+    "categorie": "societe",
+    "sousCategorie": "Vie quotidienne",
+    "difficulte": 3,
+    "question": "Le calendrier grégorien date de 1582, mais beaucoup de pays l'ont adopté bien plus tard. En quelle année chacun de ces pays l'a-t-il adopté pour l'usage civil ?",
+    "regards": [
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "reponse": "1752",
+        "recit": "Une loi de 1750 (Calendar (New Style) Act) fait suivre le mercredi 2 septembre 1752 du jeudi 14 septembre 1752.",
+        "sources": [
+          {
+            "titre": "Calendar (New Style) Act 1750, section 1 (titre descriptif)",
+            "editeur": "legislation.gov.uk",
+            "url": "https://www.legislation.gov.uk/apgb/Geo2/24/23/section/1.",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Gregorian Calendar Adopted in England",
+            "editeur": "History Today",
+            "url": "https://www.historytoday.com/node/53213",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "reponse": "1873",
+        "recit": "Annoncé par le gouvernement de Meiji en 1872, le passage au calendrier grégorien prend effet le 1er janvier 1873, l'an 6 de l'ère Meiji. Les sources divergent sur le dernier jour de l'ancien calendrier (2 ou 3 décembre 1872).",
+        "sources": [
+          {
+            "titre": "Histoire du calendrier au Japon (titre descriptif)",
+            "editeur": "Bibliothèque nationale de la Diète",
+            "url": "https://www.ndl.go.jp/koyomi/e/history/calendar.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Japan Glances : le calendrier japonais (titre descriptif)",
+            "editeur": "Nippon.com",
+            "url": "https://www.nippon.com/en/japan-glances/jg00122/the-japanese-calendar.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "reponse": "1918",
+        "recit": "Un décret du Conseil des commissaires du peuple supprime les dates du 1er au 13 février 1918 (ancien style) : le calendrier grégorien entre en vigueur le 14 février 1918.",
+        "sources": [
+          {
+            "titre": "The decree on adoption of the Gregorian calendar approved",
+            "editeur": "Bibliothèque présidentielle Boris-Eltsine",
+            "url": "https://prlib.ru/en/node/619010",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Introduction of a New Calendar",
+            "editeur": "Seventeen Moments in Soviet History (Michigan State University)",
+            "url": "https://soviethistory.msu.edu/1917/new-letters-and-dates/new-letters-and-dates-texts/introduction-of-a-new-calendar/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Grèce",
+        "code": "GR",
+        "reponse": "1923",
+        "recit": "L'État grec passe au calendrier grégorien en 1923 : le 16 février devient le 1er mars selon CNN Greece ; To Vima écrit qu'on s'endormit le 15 février pour se réveiller le 1er mars. L'Église de Grèce adopte à part, en 1924, le calendrier julien révisé.",
+        "sources": [
+          {
+            "titre": "Σαν σήμερα: Η 1η Μαρτίου στην Ιστορία - Η μέρα που κάποτε ήταν 16 Φεβρουαρίου",
+            "editeur": "CNN Greece",
+            "url": "https://www.cnn.gr/focus/gallery/303303/san-simera-h-1i-martioy-stin-istoria-h-mera-poy-kapote-itan-16-fevroyarioy",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Le changement de calendrier de 1923 (titre descriptif)",
+            "editeur": "To Vima",
+            "url": "https://www.tovima.gr/2026/02/15/istoriko-arxeio/allagimerologiou/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "List of adoption dates of the Gregorian calendar by country",
+            "editeur": "Wikipédia (en)",
+            "url": "https://Www.Wikipedia.org/wiki/List_of_adoption_dates_of_the_Gregorian_calendar_by_country",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Les dates d'adoption civile sont fixées par des textes officiels (loi britannique de 1750, décret soviétique de 1918, etc.). Pour la Grèce, les sources divergent seulement sur le jour exact supprimé (15 ou 16 février 1923).",
+      "sources": [
+        {
+          "titre": "List of adoption dates of the Gregorian calendar by country",
+          "editeur": "Wikipédia (en)",
+          "url": "https://Www.Wikipedia.org/wiki/List_of_adoption_dates_of_the_Gregorian_calendar_by_country",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Adoption du calendrier grégorien par pays (titre descriptif)",
+          "editeur": "WebExhibits",
+          "url": "https://webexhibits.org/calendars/year-countries.html",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qcm-chiffre-quatre",
+    "format": "qcm",
+    "categorie": "societe",
+    "sousCategorie": "Symboles et codes",
+    "difficulte": 1,
+    "question": "En Chine et au Japon, quel chiffre est souvent évité (numéros d'étage, de chambre…) parce qu'il se prononce presque comme le mot « mort » ?",
+    "choix": [
+      "Le 2",
+      "Le 4",
+      "Le 6",
+      "Le 8"
+    ],
+    "bonneReponse": 1,
+    "explication": "En mandarin, « quatre » (四, sì) ressemble à « mort » (死, sǐ) ; en japonais, les deux se disent « shi ». Cette crainte, appelée tétraphobie, conduit certains immeubles à sauter les étages contenant un 4. Une étude publiée dans le BMJ en 2001 (David Phillips et al.) a même avancé un pic de décès cardiaques le 4 du mois chez des Américains d'origine chinoise et japonaise ; ce résultat a été contesté par la suite.",
+    "ailleurs": [
+      {
+        "pays": "Hong Kong",
+        "code": "HK",
+        "recit": "Certains immeubles résidentiels n'ont pas d'étages numérotés de 40 à 49 : le 50e étage suit directement le 39e.",
+        "sources": [
+          {
+            "titre": "Tetraphobia",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Tetraphobia",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Le 4 se lit « shi », comme le mot « mort ». Le nombre 49 est jugé particulièrement néfaste, car sa lecture évoque une expression signifiant « souffrir jusqu'à la mort ».",
+        "sources": [
+          {
+            "titre": "La superstition du chiffre quatre au Japon (titre descriptif)",
+            "editeur": "Tofugu",
+            "url": "https://www.tofugu.com/japan/number-four-superstition/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Tetraphobia",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Tetraphobia",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Number four kills again… or does it? (titre descriptif)",
+        "editeur": "Office for Science and Society, université McGill",
+        "url": "https://www.mcgill.ca/oss/article/general-science/number-four-kills-again-or-does-it",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Applied Quadrophobia",
+        "editeur": "Language Log (université de Pennsylvanie)",
+        "url": "https://languagelog.ldc.upenn.edu/nll/?p=35392",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Baskerville effect",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Baskerville_effect",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-reyes-magos",
+    "format": "qcm",
+    "categorie": "societe",
+    "sousCategorie": "Fêtes, traditions et religions",
+    "difficulte": 1,
+    "question": "En Espagne, qui apporte traditionnellement les cadeaux aux enfants dans la nuit du 5 au 6 janvier ?",
+    "choix": [
+      "Le père Noël (Papá Noel)",
+      "Les Rois mages",
+      "Saint Nicolas",
+      "Le petit Jésus"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les enfants écrivent aux Rois mages (los Reyes Magos) pour leur demander des cadeaux. Le soir du 5 janvier, des défilés, les cabalgatas, traversent villes et villages : les Rois y lancent des bonbons à la foule. La nuit venue, les enfants laissent leurs chaussures à la fenêtre ou au pied du sapin. Selon la tradition, les enfants sages reçoivent des cadeaux, les autres du charbon. Le 6 janvier, on ouvre les cadeaux et on mange le roscón.",
+    "ailleurs": [
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "La Befana, une vieille femme sur un balai, passe dans la nuit du 5 au 6 janvier (Épiphanie). Elle remplit de friandises les chaussettes des enfants sages et laisse du charbon aux autres.",
+        "sources": [
+          {
+            "titre": "Storia ed eventi per la Befana (titre descriptif)",
+            "editeur": "Italia.it (portail officiel du tourisme italien)",
+            "url": "https://www.italia.it/it/italia/cosa-fare/storia-ed-eventi-per-la-befana",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La Befana tra mito e antiche leggende (e c'entra anche Gesù)",
+            "editeur": "Avvenire",
+            "url": "https://www.avvenire.it/attualita/pagine/la-befana-vecchina-che-disse-no-ai-magi",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Day of the Three Kings in Spain: dates, parades and traditions",
+        "editeur": "Idealista",
+        "url": "https://www.idealista.com/en/news/lifestyle-in-spain/2025/12/01/874619-day-of-the-three-kings-in-spain-dates-parades-and-traditions",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Día de los Reyes Magos en España: significado, historia y tradiciones del 6 de enero",
+        "editeur": "Vistazo",
+        "url": "https://www.vistazo.com/amp/estilo-de-vida/tendencias/2025-01-06-dia-de-reyes-magos-espana-navidad-tradicion-historia-roscon-LF10625970",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Les moments les plus marquants des cabalgatas de Reyes en Espagne (titre descriptif)",
+        "editeur": "Euronews (espagnol)",
+        "url": "https://es.euronews.com/2026/01/05/7-momentos-mas-iconicos-cabalgatas-reyes-espana",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-joulupukki",
+    "format": "devine-pays",
+    "categorie": "societe",
+    "sousCategorie": "Fêtes, traditions et religions",
+    "difficulte": 2,
+    "consigne": "Dans quel pays le père Noël porte-t-il ce nom ?",
+    "extrait": "« Le bouc de Noël »",
+    "original": "Joulupukki",
+    "choix": [
+      "Islande",
+      "Finlande",
+      "Hongrie",
+      "Lituanie"
+    ],
+    "bonneReponse": 1,
+    "explication": "En finnois, joulu signifie « Noël » et pukki « bouc ». Le personnage est souvent rattaché à d'anciennes coutumes nordiques de personnages costumés en bouc. Selon la tradition finlandaise, le père Noël habite le Korvatunturi, en Laponie finlandaise, et tient bureau à Rovaniemi.",
+    "regards": [
+      {
+        "pays": "Finlande",
+        "code": "FI",
+        "recit": "Le portail officiel finland.fi affirme que le père Noël vient de Finlande : sa maison d'origine est sur le Korvatunturi, une colline de Laponie, et son bureau à Rovaniemi.",
+        "sources": [
+          {
+            "titre": "Yes, Santa Claus is from Finland: Ten top facts about Father Christmas",
+            "editeur": "finland.fi (ministère des Affaires étrangères de Finlande)",
+            "url": "https://finland.fi/?p=113931",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Joulupukki",
+            "editeur": "Wikipédia (en)",
+            "url": "https://EN.wikipedia.com/wiki/Joulupukki",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-dagen-h",
+    "format": "qcm",
+    "categorie": "societe",
+    "sousCategorie": "Transports",
+    "difficulte": 2,
+    "question": "En quelle année la Suède est-elle passée de la circulation à gauche à la circulation à droite ?",
+    "choix": [
+      "1919",
+      "1945",
+      "1967",
+      "1985"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le changement a eu lieu le dimanche 3 septembre 1967 à 5 heures du matin : c'est le « Dagen H » (jour H, pour högertrafik, « circulation à droite »). Lors d'un référendum consultatif le 16 octobre 1955, les Suédois avaient pourtant voté non (environ 80 % selon Sveriges Radio, 82,9 % selon Wikipédia). Le Parlement a décidé le changement en 1963.",
+    "ailleurs": [
+      {
+        "pays": "Suède",
+        "code": "SE",
+        "recit": "Les médias publics suédois ont célébré en 2017 les 50 ans de la « högertrafikomläggningen » (le passage à la circulation à droite).",
+        "sources": [
+          {
+            "titre": "Högertrafikomläggningen 50 år (titre descriptif)",
+            "editeur": "Sveriges Radio",
+            "url": "https://sverigesradio.se/artikel/6765227",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "50 ans depuis que la Suède roule à droite (titre descriptif)",
+            "editeur": "SVT",
+            "url": "https://www.svt.se/nyheter/lokalt/varmland/50-ar-sedan-sverige-fick-hogertrafik",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Dagen H",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Dagen_H",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Samoa",
+        "code": "WS",
+        "recit": "Les Samoa ont fait le chemin inverse : en vertu du Road Transport Reform Act 2008, elles passent à la circulation à gauche le lundi 7 septembre 2009 à 6 heures.",
+        "sources": [
+          {
+            "titre": "Road Transport Reform Act 2008 (titre descriptif)",
+            "editeur": "PacLII",
+            "url": "https://paclii.org/ws/legis/consol_act_2009/rtra2008256",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Samoa becomes left-hand drive country (titre descriptif)",
+            "editeur": "RNZ",
+            "url": "https://www.rnz.co.nz/international/pacific-news/185930/samoa-becomes-left-hand-drive-country",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Samoa set to switch road lanes",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2009/9/7/samoa-set-to-switch-road-lanes",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-fete-des-meres",
+    "format": "qui-dit-quoi",
+    "categorie": "societe",
+    "sousCategorie": "Fêtes, traditions et religions",
+    "difficulte": 2,
+    "question": "La fête des mères ne tombe pas le même jour partout. Quand la célèbre-t-on dans chacun de ces pays ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Dernier dimanche de mai",
+        "recit": "Fixée par une loi de 1950, la fête des mères a lieu le dernier dimanche de mai ; si ce jour est celui de la Pentecôte, elle est reportée au premier dimanche de juin. Certaines sources parlent du « quatrième dimanche de mai ».",
+        "sources": [
+          {
+            "titre": "Loi de 1950, Pentecôte : pourquoi la fête des mères est-elle célébrée en juin cette année ? (titre descriptif)",
+            "editeur": "Europe 1",
+            "url": "https://www.europe1.fr/societe/loi-de-1950-pentecote-pourquoi-la-fete-des-meres-est-elle-celebree-en-juin-cette-annee-4186609",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Travail dominical et fête des mères (titre descriptif)",
+            "editeur": "WebLex",
+            "url": "https://www.weblex.fr/weblex-actualite/travail-dominical-fete-des-meres",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "reponse": "4e dimanche du Carême",
+        "recit": "Mothering Sunday tombe le quatrième dimanche du Carême. À l'origine, on retournait ce jour-là à son « église mère » ; la coutume d'honorer sa propre mère s'est développée ensuite dans l'Église d'Angleterre.",
+        "sources": [
+          {
+            "titre": "Mothering Sunday and the Mother Church",
+            "editeur": "Diocèse anglican de Coventry",
+            "url": "https://coventry.anglican.org/news/mothering-sunday-and-the-mother-church.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "How a break in fasting evolved into a celebration of motherhood (titre descriptif)",
+            "editeur": "The Open University",
+            "url": "https://fass.open.ac.uk/religious-studies/news/how-break-fasting-evolved-celebration",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "2e dimanche de mai",
+        "recit": "Le 9 mai 1914, la proclamation 1268 du président Woodrow Wilson fait du deuxième dimanche de mai le Mother's Day, après une résolution du Congrès.",
+        "sources": [
+          {
+            "titre": "Proclamation 1268—Mother's Day, 1914 (titre descriptif)",
+            "editeur": "The American Presidency Project (UC Santa Barbara)",
+            "url": "https://www.presidency.ucsb.edu/documents/proclamation-1268-mothers-day-1914",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Mexique",
+        "code": "MX",
+        "reponse": "10 mai",
+        "recit": "Le 10 mai a été proposé en avril 1922 par Rafael Alducín, fondateur du quotidien Excélsior, avec l'appui du ministre de l'Éducation José Vasconcelos.",
+        "sources": [
+          {
+            "titre": "Día de las Madres: 100 años de legado del fundador de Excélsior",
+            "editeur": "Excélsior",
+            "url": "https://www.excelsior.com.mx/nacional/dia-de-las-madres-100-anos-legado-alducin-fundador-excelsior/1514313",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Día de las madres: una invención capitalista",
+            "editeur": "Gaceta UNAM",
+            "url": "https://www.gaceta.unam.mx/dia-de-las-madres-una-invencion-capitalista/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Thaïlande",
+        "code": "TH",
+        "reponse": "12 août",
+        "recit": "Depuis 1976, la fête nationale des mères a lieu le 12 août, jour anniversaire de la reine Sirikit, née le 12 août 1932.",
+        "sources": [
+          {
+            "titre": "National Mother's Day, 12 August, in Honor of Her Majesty Queen Sirikit The Queen Mother",
+            "editeur": "Département des relations publiques du gouvernement thaïlandais",
+            "url": "https://thailand.prd.go.th/en/content/category/detail/id/44/iid/530989",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Ces dates sont fixées par des textes officiels (loi française de 1950, proclamation américaine de 1914, décision thaïlandaise de 1976) ou par une tradition religieuse documentée (Mothering Sunday). Seule nuance : pour la France, certaines sources écrivent « quatrième dimanche » au lieu de « dernier dimanche » de mai.",
+      "sources": [
+        {
+          "titre": "Comparatif : quel jour célèbre-t-on la fête des mères en Europe ? (titre descriptif)",
+          "editeur": "Toute l'Europe",
+          "url": "https://www.touteleurope.eu/societe/comparatif-quel-jour-celebre-t-on-la-fete-des-meres-en-europe/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vf-tgv-premier",
+    "format": "vrai-faux-selon",
+    "categorie": "societe",
+    "sousCategorie": "Transports",
+    "difficulte": 1,
+    "affirmation": "Le TGV a été le premier train à grande vitesse du monde.",
+    "enFrance": "Le TGV, ouvert au public entre Paris et Lyon en septembre 1981, est l'emblème de la grande vitesse ferroviaire en France.",
+    "verdict": "faux",
+    "explication": "Le premier train à grande vitesse est japonais : le Shinkansen du Tōkaidō relie Tokyo à Shin-Ōsaka depuis le 1er octobre 1964, à environ 210 km/h. Le TGV arrive dix-sept ans plus tard : le président Mitterrand inaugure la ligne le 22 septembre 1981, et le service commercial entre Paris et Lyon commence le 27 septembre 1981.",
+    "regards": [
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Le Shinkansen du Tōkaidō (東海道新幹線, Tōkaidō Shinkansen) ouvre le 1er octobre 1964. L'ASME (société américaine des ingénieurs mécaniciens) l'a classé parmi ses monuments historiques de l'ingénierie comme premier système à grande vitesse.",
+        "sources": [
+          {
+            "titre": "#211 Tokaido Shinkansen",
+            "editeur": "ASME",
+            "url": "https://www.asme.org/about-asme/engineering-history/landmarks/211-tokaido-shinkansen",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Shinkansen Turns 50: The History and Future of Japan's High-Speed Train",
+            "editeur": "Nippon.com",
+            "url": "https://www.nippon.com/en/features/h00078/the-shinkansen-turns-50-the-history-and-future-of-japan%E2%80%99s-high-speed-train.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Milestones:Tokaido Shinkansen (Bullet Train), 1964",
+            "editeur": "IEEE / Engineering and Technology History Wiki",
+            "url": "https://www.ethw.org/Milestones:Tokaido_Shinkansen_(Bullet_Train),_1964",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le TGV Paris-Lyon est inauguré le 22 septembre 1981 et ouvert au public le 27 septembre 1981. SNCF Voyageurs a fêté en 2026 les 45 ans de la grande vitesse en France.",
+        "sources": [
+          {
+            "titre": "Mise en service du T.G.V. (titre descriptif)",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/mise-en-service-du-t-g-v/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "22 septembre 1981 (titre descriptif)",
+            "editeur": "Hérodote",
+            "url": "https://www.herodote.net/22_septembre_1981-evenement-19810922.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "45 ans de grande vitesse et toujours une vitesse d'avance",
+            "editeur": "SNCF Voyageurs",
+            "url": "https://www.sncf-voyageurs.com/fr/voyagez-avec-nous/en-france/actualites/45-ans-de-grande-vitesse-et-toujours-une-vitesse-davance/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-semaine-lundi",
+    "format": "vrai-faux-selon",
+    "categorie": "societe",
+    "sousCategorie": "Vie quotidienne",
+    "difficulte": 1,
+    "affirmation": "Partout dans le monde, la semaine commence le lundi.",
+    "enFrance": "En France, calendriers et agendas font commencer la semaine le lundi, comme la norme internationale ISO 8601.",
+    "verdict": "faux",
+    "explication": "La norme ISO 8601 fait du lundi le jour 1 de la semaine et du dimanche le jour 7. Mais aux États-Unis, au Canada ou en Australie, les calendriers commencent la semaine le dimanche. Et la tradition chrétienne compte elle aussi à partir du dimanche : en portugais, le lundi se dit segunda-feira, « deuxième jour ».",
+    "regards": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Les calendriers américains placent le dimanche en premier, comme ceux du Canada, de l'Australie et de la Nouvelle-Zélande.",
+        "sources": [
+          {
+            "titre": "First day of the week (titre descriptif)",
+            "editeur": "timeanddate.com",
+            "url": "https://www.timeanddate.com/calendar/days/first-day-of-the-week.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "ISO week date",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/ISO_week_date",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Portugal et Brésil",
+        "recit": "Le portugais numérote les jours ouvrables à partir du dimanche (domingo, « jour du Seigneur ») : feria secunda a donné segunda-feira (lundi), feria tertia terça-feira (mardi), et ainsi de suite. Martin de Braga (VIe siècle) combattit les noms païens des jours, mais lui attribuer la création de ces noms est, selon le Correio Braziliense, une simplification.",
+        "sources": [
+          {
+            "titre": "De onde vem o « feira » dos dias da semana (titre descriptif)",
+            "editeur": "Correio Braziliense",
+            "url": "https://www.correiobraziliense.com.br/cbradar/de-onde-vem-o-feira-dos-dias-da-semana-e-por-que-o-brasil-manteve-essa-tradicao-ao-longo-dos-anos/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Abordagem histórica dos nomes dos dias da semana (titre descriptif)",
+            "editeur": "Université Masaryk",
+            "url": "https://is.muni.cz/el/phil/jaro2016/POIIA101/um/abordagem_historia_dos_nomes_dos_dias_da_semana.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "What is ISO 8601? (titre descriptif)",
+        "editeur": "timeanddate.com",
+        "url": "https://www.timeanddate.com/calendar/what-is-iso-8601.html",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-comite-prenoms",
+    "format": "devine-pays",
+    "categorie": "societe",
+    "sousCategorie": "Prénoms",
+    "difficulte": 2,
+    "consigne": "Dans quel pays ce comité officiel doit-il approuver tout prénom qui ne figure pas déjà sur la liste des prénoms autorisés ?",
+    "extrait": "« Comité des noms de personnes »",
+    "original": "Mannanafnanefnd",
+    "choix": [
+      "Royaume-Uni",
+      "Islande",
+      "Irlande",
+      "Canada"
+    ],
+    "bonneReponse": 1,
+    "explication": "En Islande, un prénom absent du registre officiel (Mannanafnaskrá) doit être soumis au comité, qui juge notamment sa conformité à la grammaire et à la tradition islandaises. Le cadre actuel repose sur la loi n° 45/1996 sur les noms de personnes. Le comité publie régulièrement ses décisions : en mai 2025 encore, il a refusé le prénom « Hel ».",
+    "regards": [
+      {
+        "pays": "Islande",
+        "code": "IS",
+        "recit": "La presse islandaise rend compte des décisions du comité, qui accepte ou refuse chaque année de nouveaux prénoms.",
+        "sources": [
+          {
+            "titre": "You are not allowed to christen your child Adriana or Pollux in Iceland",
+            "editeur": "Iceland Monitor (Morgunblaðið)",
+            "url": "https://icelandmonitor.mbl.is/news/news/2016/05/13/you_are_not_allowed_to_christen_your_child_adriana_/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Icelandic Naming Committee disapproves of Hel (titre descriptif)",
+            "editeur": "The Reykjavík Grapevine",
+            "url": "https://grapevine.is/news/2025/05/13/icelandic-naming-committee-disapproves-of-hell/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Icelandic Naming Committee",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Icelandic_Naming_Committee",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Depuis la loi du 8 janvier 1993, les parents choisissent librement le prénom. L'officier d'état civil ne peut pas le refuser ; s'il le juge contraire à l'intérêt de l'enfant, il saisit le procureur, qui peut saisir le juge aux affaires familiales.",
+        "sources": [
+          {
+            "titre": "Choix du prénom de l'enfant",
+            "editeur": "Service-public.fr",
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F882?lang=fr",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Choix du prénom de l'enfant (titre descriptif)",
+            "editeur": "Justice.fr",
+            "url": "https://www.justice.fr/fiche/choix-prenom-enfant",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
   }
 ]

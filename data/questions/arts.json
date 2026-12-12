@@ -878,5 +878,357 @@
         "verification": "extrait"
       }
     ]
+  },
+  {
+    "id": "qcm-averroes-ibn-rushd",
+    "format": "qcm",
+    "categorie": "arts",
+    "sousCategorie": "Philosophie",
+    "difficulte": 2,
+    "question": "Sous quel nom l'Europe latine a-t-elle connu le philosophe Ibn Rushd, né à Cordoue en 1126 ?",
+    "choix": [
+      "Avicenne",
+      "Averroès",
+      "Avempace",
+      "Algazel"
+    ],
+    "bonneReponse": 1,
+    "explication": "Abū l-Walīd Muḥammad ibn Rušd devient « Averroès » quand ses œuvres sont traduites en latin. Selon l'explication la plus courante, la forme latine vient de la prononciation espagnole du nom arabe, où « Ibn » devient « Aben » ou « Aven ». Ses commentaires d'Aristote lui valent en Europe le surnom de « Commentateur ». Il meurt à Marrakech en 1198. Avicenne est Ibn Sina ; Avempace est Ibn Bajja.",
+    "ailleurs": [
+      {
+        "pays": "Monde arabe",
+        "recit": "Dans le monde arabe, il reste Ibn Rushd (« Ibn Rochd » en transcription française). Middle East Eye le présente comme un « pont » entre la philosophie islamique et la philosophie occidentale.",
+        "sources": [
+          {
+            "titre": "Ibn Rochd/Averroès, pont entre philosophies islamique et occidentale (titre descriptif)",
+            "editeur": "Middle East Eye (édition française)",
+            "url": "https://www.middleeasteye.net/fr/actu-et-enquetes/ibn-rochd-averroes-pont-philosophies-islamique-occidentale-histoire",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Les encyclopédies françaises le classent sous son nom latin : l'Encyclopædia Universalis titre « Averroès, arabe Ibn Rushd (1126-1198) ». Le Larousse rappelle qu'Averroès est son nom latin.",
+        "sources": [
+          {
+            "titre": "AVERROÈS, arabe IBN RUSHD (1126-1198)",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/averroes/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Averroïsme (titre descriptif)",
+            "editeur": "Larousse, dictionnaire de la philosophie",
+            "url": "https://www.larousse.fr/encyclopedie/philosophie/averro%C3%AFsme/191278",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Ibn Rushd [Averroes]",
+        "editeur": "Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/archives/Win2023/entries/ibn-rushd/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Averroes (notice encyclopédique, titre descriptif)",
+        "editeur": "Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/averroes-0",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Averroes",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.com/wiki/Averoes",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-avicenne-noms",
+    "format": "qui-dit-quoi",
+    "categorie": "arts",
+    "sousCategorie": "Philosophie",
+    "difficulte": 2,
+    "question": "Sous quel nom chaque pays honore-t-il le philosophe et médecin Ibn Sina ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Avicenne",
+        "recit": "En français, on emploie le nom latin hérité des traductions médiévales, comme pour Averroès (Ibn Rushd) ou Avempace (Ibn Bajja). L'Encyclopædia Universalis écrit « Avicenne (Ibn Sīnā) ».",
+        "sources": [
+          {
+            "titre": "AVERROÈS, arabe IBN RUSHD (1126-1198)",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/averroes/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article sur les noms latinisés des philosophes arabes (titre descriptif)",
+            "editeur": "Lexicon Philosophicum (CNR, Italie)",
+            "url": "https://lexicon.cnr.it/ojs/index.php/LP/article/download/679/523/4073",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Iran",
+        "code": "IR",
+        "reponse": "Bou Ali Sina",
+        "recit": "Son tombeau se trouve à Hamadan, sur la place Avicenne. Le mausolée actuel, reconstruit sous Mohammad Reza Pahlavi, est inauguré en 1954 et classé monument national. Il est appelé « mausolée de Bou Ali Sina ». L'agence iranienne Tasnim le présente comme l'une des principales attractions de Hamadan.",
+        "sources": [
+          {
+            "titre": "The Tomb of Avicenna: One of The Notable Tourist Attractions in Iran's Hamedan",
+            "editeur": "Tasnim News Agency",
+            "url": "https://www.tasnimnews.ir/en/news/2025/03/25/3280819/the-tomb-of-avicenna-one-of-the-notable-tourist-attractions-in-iran-s-hamedan/amp",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "BuAli Sina Mausoleum",
+            "editeur": "Lonely Planet",
+            "url": "https://www.lonelyplanet.com/iran/western-iran/hamadan/attractions/buali-sina-mausoleum/a/poi-sig/1444353/361031",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Avicenna Mausoleum",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Avicenna_Mausoleum",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Ouzbékistan",
+        "code": "UZ",
+        "reponse": "Ibn Sino",
+        "recit": "Le village d'Afshona, près de Boukhara, est présenté comme son lieu de naissance. Un musée commémoratif Abou Ali ibn Sino y a ouvert en 1980, pour le millénaire de sa naissance.",
+        "sources": [
+          {
+            "titre": "Manuscript copies of Ibn Sino works presented to museum in Afshona",
+            "editeur": "UzDaily",
+            "url": "https://www.uzdaily.uz/en/manuscript-copies-of-ibn-sino-works-presented-to-museum-in-afshona/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Abu Ali ibn Sino Memorial Museum near Bukhara",
+            "editeur": "People Travels",
+            "url": "https://people-travels.com/sights/abu-ali-ibn-sino-memorial-museum-near-bukhara",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Legacy of Avicenna: modern medicine and practice (titre descriptif)",
+            "editeur": "UzA, agence nationale d'information d'Ouzbékistan",
+            "url": "https://uza.uz/en/posts/legacy-of-avicenna-modern-medicine-and-practice-23-11-2015_143045",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Tadjikistan",
+        "code": "TJ",
+        "reponse": "Abouali ibni Sino",
+        "recit": "L'université de médecine de Douchanbé porte son nom depuis 1952. Son site le présente comme « le grand fils du peuple tadjik ». En 2026, un décret présidentiel crée un prix international de médecine à son nom.",
+        "sources": [
+          {
+            "titre": "The History of University",
+            "editeur": "Université d'État de médecine du Tadjikistan Avicenne",
+            "url": "https://tajmedun.tj/en/university/history/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Ibni Sino - encyclopedist scientist and great Tajik wise",
+            "editeur": "Université d'État de médecine du Tadjikistan Avicenne",
+            "url": "https://tajmedun.tj/en/news/common/ibni-sino-olimi-ensiklopedist-va-akimi-buzurgi-to-ik/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Commentary on the decree of the President of the Republic of Tajikistan on the international Abuali ibn Sino prize in medicine (titre descriptif)",
+            "editeur": "Khovar, agence nationale d'information du Tadjikistan",
+            "url": "https://eng.khovar.tj/2026/05/commentary-on-the-decree-of-the-president-of-the-republic-of-tajikistan-on-the-international-abuali-ibn-sino-prize-in-medicine/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Les quatre noms désignent la même personne. Le choix dépend de la langue : latin médiéval (Avicenne), persan (Bou Ali Sina), ouzbek (Ibn Sino), tadjik (Abouali ibni Sino). Né près de Boukhara, dans l'actuel Ouzbékistan, et enterré à Hamadan, en Iran, il est revendiqué comme une figure nationale par l'Iran, l'Ouzbékistan et le Tadjikistan.",
+      "sources": [
+        {
+          "titre": "Abu Ali ibn Sino Memorial Museum near Bukhara",
+          "editeur": "People Travels",
+          "url": "https://people-travels.com/sights/abu-ali-ibn-sino-memorial-museum-near-bukhara",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Avicenna Mausoleum",
+          "editeur": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Avicenna_Mausoleum",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Avicenna Tajik State Medical University",
+          "editeur": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Avicenna_Tajik_State_Medical_University",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-nefertiti-partage",
+    "format": "qui-dit-quoi",
+    "categorie": "arts",
+    "sousCategorie": "Peinture, sculpture et architecture",
+    "difficulte": 2,
+    "question": "Le buste de Néfertiti, exposé à Berlin, a-t-il quitté l'Égypte légalement ?",
+    "regards": [
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "reponse": "Oui, par le partage de 1913",
+        "recit": "Les Musées d'État de Berlin rappellent que le buste, trouvé par l'équipe de Ludwig Borchardt à Amarna, a été attribué à la partie allemande lors du partage des trouvailles du 20 janvier 1913. Le procès-verbal a été rédigé à la main par Gustave Lefebvre et contresigné par Borchardt.",
+        "sources": [
+          {
+            "titre": "Der Fund und die Fundteilung",
+            "editeur": "Staatliche Museen zu Berlin",
+            "url": "https://www.smb.museum/museen-einrichtungen/aegyptisches-museum-und-papyrussammlung/sammeln-forschen/bueste-der-nofretete/der-fund-und-die-fundteilung",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Égypte (pétition de Zahi Hawass)",
+        "code": "EG",
+        "reponse": "Non, il est sorti illégalement",
+        "recit": "En septembre 2024, l'archéologue Zahi Hawass, ancien ministre égyptien des Antiquités, lance une pétition pour le retour du buste. Il se dit convaincu qu'il a quitté l'Égypte illégalement en 1913. C'est une initiative personnelle, et non une démarche du gouvernement égyptien.",
+        "sources": [
+          {
+            "titre": "Egyptian archaeologist urges German museum to return Nefertiti's bust",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2024/9/8/egyptian-archaeologist-urges-german-museum-to-return-nefertitis-bust",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Nefertiti bust return Egypt petition Berlin museum (titre descriptif)",
+            "editeur": "NBC News",
+            "url": "https://www.nbcnews.com/news/world/nefertiti-bust-return-egypt-petition-berlin-museum-rcna170171",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Famous “Nefertiti Bust” Belongs in Egypt, Not Germany, Says Petition",
+            "editeur": "Hyperallergic",
+            "url": "https://hyperallergic.com/famous-nefertiti-bust-belongs-in-egypt-not-germany-says-petition",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "debattu",
+      "texte": "Les deux camps s'appuient sur le même partage de 1913. Berlin y voit une acquisition légale et documentée. Les partisans du retour contestent la régularité de ce partage. Le buste a été présenté pour la première fois au public à Berlin en 1924.",
+      "sources": [
+        {
+          "titre": "Der Fund und die Fundteilung",
+          "editeur": "Staatliche Museen zu Berlin",
+          "url": "https://www.smb.museum/museen-einrichtungen/aegyptisches-museum-und-papyrussammlung/sammeln-forschen/bueste-der-nofretete/der-fund-und-die-fundteilung",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "First exhibition of the bust of Nefertiti 100 years ago",
+          "editeur": "Stiftung Preußischer Kulturbesitz",
+          "url": "https://www.preussischer-kulturbesitz.de/en/news-detail/article/2024/03/27/first-exhibition-of-the-bust-of-nefertiti-100-years-ago.html",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Nefertiti Bust",
+          "editeur": "Wikipédia (en)",
+          "url": "https://Www.wikipedia.org/wiki/Nefertiti_Bust",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dp-haskala",
+    "format": "devine-pays",
+    "categorie": "arts",
+    "sousCategorie": "Philosophie",
+    "difficulte": 2,
+    "consigne": "Dans quelle aire culturelle ce mot désigne-t-il le mouvement des Lumières ?",
+    "extrait": "« Haskala » (sagesse, compréhension)",
+    "original": "השכלה (haskala)",
+    "choix": [
+      "Monde arabe",
+      "Grèce",
+      "Communautés juives d'Europe",
+      "Iran"
+    ],
+    "bonneReponse": 2,
+    "explication": "La Haskala, ou « Lumières juives », est un mouvement intellectuel des Juifs d'Europe centrale et orientale, des années 1770 aux années 1880. Ses partisans sont appelés maskilim. Sa figure centrale est le philosophe Moses Mendelssohn, installé à Berlin. Le mot hébreu signifie « sagesse » ou « compréhension », et a pris en hébreu moderne le sens de « lumières ».",
+    "regards": [
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "Le Musée juif de Berlin situe les débuts de la Haskala à Berlin et à Königsberg, à la fin du XVIIIe siècle, comme une branche des Lumières européennes.",
+        "sources": [
+          {
+            "titre": "Page du Musée juif de Berlin sur la Haskala (titre descriptif)",
+            "editeur": "Jüdisches Museum Berlin",
+            "url": "https://www.jmberlin.de/en/node/8839",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Haskalah (Jewish Enlightenment)",
+        "editeur": "Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/haskalah-jewish-enlightenment",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "HASKALAH (lit. \"wisdom\" or \"understanding,\" but used in Neo-Hebrew in the sense of \"enlightenment,\" \"liberalism\")",
+        "editeur": "Jewish Encyclopedia (1906)",
+        "url": "https://www.jewishencyclopedia.com/articles/7318-haskalah.html",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
   }
 ]

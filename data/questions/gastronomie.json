@@ -1247,5 +1247,446 @@
         }
       ]
     }
+  },
+  {
+    "id": "qcm-repas-gastronomique-francais",
+    "format": "qcm",
+    "categorie": "gastronomie",
+    "sousCategorie": "Cuisine française",
+    "difficulte": 1,
+    "question": "En 2010, l'UNESCO inscrit une pratique française sur la Liste représentative du patrimoine culturel immatériel. Laquelle ?",
+    "choix": [
+      "La haute cuisine des chefs étoilés",
+      "Le repas gastronomique des Français",
+      "Les recettes de la cuisine bourgeoise",
+      "Les marchés de plein vent"
+    ],
+    "bonneReponse": 1,
+    "explication": "L'UNESCO n'a inscrit ni une cuisine ni des recettes, mais une pratique sociale : un repas festif qui marque les moments importants de la vie. Il s'ouvre sur un apéritif et se termine par des liqueurs. Entre les deux, au moins quatre plats : une entrée, du poisson et/ou de la viande avec des légumes, du fromage et un dessert. Des « gastronomes » veillent à sa transmission. L'inscription a été décidée à Nairobi, en novembre 2010.",
+    "ailleurs": [
+      {
+        "pays": "Mexique",
+        "code": "MX",
+        "recit": "La même année, en 2010, l'UNESCO inscrit la cuisine traditionnelle mexicaine, sous l'intitulé « le paradigme de Michoacán ». Elle est décrite comme un système culturel complet, des cultures de la milpa aux rituels, fondé sur le maïs, le haricot et le piment.",
+        "sources": [
+          {
+            "titre": "Inscrit en 2010 (5.COM) sur la Liste représentative du patrimoine culturel immatériel de l’humanité",
+            "editeur": "UNESCO",
+            "url": "https://ich.unesco.org/fr/RL/la-cuisine-traditionnelle-mexicaine-culture-communautaire-ancestrale-et-vivante-le-paradigme-de-michoacan-00400",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Decision of the Intergovernmental Committee: 5.COM 6.30",
+            "editeur": "UNESCO",
+            "url": "https://ich.unesco.org/en/decisions/5.COM/6.30",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "En décembre 2013, à Bakou, l'UNESCO inscrit le washoku (和食), « traditional dietary cultures of the Japanese, notably for the celebration of New Year ». Le dossier, porté par le ministère japonais de l'Agriculture, des Forêts et de la Pêche, met en avant un « esprit de respect de la nature ».",
+        "sources": [
+          {
+            "titre": "Washoku, traditional dietary cultures of the Japanese, notably for the celebration of New Year",
+            "editeur": "UNESCO",
+            "url": "https://ich.unesco.org/en/RL/washoku-traditional-dietary-cultures-of-the-Japanese-in-particular-for-the-celebration-of-New-Year-00869",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Le washoku inscrit au patrimoine immatériel (titre descriptif)",
+            "editeur": "Ambassade du Japon au Royaume-Uni",
+            "url": "https://www.uk.emb-japan.go.jp/itpr_en/2013washoku.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Gastronomic meal of the French",
+        "editeur": "UNESCO",
+        "url": "https://ich.unesco.org/en/rl/gastronomic-meal-of-the-french-00437",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The gastronomic meal of the French",
+        "editeur": "France.fr (Atout France)",
+        "url": "https://www.france.fr/en/article/gastronomic-meal-french/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-baguette-unesco",
+    "format": "vrai-faux-selon",
+    "categorie": "gastronomie",
+    "sousCategorie": "Cuisine française",
+    "difficulte": 1,
+    "affirmation": "La baguette est inscrite au patrimoine mondial de l'UNESCO.",
+    "enFrance": "Fin 2022, l'inscription est souvent résumée, en France comme à l'étranger, par la formule « la baguette entre au patrimoine de l'UNESCO ».",
+    "verdict": "nuance",
+    "explication": "Deux précisions. D'abord, il ne s'agit pas du patrimoine mondial, qui concerne des sites, mais de la Liste représentative du patrimoine culturel immatériel de l'humanité. Ensuite, ce n'est pas le pain qui est inscrit, mais les « savoir-faire artisanaux et la culture de la baguette de pain », lors de la session de Rabat, fin novembre 2022. De même, l'Italie a fait inscrire en 2017 non pas la pizza, mais « l'art du pizzaiuolo napolitain ».",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le ministère de la Culture, qui portait la candidature, annonce l'inscription des « savoir-faire artisanaux et de la culture de la baguette de pain ». C'est le geste du boulanger et la place de la baguette dans la vie quotidienne qui sont reconnus, et non un produit.",
+        "sources": [
+          {
+            "titre": "Inscription of artisanal know how and the culture of the bread stick on the Representative List of the intangible cultural heritage of humanity",
+            "editeur": "Ministère de la Culture",
+            "url": "https://www.culture.gouv.fr/en/press/press-releases/Inscription-of-artisanal-know-how-and-the-culture-of-the-bread-stick-on-the-Representative-List-of-the-intangible-cultural-heritage-of-humanity",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Artisanal know-how and culture of baguette bread",
+            "editeur": "UNESCO",
+            "url": "https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01883?RL=01883",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "French baguette makes UN cultural heritage list — but some refuse to toast the decision",
+            "editeur": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.6670816",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "En décembre 2017, à Jeju (Corée du Sud), l'UNESCO inscrit « l'art du pizzaiuolo napolitain », proposé par l'Italie. L'élément décrit une pratique en quatre phases, de la préparation de la pâte à la cuisson au feu de bois. Elle se transmet surtout dans la « bottega » du pizzaiolo.",
+        "sources": [
+          {
+            "titre": "Art of Neapolitan ‘Pizzaiuolo’",
+            "editeur": "UNESCO",
+            "url": "https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722?RL=00722",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Decision of the Intergovernmental Committee: 12.COM 11.B.17",
+            "editeur": "UNESCO",
+            "url": "https://ich.unesco.org/en/decisions/12.COM/11.B.17",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The art of Neapolitan “Pizzaiuolo”",
+            "editeur": "Ministère italien de la Culture (bureau UNESCO)",
+            "url": "https://unesco.cultura.gov.it/en/projects/arte-pizzaiuoli-napoletani/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-origine-pavlova",
+    "format": "qui-dit-quoi",
+    "categorie": "gastronomie",
+    "sousCategorie": "Pâtisserie et sucreries",
+    "difficulte": 2,
+    "question": "D'où vient la pavlova, ce gâteau meringué nommé d'après la danseuse Anna Pavlova ?",
+    "regards": [
+      {
+        "pays": "Nouvelle-Zélande",
+        "code": "NZ",
+        "reponse": "D'une recette publiée en 1929",
+        "recit": "L'encyclopédie nationale Te Ara s'appuie sur l'historienne de l'alimentation Helen Leach, de l'université d'Otago : la première recette connue de pavlova en gâteau meringué a été publiée en Nouvelle-Zélande en 1929.",
+        "sources": [
+          {
+            "titre": "La pavlova et les travaux d'Helen Leach (titre descriptif)",
+            "editeur": "Te Ara, encyclopédie de Nouvelle-Zélande",
+            "url": "https://teara.govt.nz/node/216806",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The story behind pavlova, the dessert that sparked an international rivalry",
+            "editeur": "National Geographic",
+            "url": "https://www.nationalgeographic.com/travel/article/the-story-behind-pavlova-recipe-where-to-eat",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Australie",
+        "code": "AU",
+        "reponse": "Du chef Bert Sachse, à Perth, en 1935",
+        "recit": "La version australienne attribue le dessert à Herbert (Bert) Sachse, chef de l'hôtel Esplanade de Perth. En 1973, il affirma l'avoir créé en 1935, en souvenir du passage d'Anna Pavlova en 1929. La National Portrait Gallery australienne note que ce témoignage a semé « une grande confusion ». La résidence du gouverneur de Nouvelle-Galles du Sud rappelle que les deux pays revendiquent la création.",
+        "sources": [
+          {
+            "titre": "The pavlova",
+            "editeur": "National Portrait Gallery (Australie)",
+            "url": "https://portrait.gov.au/aboutface/2014/12/the-pavlova",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Anna Pavlova à Government House (titre descriptif)",
+            "editeur": "Governor of New South Wales",
+            "url": "https://www.governor.nsw.gov.au/government-house/stories/in-famous-footsteps-anna-pavlova-at-government-house",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Selon les recherches d'Helen Leach, la plus ancienne recette connue d'un gâteau meringué appelé pavlova est néo-zélandaise (1929), antérieure à la date avancée par Sachse. Mais d'autres chercheurs, Annabelle Utrecht et Andrew Paul Wood, rattachent ce dessert à des gâteaux meringués plus anciens, comme la Schaum Torte apportée par des immigrés allemands ; d'autres évoquent des recettes américaines. Helen Leach n'a pas pu vérifier cette filiation. La réponse dépend donc du critère : le nom « pavlova » ou le type de dessert.",
+      "sources": [
+        {
+          "titre": "La pavlova et les travaux d'Helen Leach (titre descriptif)",
+          "editeur": "Te Ara, encyclopédie de Nouvelle-Zélande",
+          "url": "https://teara.govt.nz/node/216806",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "The surprising truth about pavlova's origins",
+          "editeur": "RNZ (radio publique néo-zélandaise)",
+          "url": "https://www.rnz.co.nz/news/on-the-inside/423073/the-surprising-truth-about-pavlova-s-origins",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "The story behind pavlova, the dessert that sparked an international rivalry",
+          "editeur": "National Geographic",
+          "url": "https://www.nationalgeographic.com/travel/article/the-story-behind-pavlova-recipe-where-to-eat",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dp-ketchup-ke-tsiap",
+    "format": "devine-pays",
+    "categorie": "gastronomie",
+    "sousCategorie": "Épices et condiments",
+    "difficulte": 2,
+    "consigne": "Selon l'hypothèse la plus répandue, le mot « ketchup » vient de ce mot. De quelle région ?",
+    "extrait": "« kê-tsiap » : saumure de poisson ou de coquillages marinés",
+    "original": "膎汁 ou 鮭汁 selon les auteurs (kê-tsiap, kôe-chiap selon les transcriptions)",
+    "choix": [
+      "Inde",
+      "Mexique",
+      "Chine du Sud (Fujian)",
+      "Royaume-Uni"
+    ],
+    "bonneReponse": 2,
+    "explication": "La plupart des sources rattachent « ketchup » au hokkien (minnan), parlé autour d'Amoy (Xiamen), dans le Fujian : le mot y désignait une saumure de poisson ou de coquillages. Il serait passé par le malais (kecap, kicap, qui désigne aujourd'hui surtout la sauce soja) avant d'arriver en anglais. Le chemin exact reste discuté, et les caractères chinois varient selon les auteurs. L'étymologie populaire par le cantonais 茄汁 (« sauce tomate ») est rejetée par les linguistes. En Europe, la sauce a perdu son poisson.",
+    "sources": [
+      {
+        "titre": "Ketchup: The All-American Condiment That Comes From Asia",
+        "editeur": "NPR",
+        "url": "https://www.npr.org/sections/codeswitch/2013/12/02/248195661/ketchup-the-all-american-condiment-that-comes-from-asia",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Catsup, ketchup (titre descriptif)",
+        "editeur": "Online Etymology Dictionary",
+        "url": "https://www.etymonline.com/word/catsup",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The origins of ketchup – or catsup – run through ... fish sauce?",
+        "editeur": "The Christian Science Monitor",
+        "url": "https://proof.csmonitor.com/The-Culture/In-a-Word/2023/0410/The-origins-of-ketchup-or-catsup-run-through-fish-sauce",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "\"Tomato sauce\" in Cantonese, with a trigger warning",
+        "editeur": "Language Log, université de Pennsylvanie",
+        "url": "https://languagelog.ldc.upenn.edu/nll/?p=61115",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-muscade-breda",
+    "format": "qcm",
+    "categorie": "gastronomie",
+    "sousCategorie": "Épices et condiments",
+    "difficulte": 2,
+    "question": "En 1667, à la paix de Breda, l'Angleterre renonce à l'île de Run, dans l'archipel des Banda, pays de la muscade. Que garde-t-elle en échange ?",
+    "choix": [
+      "Ceylan (Sri Lanka)",
+      "Curaçao",
+      "La Nouvelle-Amsterdam (Manhattan)",
+      "Le cap de Bonne-Espérance"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les Anglais avaient pris la Nouvelle-Amsterdam aux Néerlandais en 1664 ; ils la gardent, et la ville devient New York. Les Provinces-Unies obtiennent Run, seul comptoir anglais dans les îles aux épices : elles s'assurent ainsi le monopole mondial de la muscade. Le traité consacre en fait le statu quo des conquêtes de chacun. Certaines sources ajoutent le Suriname, conquis par les Néerlandais, à cet échange.",
+    "ailleurs": [
+      {
+        "pays": "Indonésie",
+        "code": "ID",
+        "recit": "Le portail « Jalur Rempah » (« Route des épices ») du ministère indonésien de l'Éducation et de la Culture rappelle la conquête des Banda en 1621 par Jan Pieterszoon Coen, de la Compagnie néerlandaise des Indes orientales. Il la présente comme une vengeance contre les habitants.",
+        "sources": [
+          {
+            "titre": "Fort Nassau Banda: the trace of spice trade in Maluku (titre descriptif)",
+            "editeur": "Jalur Rempah, ministère indonésien de l'Éducation et de la Culture",
+            "url": "https://jalurrempah.kemdikbud.go.id/en/article/fort-nassau-banda-the-trace-of-spice-trade-in-maluku-7377",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pays-Bas",
+        "code": "NL",
+        "recit": "À Hoorn, la statue de Coen, inaugurée en 1893, est contestée. Après une initiative citoyenne, la municipalité a fait ajouter un texte qui qualifie sa politique de controversée, sans porter de jugement moral : l'auteur de l'initiative aurait voulu qu'il nomme le « génocide » de 1621. Une lettre de descendants d'habitants des Banda a aussi demandé le retrait de la statue.",
+        "sources": [
+          {
+            "titre": "Nieuwe tekst op sokkel JP Coen",
+            "editeur": "NOS",
+            "url": "https://nos.nl/artikel/351256-nieuwe-tekst-op-sokkel-jp-coen",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Indonesiërs schrijven brief aan gemeente over beeld J.P. Coen: 'Onaanvaardbaar'",
+            "editeur": "NH Nieuws",
+            "url": "https://www.nhnieuws.nl/nieuws/287134/indonesiers-schrijven-brief-aan-gemeente-over-beeld-jp-coen-onaanvaardbaar",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Étude de cas : la statue de Coen à Hoorn (titre descriptif)",
+            "editeur": "Historic England",
+            "url": "https://historicengland.org.uk/advice/planning/contested-heritage/reinterpreting-heritage/case-study-the-coen-case",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Breda, Treaty of",
+        "editeur": "The Canadian Encyclopedia",
+        "url": "https://www.thecanadianencyclopedia.ca/article/treaty-of-breda",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Did the Dutch really trade Manhattan for nutmeg?",
+        "editeur": "HowStuffWorks",
+        "url": "https://history.howstuffworks.com/history-vs-myth/nutmeg-new-netherland.htm",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Pourquoi les îles Banda valaient autrefois plus que Manhattan (titre descriptif)",
+        "editeur": "NBC News",
+        "url": "https://www.nbcnews.com/news/world/why-banda-islands-were-once-more-valuable-manhattan-n787006",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-jambon-iberique-glands",
+    "format": "vrai-faux-selon",
+    "categorie": "gastronomie",
+    "sousCategorie": "Viandes, charcuterie et poissons",
+    "difficulte": 2,
+    "affirmation": "Un jambon ibérique vient toujours d'un porc nourri aux glands.",
+    "enFrance": "Le jambon ibérique, souvent appelé « pata negra » (« patte noire »), est volontiers associé à l'image de porcs en liberté, nourris aux glands sous les chênes.",
+    "verdict": "faux",
+    "explication": "En Espagne, la norme de qualité de 2014 distingue trois dénominations selon l'élevage et l'alimentation. « De bellota » : porc engraissé aux glands dans la dehesa. « De cebo de campo » : porc élevé en plein air, nourri surtout d'aliments à base de céréales et de légumineuses. « De cebo » : porc élevé en bâtiment, nourri d'aliments composés. Une bague de couleur l'indique : noire ou rouge pour le bellota, verte pour le cebo de campo, blanche pour le cebo. Un porc « ibérique » peut n'être qu'à 50 % de race ibérique, et la mention « pata negra » est réservée au bellota 100 % ibérique.",
+    "regards": [
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "recit": "Le décret royal 4/2014, publié au Bulletin officiel de l'État le 11 janvier 2014, fixe la norme de qualité des produits du porc ibérique. Il réduit les dénominations de vente à trois (bellota, cebo de campo, cebo) et supprime l'ancienne mention « recebo ». La Communauté de Madrid et l'association de consommateurs OCU en expliquent les étiquettes au public.",
+        "sources": [
+          {
+            "titre": "Real Decreto 4/2014, norme de qualité de la viande, du jambon, de l'épaule et du lomo ibériques (titre descriptif)",
+            "editeur": "Boletín Oficial del Estado (Espagne)",
+            "url": "https://boe.es/buscar/act.php?id=BOE-A-2014-318",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Productos ibéricos",
+            "editeur": "Comunidad de Madrid",
+            "url": "https://www.comunidad.madrid/salud/productos-ibericos",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Comment acheter du jambon ibérique (titre descriptif)",
+            "editeur": "OCU (Organización de Consumidores y Usuarios)",
+            "url": "https://www.ocu.org/alimentacion/alimentos/consejos/comprar-jamon-iberico",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Jambon ibérique : comprendre les couleurs des étiquettes (titre descriptif)",
+        "editeur": "Le Petit Journal Barcelone",
+        "url": "https://lepetitjournal.com/barcelone/comprendre-espagne/jambon-iberique-espagne-couleurs-etiquettes-461400",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-the-cha-portugal",
+    "format": "devine-pays",
+    "categorie": "gastronomie",
+    "sousCategorie": "Vins et boissons",
+    "difficulte": 2,
+    "consigne": "Dans quel pays d'Europe le thé porte-t-il ce nom, proche du cantonais ?",
+    "extrait": "« chá »",
+    "original": "chá, du cantonais 茶 (cha)",
+    "choix": [
+      "Espagne",
+      "Pays-Bas",
+      "Italie",
+      "Portugal"
+    ],
+    "bonneReponse": 3,
+    "explication": "Le mot « thé » a suivi deux routes. Les Néerlandais, principaux importateurs de thé en Europe, commerçaient à Amoy (Xiamen), dans le Fujian, où l'on dit « te » en minnan : d'où « thee », forme qui s'est ensuite répandue dans une grande partie de l'Europe. Les pays qui recevaient le thé par voie de terre, en Europe de l'Est et en Asie, emploient plutôt des formes comme « chai ». Les Portugais, premiers importateurs européens au XVIe siècle, passaient par Macao, où l'on parle cantonais : d'où « chá ». Selon l'atlas WALS, sur 230 langues étudiées, 110 ont un mot issu de « cha » et 84 un mot issu de « te ».",
+    "sources": [
+      {
+        "titre": "Tea, chapitre 138, par Östen Dahl (titre descriptif)",
+        "editeur": "The World Atlas of Language Structures Online (WALS)",
+        "url": "https://wals.info/chapter/138",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Cha (titre descriptif)",
+        "editeur": "Online Etymology Dictionary",
+        "url": "https://www.etymonline.com/pt/word/cha",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
   }
 ]

@@ -219,5 +219,965 @@
         "verification": "extrait"
       }
     ]
+  },
+  {
+    "id": "qdq-premier-long-metrage-anime",
+    "format": "qui-dit-quoi",
+    "categorie": "divertissement",
+    "sousCategorie": "Animation",
+    "difficulte": 2,
+    "question": "Quel est le premier long métrage d'animation de l'histoire ?",
+    "regards": [
+      {
+        "pays": "Argentine",
+        "code": "AR",
+        "reponse": "El Apóstol (1917)",
+        "recit": "La loi n° 27 326 fait du 9 novembre le Jour national de l'animation argentine. Elle commémore la première d'El Apóstol, le 9 novembre 1917 à Buenos Aires, présenté comme le premier long métrage d'animation de l'histoire. Cette satire politique est l'œuvre de Quirino Cristiani, avec Federico Valle comme producteur. Le film est perdu : selon la présidence argentine, des incendies en 1957 et 1961 ont détruit la plus grande partie de l'œuvre de Cristiani.",
+        "sources": [
+          {
+            "titre": "Día Nacional de la Animación Argentina (titre descriptif)",
+            "editeur": "Presidencia de la Nación (argentina.gob.ar)",
+            "url": "https://www.argentina.gob.ar/node/484074",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "El argentino que creó en 1917 el primer largometraje animado de la historia",
+            "editeur": "La Capital (Mar del Plata)",
+            "url": "https://www.lacapitalmdp.com/el-argentino-que-creo-en-1917-el-primer-largometraje-animado-de-la-historia/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "reponse": "Les Aventures du prince Ahmed (1926)",
+        "recit": "La Bundeszentrale für politische Bildung (bpb), agence fédérale d'éducation civique, consacre des fiches pédagogiques à ce film en silhouettes découpées de Lotte Reiniger, tourné de 1923 à 1926. C'est le premier long métrage de la réalisatrice. Il est aujourd'hui considéré comme le plus ancien long métrage d'animation conservé.",
+        "sources": [
+          {
+            "titre": "Lotte Reiniger (titre descriptif)",
+            "editeur": "Bundeszentrale für politische Bildung",
+            "url": "https://www.bpb.de/lernen/filmbildung/232675/lotte-reiniger/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Die Abenteuer des Prinzen Achmed (titre descriptif)",
+            "editeur": "Bundeszentrale für politische Bildung",
+            "url": "https://www.bpb.de/lernen/filmbildung/232688/die-abenteuer-des-prinzen-achmed/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Art of Lotte Reiniger, 1970",
+            "editeur": "The Metropolitan Museum of Art",
+            "url": "https://www.metmuseum.org/perspectives/from-the-vaults-lotte-reiniger",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "Blanche-Neige (1937)",
+        "recit": "Blanche-Neige et les Sept Nains, de Walt Disney, est souvent présenté comme le premier long métrage d'animation. La Bibliothèque du Congrès le décrit plus précisément comme le premier long métrage d'animation américain. L'essai de J. B. Kaufman, écrit pour le National Film Registry, rappelle que ce n'était pas vraiment le premier long métrage d'animation, mais le premier du studio Disney.",
+        "sources": [
+          {
+            "titre": "Cartoon America - Animation",
+            "editeur": "Library of Congress",
+            "url": "https://www.loc.gov/exhibits/cartoonamerica/cartoon-zip.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Snow White and the Seven Dwarfs By J.B. Kaufman",
+            "editeur": "Library of Congress, National Film Preservation Board",
+            "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/snow_white_dwarfs.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "El Apóstol (1917) est le plus ancien long métrage d'animation attesté, mais il est perdu ; sa durée est de 60 ou 70 minutes selon les sources. Les Aventures du prince Ahmed (1926) est le plus ancien qui ait été conservé. Blanche-Neige (1937) est le premier long métrage d'animation américain et le premier de Disney. La réponse dépend du critère : film attesté, film conservé, ou film qui a lancé l'industrie du long métrage d'animation.",
+      "sources": [
+        {
+          "titre": "first full length cartoon (titre descriptif)",
+          "editeur": "Guinness World Records",
+          "url": "https://www.guinnessworldrecords.com/world-records/first-full-length-cartoon",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Snow White and the Seven Dwarfs By J.B. Kaufman",
+          "editeur": "Library of Congress, National Film Preservation Board",
+          "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/snow_white_dwarfs.pdf",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "The Art of Lotte Reiniger, 1970",
+          "editeur": "The Metropolitan Museum of Art",
+          "url": "https://www.metmuseum.org/perspectives/from-the-vaults-lotte-reiniger",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vf-tintin-congo-interdit",
+    "format": "vrai-faux-selon",
+    "categorie": "divertissement",
+    "sousCategorie": "BD et mangas",
+    "difficulte": 2,
+    "affirmation": "« Tintin au Congo » a été interdit par la justice belge.",
+    "enFrance": "L'album d'Hergé est au cœur d'une polémique récurrente sur son racisme. On entend parfois qu'il aurait été « interdit » ou « censuré ».",
+    "verdict": "faux",
+    "explication": "En 2007, Bienvenu Mbutu Mondondo assigne en justice Moulinsart, qui gère les droits d'Hergé, et l'éditeur Casterman. Il demande l'interdiction de l'album ou, à défaut, un avertissement ou une préface. Le 10 février 2012, le tribunal de première instance de Bruxelles rejette toutes ses demandes. Selon la presse, le tribunal estime que la loi belge contre le racisme suppose une intention discriminatoire, absente compte tenu de l'époque où l'album a été dessiné. En décembre 2012, la cour d'appel de Bruxelles confirme ce jugement. L'album reste en vente. En France, le Conseil représentatif des associations noires (CRAN) a soutenu la démarche.",
+    "regards": [
+      {
+        "pays": "Belgique",
+        "code": "BE",
+        "recit": "La RTBF titre que les aventures de Tintin au Congo « pourront toujours être publiées ». En décembre 2012, L'Avenir titre sur l'arrêt d'appel : « Non, \"Tintin au Congo\" n'est pas raciste ».",
+        "sources": [
+          {
+            "titre": "Tintin sauvé : ses aventures au Congo pourront toujours être publiées (titre descriptif)",
+            "editeur": "RTBF",
+            "url": "https://www.rtbf.be/article/tintin-sauve-ses-aventures-au-congo-pourront-toujours-etre-publiees-7552333",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Non, \"Tintin au Congo\" n'est pas raciste",
+            "editeur": "L'Avenir",
+            "url": "https://www.lavenir.net/actu/societe/faitsdivers/2012/12/06/non-tintin-au-congo-nest-pas-raciste-M52RPIZW6REWBFRTO5UERDSQAQ/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La justice belge refuse d'interdire la vente de Tintin au Congo",
+            "editeur": "Livres Hebdo",
+            "url": "https://www.livreshebdo.fr/article/la-justice-belge-refuse-dinterdire-la-vente-de-tintin-au-congo",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "En 2007, après la plainte d'un client, l'avocat David Enright, la Commission for Racial Equality demande à la chaîne de librairies Borders de retirer l'album de ses rayons. Borders le déplace du rayon jeunesse vers celui des romans graphiques pour adultes.",
+        "sources": [
+          {
+            "titre": "Censoring ‘Tintin in the Congo’",
+            "editeur": "The Week",
+            "url": "https://theweek.com/articles/502331/censoring-tintin-congo",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Tintin In the Congo in Racism Controversy",
+            "editeur": "Writers Write",
+            "url": "https://www.writerswrite.com/tintin-in-the-congo-in-71907177",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Selon Fox News, Borders fait de même aux États-Unis : l'album, qui « pourrait être jugé offensant par certains clients », est rangé dans une section « destinée principalement aux adultes ».",
+        "sources": [
+          {
+            "titre": "U.S. Borders Bookstores Deem 'Tintin in the Congo' an Adult Graphic Novel",
+            "editeur": "Fox News",
+            "url": "https://www.foxnews.com/story/u-s-borders-bookstores-deem-tintin-in-the-congo-an-adult-graphic-novel",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Student sues for racist Tintin book",
+        "editeur": "SBS News",
+        "url": "https://www.sbs.com.au/news/article/student-sues-for-racist-tintin-book/ks6dsvyb6",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "\"Tintin au Congo\" devant un tribunal en Belgique",
+        "editeur": "La Nouvelle Tribune",
+        "url": "https://lanouvelletribune.info/2010/12/qtintin-au-congoq-devant-un-tribunal-en-belgique/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-idefix-dogmatix",
+    "format": "qcm",
+    "categorie": "divertissement",
+    "sousCategorie": "BD et mangas",
+    "difficulte": 1,
+    "question": "Comment s'appelle Idéfix, le chien d'Obélix, dans les albums d'Astérix en anglais ?",
+    "choix": [
+      "Getafix",
+      "Barkix",
+      "Dogmatix",
+      "Idefix"
+    ],
+    "bonneReponse": 2,
+    "explication": "Anthea Bell et Derek Hockridge, qui ont traduit l'immense majorité des albums en anglais à partir de 1969, ont remplacé le jeu de mots français (« idée fixe ») par « Dogmatix » : dog (chien) et dogmatic (dogmatique). Anthea Bell a dit regretter la perte du jeu de mots français, tout en jugeant le choix évident. Le druide Panoramix devient de même « Getafix ».",
+    "ailleurs": [
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "La traduction de Bell et Hockridge est citée en exemple de traduction créative : les deux traducteurs ont aussi inventé des jeux de mots là où l'original n'en avait pas. Après la mort de Hockridge (2013) et la retraite de Bell (2016), Adriana Hunter prend la suite.",
+        "sources": [
+          {
+            "titre": "Asterix, from Waterloo to Waterzooi (Part One)",
+            "editeur": "Taylor Institution Library, université d'Oxford (blog)",
+            "url": "https://bookshelf.mml.ox.ac.uk/2016/10/19/asterix-from-waterloo-to-waterzooi-part-one/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "English translations of Asterix",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/English_translations_of_Asterix",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "En allemand, le chien garde son nom, Idefix, comme Asterix et Obelix. Gudrun Penndorf traduit les albums pour la première édition allemande, en 1968.",
+        "sources": [
+          {
+            "titre": "Comic-Held Asterix: seit 50 Jahren der Lieblingsfranzose der Deutschen (titre descriptif)",
+            "editeur": "t-online",
+            "url": "https://www.t-online.de/unterhaltung/id_84907114/comic-held-asterix-seit-50-jahren-der-lieblingsfranzose-der-deutschen.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Dogmatix (titre descriptif)",
+        "editeur": "asterix.com (site officiel)",
+        "url": "https://asterix.com/en/portfolio/dogmatix",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Making Asterix funny in English (titre descriptif)",
+        "editeur": "The Connexion",
+        "url": "https://www.connexionfrance.com/news/making-asterix-funny-in-english/616259",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-pitufos",
+    "format": "devine-pays",
+    "categorie": "divertissement",
+    "sousCategorie": "BD et mangas",
+    "difficulte": 2,
+    "consigne": "Dans quel pays les Schtroumpfs ont-ils reçu ce nom, à la fin des années 1960 ?",
+    "extrait": "Los Pitufos",
+    "choix": [
+      "Italie",
+      "Pays-Bas",
+      "Espagne",
+      "Allemagne"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les Schtroumpfs du Belge Peyo apparaissent en 1958 dans le journal Spirou. En Espagne, ils paraissent en castillan dans la revue Strong (1969-1971), édition espagnole de Spirou. Son rédacteur en chef, Miguel Agustí, aurait forgé le mot « pitufo » à partir de Patufet, personnage du folklore catalan. Le nom est aussi employé en Amérique latine. En catalan, les Schtroumpfs étaient déjà parus dès 1967 dans la revue Cavall Fort, sous le nom d'« els Barrufets ». Ailleurs, ils s'appellent Smurfs en anglais, Schlümpfe en allemand, Puffi en italien et Smurfen en néerlandais.",
+    "regards": [
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "recit": "Les catalogues espagnols de bande dessinée, comme Tebeosfera, recensent la revue Strong, où les Pitufos font leurs débuts en castillan. L'éditeur espagnol actuel de la série, Norma Editorial, a célébré leurs 60 ans.",
+        "sources": [
+          {
+            "titre": "Strong (1969, Argos) (titre descriptif)",
+            "editeur": "Tebeosfera",
+            "url": "https://www.tebeosfera.com/colecciones/strong_1969_argos.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Cuadríptico Pitufos 60 aniversario (titre descriptif)",
+            "editeur": "Norma Editorial",
+            "url": "https://www.normaeditorial.com:443/revista/distribucion/cuadriptico-pitufos-60-aniversario.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Los Pitufos",
+            "editeur": "EcuRed",
+            "url": "https://www.ecured.cu/Los_Pitufos",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "PEYO PIERRE CULLIFORD dit (1928-1992)",
+        "editeur": "Encyclopædia Universalis",
+        "url": "https://www.universalis.fr/encyclopedie/peyo/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The Smurfs (comics)",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/The_Smurfs_(comics)",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Origen e historia de Los Pitufos (titre descriptif)",
+        "editeur": "TV Azteca",
+        "url": "https://www.tvazteca.com/azteca7/origen-historia-pitufos",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-ricos-tambien-lloran",
+    "format": "devine-pays",
+    "categorie": "divertissement",
+    "sousCategorie": "Séries TV",
+    "difficulte": 2,
+    "consigne": "Au début des années 1990, ce feuilleton fait un triomphe à la télévision soviétique puis russe. De quel pays vient-il ?",
+    "extrait": "« Les riches pleurent aussi »",
+    "original": "Богатые тоже плачут (Bogatye tozhe plachut)",
+    "choix": [
+      "Brésil",
+      "Argentine",
+      "Venezuela",
+      "Mexique"
+    ],
+    "bonneReponse": 3,
+    "explication": "C'est « Los ricos también lloran », telenovela mexicaine de 1979, avec Verónica Castro. Elle est diffusée en URSS puis dans les pays issus de l'URSS en 1991-1992 ; selon les sources, la première diffusion date de novembre 1991 ou de 1992. Selon le récit de son distributeur, la télévision centrale doutait du succès : elle n'accepte d'abord qu'un essai de quelques épisodes, puis interrompt la diffusion. Les lettres de téléspectateurs la font reprendre.",
+    "regards": [
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "recit": "La presse russe présente le feuilleton comme l'un des plus célèbres de la fin de l'URSS. Vetchernaïa Moskva a consacré un article à son arrivée sur les écrans russes, vingt ans après.",
+        "sources": [
+          {
+            "titre": "20 лет назад на российские экраны вышел сериал «Богатые тоже плачут» (titre descriptif)",
+            "editeur": "Вечерняя Москва (Vetchernaïa Moskva)",
+            "url": "https://vm.ru/society/453285-20-let-nazad-na-rossijskie-ekrany-vyshel-serial-bogatye-tozhe-plachut",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Mexique",
+        "code": "MX",
+        "recit": "La presse mexicaine présente ce succès en Russie comme un « phénomène », et comme le signe du rayonnement international des telenovelas mexicaines.",
+        "sources": [
+          {
+            "titre": "¿Por qué “Los ricos también lloran” con Verónica Castro fue un fenómeno en Rusia?",
+            "editeur": "Excélsior",
+            "url": "https://www.excelsior.com.mx/espectaculos/por-que-ricos-lloran-con-veronica-castro-fue-fenomeno-rusia",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Cuando las telenovelas mexicanas conquistaron el mundo (titre descriptif)",
+            "editeur": "La Crónica de Hoy",
+            "url": "https://www.cronica.com.mx/notas-cuando_las_telenovelas_mexicanas_conquistaron_el_mundo-1070534-2018.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "De México a Moscú: la historia de amor que cruzó el telón de acero (titre descriptif)",
+        "editeur": "Espinof",
+        "url": "https://www.espinof.com/otros/mexico-a-moscu-historia-amor-que-cruzo-telon-acero-que-fue-primeras-emitirse-conquistar-a-union-sovietica",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-pac-man-nom",
+    "format": "qcm",
+    "categorie": "divertissement",
+    "sousCategorie": "Jeux vidéo",
+    "difficulte": 2,
+    "question": "D'où vient le nom de Pac-Man ?",
+    "choix": [
+      "Du nom de famille de son créateur",
+      "Du mot anglais « package », car le jeu était vendu en kit",
+      "De l'onomatopée japonaise « paku paku », qui évoque une bouche qui mange",
+      "D'une marque de bonbons qui finançait le jeu"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le jeu de Namco est installé pour la première fois le 22 mai 1980 dans le quartier de Shibuya, à Tokyo, selon CNN Japon. Son titre japonais, « Pakkuman », vient de « paku paku », onomatopée qui évoque le fait d'avaler goulûment. Il est d'abord transcrit « Puck-Man ». Pour l'Amérique du Nord, il devient « Pac-Man » : selon le récit le plus répandu, Namco craignait que des vandales ne changent le P en F. Ce récit est très repris, mais aucune source primaire de Namco n'a été trouvée. Le créateur, Tōru Iwatani, dit s'être inspiré d'une pizza entamée, mais aussi de l'idéogramme 口 (« bouche ») arrondi.",
+    "ailleurs": [
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Selon CNN Japon, Tōru Iwatani pensait d'abord à des thèmes comme la mode ou l'amour pour attirer les femmes. Il a finalement placé l'acte de « manger » au centre du jeu.",
+        "sources": [
+          {
+            "titre": "パックマンの誕生 (titre descriptif)",
+            "editeur": "CNN Japan",
+            "url": "https://www.cnn.co.jp/style/design/35154180.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "『パックマン』30周年、岩谷徹氏にQ&A",
+            "editeur": "livedoor ニュース",
+            "url": "https://news.livedoor.com/article/detail/4786250/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Les ouvrages de référence américains expliquent le nouveau nom par la crainte des graffitis.",
+        "sources": [
+          {
+            "titre": "Pac-Man (titre descriptif)",
+            "editeur": "Encyclopedia.com",
+            "url": "https://encyclopedia.com/history/culture-magazines/pac-man",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "10 fast facts about Pac-Man (titre descriptif)",
+            "editeur": "Mental Floss",
+            "url": "https://www.mentalfloss.com/fun/video-games/10-fast-facts-about-pac-man",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Pac-Man (character)",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Pac-Man_(character)",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-oben-am-jungen-rhein",
+    "format": "devine-pays",
+    "categorie": "divertissement",
+    "sousCategorie": "Musique internationale",
+    "difficulte": 2,
+    "consigne": "Cet hymne national se chante sur l'air du « God Save the King » britannique. De quel pays est-il l'hymne ?",
+    "extrait": "« Là-haut, sur le jeune Rhin »",
+    "original": "Oben am jungen Rhein",
+    "choix": [
+      "Autriche",
+      "Luxembourg",
+      "Allemagne",
+      "Liechtenstein"
+    ],
+    "bonneReponse": 3,
+    "explication": "C'est l'hymne du Liechtenstein. Le texte original est écrit par Jakob Josef Jauch dans les années 1850. En 1963, le texte est raccourci et la mention du « Rhin allemand » disparaît. À part le « God Save the King » lui-même, c'est le seul hymne national encore chanté sur cet air, depuis que la Suisse a abandonné en 1961 « Rufst du, mein Vaterland ». Aux États-Unis, le chant patriotique « My Country, 'Tis of Thee » (1831) reprend aussi cet air, sans être l'hymne national.",
+    "regards": [
+      {
+        "pays": "Suisse",
+        "code": "CH",
+        "recit": "La Bibliothèque nationale suisse rappelle que « Rufst du, mein Vaterland », chanté sur l'air du « God Save the King », était joué lors des cérémonies officielles jusqu'à la fin des années 1950, aux côtés du Cantique suisse. Le Cantique suisse le remplace de fait en 1961. La radio publique SRF note que le même air a servi en Suède, en Norvège, dans l'ancien Empire allemand et, jusqu'à aujourd'hui, au Liechtenstein.",
+        "sources": [
+          {
+            "titre": "The Swiss national anthem (titre descriptif)",
+            "editeur": "Bibliothèque nationale suisse",
+            "url": "https://www.nb.admin.ch/en/the-swiss-national-anthem",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Alternative zum Schweizerpsalm : Paul Burkhards gefloppte Landeshymne (titre descriptif)",
+            "editeur": "SRF",
+            "url": "https://www.srf.ch/radio-srf-musikwelle/alternative-zum-schweizerpsalm-paul-burkhards-gefloppte-landeshymne",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Samuel Francis Smith écrit « My Country, 'Tis of Thee » en 1831 sur l'air du « God Save the King ». Le chant est entonné en public pour la première fois le 4 juillet 1831, à Boston. Avant lui, l'air circulait déjà aux États-Unis avec d'autres paroles, comme « God Save the President ».",
+        "sources": [
+          {
+            "titre": "\"My Country, Tis of Thee.\"",
+            "editeur": "Encyclopedia.com",
+            "url": "https://encyclopedia.com/history/dictionaries-thesauruses-pictures-and-press-releases/my-country-tis-thee",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "America (My Country, 'Tis of Thee) (titre descriptif)",
+            "editeur": "Ben's Guide, U.S. Government Publishing Office",
+            "url": "https://bensguide.gpo.gov/j-america-my-country",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Liechtensteins nasjonalsang",
+        "editeur": "Store norske leksikon",
+        "url": "https://snl.no/Liechtensteins_nasjonalsang",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Oben am jungen Rhein",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Oben_am_jungen_Rhein",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-nollywood-unesco-2009",
+    "format": "qcm",
+    "categorie": "divertissement",
+    "sousCategorie": "Cinéma international",
+    "difficulte": 2,
+    "question": "Selon une enquête de l'Institut de statistique de l'UNESCO publiée en 2009, quel pays était le deuxième producteur de films au monde, derrière l'Inde ?",
+    "choix": [
+      "États-Unis",
+      "Chine",
+      "Nigeria",
+      "Japon"
+    ],
+    "bonneReponse": 2,
+    "explication": "L'enquête porte sur l'année 2006. Elle compte 1 091 longs métrages en Inde, 872 productions au Nigeria, toutes en vidéo, et 485 aux États-Unis. Environ 56 % des films nigérians sont tournés en langues locales. La comparaison a ses limites : les films de Nollywood sont surtout des productions vidéo. Dans une analyse ultérieure, l'Institut a d'ailleurs laissé le Nigeria de côté pour cette raison ; les États-Unis y redeviennent deuxièmes, derrière l'Inde.",
+    "ailleurs": [
+      {
+        "pays": "Nigeria",
+        "code": "NG",
+        "recit": "Au Nigeria, le National Film and Video Censors Board, créé par une loi de 1993 (Act No. 85), classe tous les films et vidéos, importés ou produits sur place.",
+        "sources": [
+          {
+            "titre": "About (titre descriptif)",
+            "editeur": "National Film and Video Censors Board (Nigeria)",
+            "url": "https://nfvcb.gov.ng/about",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "La presse américaine reprend le classement : en 2015, le magazine Fortune présente Nollywood comme « la deuxième industrie du cinéma au monde ».",
+        "sources": [
+          {
+            "titre": "Meet ‘Nollywood’: The second largest movie industry in the world",
+            "editeur": "Fortune",
+            "url": "https://fortune.com/2015/06/24/nollywood-movie-industry/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Nigeria now producing more movies than Hollywood",
+            "editeur": "Foreign Policy",
+            "url": "https://foreignpolicy.com/2009/05/06/nigeria-now-producing-more-movies-than-hollywood/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Nigeria surpasses Hollywood as world's second largest film producer – UN",
+        "editeur": "ONU Info (UN News)",
+        "url": "https://news.un.org/en/story/2009/05/299102-nigeria-surpasses-hollywood-worlds-second-largest-film-producer-un",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Emerging markets and the digitalization of the film industry (titre descriptif)",
+        "editeur": "Institut de statistique de l'UNESCO",
+        "url": "https://uis.unesco.org/sites/default/files/documents/emerging-markets-and-the-digitalization-of-the-film-industry-en_0.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-noms-jeu-de-go",
+    "format": "qui-dit-quoi",
+    "categorie": "divertissement",
+    "sousCategorie": "Jeux de société et jouets",
+    "difficulte": 2,
+    "question": "Comment appelle-t-on le jeu de go dans chacun de ces pays ?",
+    "regards": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "reponse": "Wéiqí (围棋)",
+        "recit": "Le weiqi est inscrit en 2008 sur la deuxième liste du patrimoine culturel immatériel national chinois. La fiche officielle lui attribue plus de 4 000 ans d'histoire. Elle cite une tradition ancienne selon laquelle le souverain mythique Yao l'aurait inventé pour éduquer son fils.",
+        "sources": [
+          {
+            "titre": "围棋 — fiche du patrimoine culturel immatériel national (titre descriptif)",
+            "editeur": "中国非物质文化遗产网 (ihchina.cn)",
+            "url": "https://www.ihchina.cn/project_details/13811.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "reponse": "Igo (囲碁)",
+        "recit": "Au Japon, le jeu s'appelle igo, « jeu d'encerclement », ou simplement go. La Bibliothèque nationale de la Diète consacre un chapitre de son exposition en ligne aux « institutions autour de l'igo ».",
+        "sources": [
+          {
+            "titre": "第2章 囲碁をめぐる制度",
+            "editeur": "Bibliothèque nationale de la Diète (Japon)",
+            "url": "https://www.ndl.go.jp/kaleido/entry/22/2.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "碁 (titre descriptif)",
+            "editeur": "Kotobank",
+            "url": "https://kotobank.jp/word/碁",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Corée du Sud",
+        "code": "KR",
+        "reponse": "Baduk (바둑)",
+        "recit": "En Corée, le jeu s'appelle baduk. L'organisme qui encadre les joueurs professionnels sud-coréens est le Hanguk Kiwon, ou Korea Baduk Association, fondé en 1945 selon la plupart des sources.",
+        "sources": [
+          {
+            "titre": "Go (game) — summary (titre descriptif)",
+            "editeur": "Encyclopædia Britannica",
+            "url": "https://www.eb.com/summary/go-game",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Korea Baduk Association",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Korea_Baduk_Association",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Les trois noms désignent le même jeu, né en Chine. Le mot « go » des langues occidentales vient du japonais igo, lui-même issu du chinois weiqi. La date d'origine reste inconnue : les estimations vont de 2 500 à plus de 4 000 ans selon les sources. La plus ancienne mention fiable citée par la fiche officielle chinoise date de 548 avant notre ère, dans le Zuozhuan.",
+      "sources": [
+        {
+          "titre": "Go (game) — summary (titre descriptif)",
+          "editeur": "Encyclopædia Britannica",
+          "url": "https://www.eb.com/summary/go-game",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Chinese wéiqí, Japanese go, and English go",
+          "editeur": "Language Log (université de Pennsylvanie)",
+          "url": "https://languagelog.ldc.upenn.edu/nll/?p=57983",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "围棋 — fiche du patrimoine culturel immatériel national (titre descriptif)",
+          "editeur": "中国非物质文化遗产网 (ihchina.cn)",
+          "url": "https://www.ihchina.cn/project_details/13811.html",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-goldorak-noms",
+    "format": "qui-dit-quoi",
+    "categorie": "divertissement",
+    "sousCategorie": "Animation",
+    "difficulte": 2,
+    "question": "Sous quel nom le robot du dessin animé japonais de Gō Nagai est-il devenu célèbre ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Goldorak",
+        "recit": "La série est diffusée pour la première fois le 3 juillet 1978 sur Antenne 2, dans l'émission « Récré A2 » présentée par Dorothée. Un mémoire de l'Enssib en retrace la réception : succès auprès des enfants, critiques de parents et d'associations dans les années 1980.",
+        "sources": [
+          {
+            "titre": "Diffusion et réception du manga en France : l'exemple de Goldorak de 1978 à nos jours (titre descriptif)",
+            "editeur": "Enssib",
+            "url": "https://www.enssib.fr/bibliotheque-numerique/documents/67857-diffusion-et-reception-du-manga-en-france-l-exemple-de-goldorak-de-1978-a-nos-jours.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "reponse": "Goldrake",
+        "recit": "La Rai diffuse la série dès le 4 avril 1978 sur Rai Due, avant la France, sous le titre « Atlas Ufo Robot ». Le robot s'y appelle Goldrake. L'agence de presse AGI a célébré ses 40 ans en 2018.",
+        "sources": [
+          {
+            "titre": "Goldrake, 40 anni (titre descriptif)",
+            "editeur": "AGI",
+            "url": "https://www.agi.it/cultura/goldrake_40_anni-3734748/news/2018-04-04/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Goldrake, storia di un robot fenomeno e della sua censura (titre descriptif)",
+            "editeur": "L'Espresso",
+            "url": "https://lespresso.it/c/cultura/2025/1/7/goldrake-storia-di-un-robot-fenomeno-e-della-sua-censura/52514",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Monde arabe",
+        "reponse": "Grendizer (غرندايزر)",
+        "recit": "Selon Arab News, la série est déjà un rendez-vous télévisé dans le monde arabe en 1980. En Arabie saoudite, elle passe chaque jour après l'école, au début et au milieu des années 1980. La société saoudienne Manga Productions s'est associée au japonais Dynamic Planning pour une nouvelle série, « Grendizer U », annoncée pour 2024.",
+        "sources": [
+          {
+            "titre": "How Japanese anime ‘Grendizer’ galvanized the Arab world",
+            "editeur": "Arab News",
+            "url": "https://arabnews.com/node/1574326",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "50 years on, 'Grendizer' still stirs Arab hearts",
+            "editeur": "Al Majalla",
+            "url": "https://en.majalla.com/node/328427/culture-social-affairs/50-years-grendizer-still-stirs-arab-hearts",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Manga Productions and Dynamic Planning: Grendizer (titre descriptif)",
+            "editeur": "Cartoon Brew",
+            "url": "https://www.cartoonbrew.com/anime/manga-productions-dynamic-planning-grendizer-saudi-223279.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Il s'agit d'une seule et même série japonaise, « UFO Robo Grendizer », créée par Gō Nagai. Le nom change selon les doublages. Son succès a été très fort en Europe et dans le monde arabe ; au Japon, il est discuté, selon Arab News.",
+      "sources": [
+        {
+          "titre": "Go Nagai, le père de \"Goldorak\" : un retour fulgurant",
+          "editeur": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/culture/cinema/2017/11/21/go-nagai-le-pere-de-goldorak-un-retour-fulgurant-GQSSDWEDJNFEPLOXOLHP3P33KI/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "How Japanese anime ‘Grendizer’ galvanized the Arab world",
+          "editeur": "Arab News",
+          "url": "https://arabnews.com/node/1574326",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vf-my-way-chanson-francaise",
+    "format": "vrai-faux-selon",
+    "categorie": "divertissement",
+    "sousCategorie": "Chanson française",
+    "difficulte": 1,
+    "affirmation": "« My Way », la chanson fétiche de Frank Sinatra, est une chanson française.",
+    "enFrance": "On rappelle volontiers en France que « My Way » est l'adaptation de « Comme d'habitude », chantée par Claude François en 1967.",
+    "verdict": "nuance",
+    "explication": "La musique est française : « Comme d'habitude » est composée par Jacques Revaux, sur des paroles de Claude François et Gilles Thibaut, et sort en 1967. Paul Anka l'entend en France, en 1967 ou 1968 selon les récits. Il rachète les droits d'édition et d'adaptation et écrit des paroles anglaises sans rapport avec l'original, qui racontait un couple usé par la routine. Sinatra sort « My Way » en 1969. Selon Wikipédia, les auteurs français ont conservé leur part des droits sur la musique.",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "La radio Nostalgie présente « Comme d'habitude » comme un morceau dédié à France Gall. La Libre Belgique en raconte l'histoire comme celle d'un « tube mondial ».",
+        "sources": [
+          {
+            "titre": "« Comme d’habitude » (1967) : un morceau dédié à France Gall",
+            "editeur": "Nostalgie",
+            "url": "https://www.nostalgie.fr/artistes/claude-francois/actus/claude-francois-tout-ce-qu-il-faut-savoir-sur-comme-d-habitude-355037",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "\"Comme d'habitude\", histoire d'un tube mondial",
+            "editeur": "La Libre Belgique",
+            "url": "https://www.lalibre.be/culture/musique/comme-d-habitude-histoire-d-un-tube-mondial-5aa2831acd702f0c1a36e65c",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Canada",
+        "code": "CA",
+        "recit": "La radio publique canadienne CBC retrace le parcours de Paul Anka, « de vedette adolescente à parolier de Frank Sinatra ».",
+        "sources": [
+          {
+            "titre": "Paul Anka: from teen star to Frank Sinatra's songwriter",
+            "editeur": "CBC",
+            "url": "https://www.cbc.ca/1.4761552",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Comme d'habitude",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Comme_d%27habitude",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Comme d'habitude (titre descriptif)",
+        "editeur": "Français interactif, université du Texas à Austin",
+        "url": "https://laits.utexas.edu/fi/chansons/04/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-france-cinq-victoires-eurovision",
+    "format": "vrai-faux-selon",
+    "categorie": "divertissement",
+    "sousCategorie": "Télé et émissions",
+    "difficulte": 2,
+    "affirmation": "La France a remporté l'Eurovision cinq fois.",
+    "enFrance": "Les cinq victoires françaises sont un repère familier. La dernière, celle de Marie Myriam avec « L'oiseau et l'enfant », remonte à 1977.",
+    "verdict": "vrai",
+    "explication": "La France a gagné en 1958 (André Claveau, « Dors, mon amour »), 1960 (Jacqueline Boyer, « Tom Pillibi »), 1962 (Isabelle Aubret, « Un premier amour »), 1969 (Frida Boccara, « Un jour, un enfant ») et 1977 (Marie Myriam). La victoire de 1969 est partagée : à Madrid, la France, l'Espagne, les Pays-Bas et le Royaume-Uni finissent ex æquo avec 18 points. Faute de règle pour les départager, les quatre pays sont déclarés vainqueurs ; une règle de départage est adoptée pour le concours de 1970. Depuis 1977, la France n'a plus gagné : en 2026, à Vienne, elle termine 11e, derrière la Bulgarie, gagnante.",
+    "regards": [
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "recit": "Pour l'Espagne, 1969 est une victoire à domicile : le concours a lieu à Madrid. La chanteuse Salomé, choisie en interne par la télévision publique TVE, y chante « Vivo cantando ».",
+        "sources": [
+          {
+            "titre": "Spain in the Eurovision Song Contest 1969",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Spain_in_the_Eurovision_Song_Contest_1969",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Madrid 1969: The one-off result split four ways",
+            "editeur": "Eurovision.com (UER)",
+            "url": "https://www.eurovision.com/stories/madrid-1969-the-one-off-result-split-four-ways/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Europe (UER)",
+        "recit": "L'Union européenne de radio-télévision, organisatrice du concours, présente 1969 comme un résultat « unique », partagé entre quatre pays.",
+        "sources": [
+          {
+            "titre": "50 years ago today: Four winners at Eurovision 1969 in Madrid",
+            "editeur": "Eurovision.tv (UER)",
+            "url": "https://eurovision.tv/story/fifty-years-since-four-way-tie-at-eurovision-1969",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Madrid 1969: The one-off result split four ways",
+            "editeur": "Eurovision.com (UER)",
+            "url": "https://www.eurovision.com/stories/madrid-1969-the-one-off-result-split-four-ways/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "France (fiche pays) (titre descriptif)",
+        "editeur": "Eurovision.tv (UER)",
+        "url": "https://eurovision.tv/country/france/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Eurovision: who are the French winners of the song contest?",
+        "editeur": "Sortiraparis",
+        "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/274999-eurovision-who-are-the-french-winners-of-the-song-contest",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Eurovision 2026: Bulgaria wins the contest, France finishes 11th, the full standings",
+        "editeur": "Sortiraparis",
+        "url": "https://www.sortiraparis.com/en/what-to-see-in-paris/concerts-music-festival/articles/275471-eurovision-2026-bulgaria-wins-the-contest-france-finishes-11th-the-full-rankings",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Bulgaria wins Eurovision Song Contest in Vienna (titre descriptif)",
+        "editeur": "RTÉ",
+        "url": "https://www.rte.ie/entertainment/2026/0516/1573733-bulgaria-wins-eurovision-song-contest-in-vienna/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
   }
 ]

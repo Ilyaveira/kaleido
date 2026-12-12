@@ -1506,5 +1506,230 @@
         }
       ]
     }
+  },
+  {
+    "id": "qcm-grippe-espagnole-nom",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 1,
+    "question": "Pourquoi la pandémie de grippe de 1918 a-t-elle été appelée « grippe espagnole » ?",
+    "choix": [
+      "Parce que les premiers cas connus ont été observés à Madrid",
+      "Parce que l'Espagne, neutre, ne censurait pas sa presse, qui en parlait librement",
+      "Parce que des soldats espagnols l'ont apportée sur le front",
+      "Parce qu'un médecin espagnol a identifié le virus"
+    ],
+    "bonneReponse": 1,
+    "explication": "L'Espagne ne participait pas à la Première Guerre mondiale. Sa presse, qui échappait à la censure de guerre, a parlé librement de l'épidémie, et de la maladie du roi Alphonse XIII. Les pays en guerre, eux, minimisaient l'épidémie. L'Espagne a donc paru en être le foyer. L'origine réelle du virus n'est pas établie : certains chercheurs avancent le Kansas, aux États-Unis.",
+    "ailleurs": [
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "recit": "À Madrid, où les premiers cas sont signalés en mai 1918, la maladie est surnommée « le soldat de Naples » (soldado de Nápoles), d'après un air entraînant de la zarzuela La canción del olvido, de José Serrano.",
+        "sources": [
+          {
+            "titre": "La pandemia de gripe de 1918 en Madrid (titre descriptif)",
+            "editeur": "Instituto de Salud Carlos III, dépôt REPISALUD",
+            "url": "https://repisalud.isciii.es/bitstream/20.500.12105/7502/1/PandemiaGripe%201918Madrid_2018.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Spanish Flu: how the deadly pandemic impacted musicians",
+            "editeur": "Classical Music (BBC Music Magazine)",
+            "url": "https://www.classical-music.com/features/articles/spanish-flu-impacted-musicians/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Organisation mondiale de la santé",
+        "recit": "Dans ses bonnes pratiques pour nommer les nouvelles maladies infectieuses, publiées le 8 mai 2015, l'OMS cite « Spanish Flu » parmi les noms géographiques à éviter, car ils peuvent stigmatiser des pays ou des peuples.",
+        "sources": [
+          {
+            "titre": "WHO issues best practices for naming new human infectious diseases",
+            "editeur": "Organisation mondiale de la santé",
+            "url": "https://www.who.int/news-room/detail/08-05-2015-who-issues-best-practices-for-naming-new-human-infectious-diseases",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Pourquoi l'appelle-t-on « grippe espagnole » ? (titre descriptif)",
+        "editeur": "History.com",
+        "url": "https://www.history.com/articles/why-was-it-called-the-spanish-flu",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The Origin Of The Name ‘Spanish Flu’",
+        "editeur": "Science Friday",
+        "url": "https://www.sciencefriday.com/articles/the-origin-of-the-spanish-flu/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-jeanne-arc-tribunal",
+    "format": "vrai-faux-selon",
+    "categorie": "histoire",
+    "sousCategorie": "Moyen Âge",
+    "difficulte": 2,
+    "affirmation": "Jeanne d'Arc a été jugée et condamnée par les Anglais.",
+    "enFrance": "Le récit courant retient que Jeanne d'Arc a été « brûlée par les Anglais » à Rouen, en 1431.",
+    "verdict": "nuance",
+    "explication": "Prise à Compiègne par les Bourguignons, Jeanne est remise aux Anglais, qui tiennent Rouen. Mais elle est jugée par un tribunal d'Église, selon la procédure inquisitoriale. Il est présidé par Pierre Cauchon, évêque de Beauvais, avec le vice-inquisiteur Jean Le Maistre, et composé de clercs fidèles au camp anglo-bourguignon. Les maîtres de l'université de Paris sont consultés. C'est un procès d'Église, mais aussi un procès politique. Jeanne est brûlée le 30 mai 1431, place du Vieux-Marché. En 1456, au terme d'un procès en nullité ouvert à la demande de sa mère, cette condamnation est annulée.",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le ministère de la Justice présente le procès de 1431 et ses acteurs, à commencer par Pierre Cauchon, qui le préside. L'Encyclopædia Universalis précise que Cauchon, réfugié à Rouen devant l'avance des troupes de Charles VII, y préside un tribunal « constitué de clercs fidèles aux Anglo-Bourguignons ».",
+        "sources": [
+          {
+            "titre": "Le procès de Jeanne d'Arc (titre descriptif)",
+            "editeur": "Ministère de la Justice",
+            "url": "https://www.justice.gouv.fr/actualites/actualite/proces-jeanne-darc",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "JEANNE D'ARC (1412-1431)",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/jeanne-d-arc/2-les-proces/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "CAUCHON PIERRE (1371 env.-1442)",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/pierre-cauchon/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Dans Henry VI, première partie, les Anglais de Shakespeare traitent « Joan la Pucelle » de sorcière dès le début, et elle est conduite au bûcher comme une sorcière orgueilleuse et débauchée. Au XXe siècle, le regard change : une statue de Jeanne est installée dans la cathédrale anglicane de Winchester, non loin du tombeau du cardinal Henry Beaufort, son ancien adversaire, en 1923 selon le Catholic Herald, en 1922 selon d'autres sources.",
+        "sources": [
+          {
+            "titre": "Henry VI, Part 1 : annexe « Joan la Pucelle, or Joan of Arc » (titre descriptif)",
+            "editeur": "Folger Shakespeare Library",
+            "url": "https://www.folger.edu/explore/shakespeares-works/henry-vi-part-1/appendix-joan-la-pucelle-or-joan-of-arc/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La statue de Jeanne d'Arc dans la cathédrale de Winchester (titre descriptif)",
+            "editeur": "Catholic Herald",
+            "url": "https://catholicherald.co.uk/?p=16628",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Henry Beaufort",
+            "editeur": "Wikiwand / Wikipédia (en)",
+            "url": "https://wikiwand.com/en/articles/Henry_Beaufort",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-independance-inde-pakistan",
+    "format": "qui-dit-quoi",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "question": "Quel jour chaque pays fête-t-il son indépendance de 1947 ?",
+    "regards": [
+      {
+        "pays": "Inde",
+        "code": "IN",
+        "reponse": "Le 15 août",
+        "recit": "L'Inde fête son indépendance le 15 août. Depuis 2021, un avis du ministère de l'Intérieur fait aussi du 14 août la « Journée du souvenir des horreurs de la Partition », en mémoire des personnes tuées ou déplacées lors du partage.",
+        "sources": [
+          {
+            "titre": "Same Birth, Different Dates: Why India And Pakistan Mark Independence Days Separately",
+            "editeur": "Outlook India",
+            "url": "https://www.outlookindia.com/national/same-birth-different-dates-why-india-and-pakistan-mark-independence-days-separately",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Communiqué sur la Journée du souvenir des horreurs de la Partition (titre descriptif)",
+            "editeur": "Press Information Bureau, gouvernement de l'Inde",
+            "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1745768",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Le 14 août sera la Journée du souvenir des horreurs de la Partition (titre descriptif)",
+            "editeur": "Bureau du Premier ministre de l'Inde",
+            "url": "https://www.pmindia.gov.in/en/news_updates/in-memory-of-the-struggles-and-sacrifices-of-our-people-14th-august-will-be-observed-as-partition-horrors-remembrance-day-pm/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Le ministère de l'Intérieur fixe au 14 août la Journée du souvenir des horreurs de la Partition (titre descriptif)",
+            "editeur": "Deccan Herald",
+            "url": "https://www.deccanherald.com/india/home-ministry-notifies-august-14-as-partition-horrors-remembrance-day-1019721.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pakistan",
+        "code": "PK",
+        "reponse": "Le 14 août",
+        "recit": "Le Pakistan fête son indépendance le 14 août. Pourtant, ses premiers timbres commémoratifs, de juillet 1948, portaient « 15th August 1947 ». Le changement est décidé en 1948. Les raisons avancées varient selon les sources : la cérémonie de transfert du pouvoir, tenue à Karachi le 14 août 1947, ou la coïncidence de la nuit du 14 au 15 avec le 27e jour du ramadan. Le quotidien Dawn a rappelé en 2015 que, selon les sources historiques, le pays n'est pas né le 14 août.",
+        "sources": [
+          {
+            "titre": "August 15 — Pakistan's Independence Day",
+            "editeur": "Dawn",
+            "url": "https://www.dawn.com/news/1199235/august-15-pakistans-independence-day",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Why Jinnah shifted Independence Day to August 14",
+            "editeur": "Geo News",
+            "url": "https://www.geo.tv/latest/618284-why-jinnah-shifted-independence-day-to-august-14",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Juridiquement, la date est la même pour les deux pays : l'Indian Independence Act, voté par le Parlement britannique, crée les deux dominions de l'Inde et du Pakistan à compter du 15 août 1947, le « jour fixé » (appointed day). La célébration pakistanaise du 14 août résulte d'une décision prise en 1948.",
+      "sources": [
+        {
+          "titre": "Indian Independence Act 1947, section 1 (titre descriptif)",
+          "editeur": "legislation.gov.uk (Royaume-Uni)",
+          "url": "https://legislation.gov.uk/ukpga/Geo6/10-11/30/section/1",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "August 15 — Pakistan's Independence Day",
+          "editeur": "Dawn",
+          "url": "https://www.dawn.com/news/1199235/august-15-pakistans-independence-day",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
   }
 ]

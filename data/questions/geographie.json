@@ -862,5 +862,585 @@
         "verification": "extrait"
       }
     ]
+  },
+  {
+    "id": "qcm-jiaozi-premier-billet",
+    "format": "qcm",
+    "categorie": "geographie",
+    "sousCategorie": "Économie et monnaies",
+    "difficulte": 2,
+    "question": "Dans quel pays un État a-t-il émis le premier papier-monnaie ?",
+    "choix": [
+      "Suède",
+      "Angleterre",
+      "Chine",
+      "Italie (Venise)"
+    ],
+    "bonneReponse": 2,
+    "explication": "Sous la dynastie Song, des marchands du Sichuan émettent des billets privés, les jiaozi. En 1023, le pouvoir crée à Chengdu un bureau qui en prend le contrôle ; selon les sources, l'émission officielle date de 1023 ou de 1024. Aucun de ces billets n'a survécu : on n'en connaît qu'une planche d'impression.",
+    "ailleurs": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Le média chinois The Paper consacre un article au millénaire de l'émission des « jiaozi officiels », présentés comme le premier papier-monnaie émis par un État. Des sources chinoises distinguent le bureau créé en 1023 de la première émission officielle, datée de 1024.",
+        "sources": [
+          {
+            "titre": "初见纸币——写在官营交子发行1000年之际",
+            "editeur": "The Paper (澎湃新闻)",
+            "url": "https://m.thepaper.cn/detail/26862585",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Suède",
+        "code": "SE",
+        "recit": "La Riksbank, banque centrale suédoise, revendique pour son ancêtre, la Stockholms Banco de Johan Palmstruch, les « premiers billets de banque d'Europe », en 1661. Elle parle bien de l'Europe, pas du monde.",
+        "sources": [
+          {
+            "titre": "1661 - First banknotes in Europe",
+            "editeur": "Sveriges Riksbank",
+            "url": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "First paper money",
+        "editeur": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/first-paper-money/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Papier-monnaie dans la Chine des Song",
+        "editeur": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/trans/fr/2-3002/papier-monnaie-dans-la-chine-des-song/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Jiaozi (currency)",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Jiaozi_(currency)",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-dollar-ville-allemande",
+    "format": "vrai-faux-selon",
+    "categorie": "geographie",
+    "sousCategorie": "Économie et monnaies",
+    "difficulte": 2,
+    "affirmation": "Le dollar doit son nom à une ville allemande.",
+    "enFrance": "Le Dictionnaire de l'Académie française présente « dollar » comme un mot anglais qui désignait d'abord le thaler, emprunté au bas allemand « daler ».",
+    "verdict": "nuance",
+    "explication": "Le mot vient bien de l'allemand : « dollar » abrège « Joachimsthaler », la pièce d'argent frappée à partir de 1520 (1519 selon certaines sources) à Sankt Joachimsthal. Mais cette ville minière germanophone se trouvait dans le royaume de Bohême : c'est aujourd'hui Jáchymov, en Tchéquie. Le mot est passé par le bas allemand « daler », puis par l'anglais.",
+    "regards": [
+      {
+        "pays": "Tchéquie",
+        "code": "CZ",
+        "recit": "Pour les 500 ans du « tolar de Jáchymov », la Banque nationale tchèque émet le 8 janvier 2020 une pièce commémorative en argent. Elle rappelle que la frappe a été autorisée le 9 janvier 1520. La radio publique tchèque présente ce tolar comme l'ancêtre du dollar américain.",
+        "sources": [
+          {
+            "titre": "Commemorative silver coin to mark the 500th anniversary of the start of the minting of the Jáchymov thaler",
+            "editeur": "Česká národní banka",
+            "url": "https://www.cnb.cz/en/banknotes-and-coins/numismatics/commemorative-silver-coins/2020/commemorative-silver-coin-to-mark-the-500th-anniversary-of-the-start-of-the-minting-of-the-jachymov-thaler/index.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Predecessor of US dollar minted 500 years ago in Jáchymov",
+            "editeur": "Radio Prague International",
+            "url": "https://english.radio.cz/predecessor-us-dollar-minted-500-years-ago-jachymov-8111166",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Le dictionnaire américain Merriam-Webster raconte la même filiation, de Joachimsthal au dollar. Les colons anglais d'Amérique employaient déjà le mot dans les années 1580 pour désigner le peso espagnol, la « pièce de huit ».",
+        "sources": [
+          {
+            "titre": "Why do we call it a 'dollar'?",
+            "editeur": "Merriam-Webster",
+            "url": "https://www.merriam-webster.com/wordplay/why-do-we-call-it-a-dollar",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Dollar (étymologie, titre descriptif)",
+            "editeur": "Etymonline",
+            "url": "https://www.etymonline.com/fr/word/dollar",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Article « dollar », 10e édition (titre descriptif)",
+        "editeur": "Dictionnaire de l'Académie française",
+        "url": "https://dictionnaire-academie.fr/article/B0D2974-A",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Thaler (étymologie, titre descriptif)",
+        "editeur": "Etymonline",
+        "url": "https://www.etymonline.com/word/thaler",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-reagan-ibn-khaldoun",
+    "format": "qcm",
+    "categorie": "geographie",
+    "sousCategorie": "Économie et monnaies",
+    "difficulte": 3,
+    "question": "En 1981, pour défendre ses baisses d'impôts, Ronald Reagan cite un penseur du XIVe siècle. Lequel ?",
+    "choix": [
+      "Thomas d'Aquin",
+      "Ibn Battuta",
+      "Ibn Khaldoun",
+      "Machiavel"
+    ],
+    "bonneReponse": 2,
+    "explication": "Lors d'une conférence de presse du 1er octobre 1981, Reagan cite Ibn Khaldoun (1332-1406) : au début d'une dynastie, l'impôt rapporte beaucoup avec des taux faibles ; à la fin, il rapporte peu avec des taux élevés. L'économiste Arthur Laffer a lui-même reconnu cette filiation. Les auteurs débattent toutefois de la portée du rapprochement : la Muqaddima ne contient pas de « courbe ».",
+    "ailleurs": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Le Cato Institute, think tank libéral, présente Ibn Khaldoun comme « le penseur musulman qui a inspiré Reagan », cité pour défendre l'économie de l'offre.",
+        "sources": [
+          {
+            "titre": "The Muslim thinker who inspired Reagan (titre descriptif)",
+            "editeur": "Cato Institute",
+            "url": "https://www.cato.org/commentary/muslim-thinker-who-inspired-reagan",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Laffer curve was discovered by medieval Islamic philosopher (titre descriptif)",
+            "editeur": "Foundation for Economic Education",
+            "url": "https://fee.org/articles/the-laffer-curve-was-discovered-by-medieval-islamic-philosopher/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Tunisie",
+        "code": "TN",
+        "recit": "Son portrait figurait sur le billet de 10 dinars émis en 1994. La presse tunisienne rappelle aussi son influence revendiquée sur la politique fiscale de Reagan.",
+        "sources": [
+          {
+            "titre": "Tunisia 10 Dinars 1994",
+            "editeur": "Banknotes.com",
+            "url": "https://www.banknotes.com/tn87.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Comment Ibn Khaldoun a-t-il influencé la politique fiscale de Reagan ?",
+            "editeur": "Kapitalis",
+            "url": "https://kapitalis.com/tunisie/2018/04/11/comment-ibn-khaldoun-a-t-il-influence-la-politique-fiscale-de-reagan/embed/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Au Royaume-Uni, la figure mise en avant est Adam Smith : la Banque d'Angleterre lui consacre le billet de 20 livres mis en circulation le 13 mars 2007. C'est le premier Écossais sur un billet de la Banque d'Angleterre.",
+        "sources": [
+          {
+            "titre": "Launch Date for the New 'Adam Smith' £20 Banknote",
+            "editeur": "Bank of England",
+            "url": "https://www.bankofengland.co.uk/news/2007/february/launch-date-for-the-new-adam-smith-20-banknote",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Glasgow University luminary becomes first Scot on Bank of England note",
+            "editeur": "University of Glasgow",
+            "url": "https://www.gla.ac.uk/news/archiveofnews/2007/march/headline_28714_en.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Ibn Khaldun: an Arab scholar 21st-century politicians could learn from (titre descriptif)",
+        "editeur": "Foundation for Economic Education",
+        "url": "https://fee.org/articles/ibn-khaldun-an-arab-scholar-21st-century-politicians-could-learn-from/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-turkiye-onu",
+    "format": "qcm",
+    "categorie": "geographie",
+    "sousCategorie": "Pays et capitales",
+    "difficulte": 1,
+    "question": "En 2022, quel pays a demandé à l'ONU d'être désigné, en anglais comme ailleurs, par son nom dans sa propre langue ?",
+    "choix": [
+      "La Grèce",
+      "La Turquie",
+      "L'Iran",
+      "L'Égypte"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le ministre turc des Affaires étrangères a demandé au secrétaire général d'employer le nom « Türkiye ». La lettre est datée du 26 mai 2022 selon le registre de l'ONU ; la presse la dit reçue début juin. Le porte-parole de l'ONU, Stéphane Dujarric, a indiqué que le changement prenait effet dès réception.",
+    "ailleurs": [
+      {
+        "pays": "Turquie",
+        "code": "TR",
+        "recit": "Selon la presse, Ankara veut ainsi « renforcer » l'image et la culture du pays. La lettre est enregistrée par l'ONU.",
+        "sources": [
+          {
+            "titre": "Turkey applies for official name change to 'strengthen' country's brand, culture",
+            "editeur": "Fox News",
+            "url": "https://noticias.foxnews.com/world/turkey-official-name-change-strengthen-brand-culture.amp",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Lettre de la Turquie au secrétaire général sur le nom « Türkiye » (titre descriptif)",
+            "editeur": "Bibliothèque numérique des Nations unies",
+            "url": "https://digitallibrary.un.org/record/1282255?ln=en",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Côte d'Ivoire",
+        "code": "CI",
+        "recit": "En 1985, la Côte d'Ivoire informe l'ONU de son nom officiel et demande qu'il ne soit plus traduit (« Ivory Coast », « Costa de Marfil »). Une note du CSIS date cette démarche de 1986 : 1985 ou 1986 selon les sources.",
+        "sources": [
+          {
+            "titre": "Page de l'ONU sur les États membres : Côte d'Ivoire (titre descriptif)",
+            "editeur": "Nations unies",
+            "url": "https://www.un.org/en/node/123846",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Africa Notes: Côte d'Ivoire at 27 - April 1987",
+            "editeur": "CSIS",
+            "url": "https://www.csis.org/publication/africa-notes-cote-divoire-27-april-1987",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Turkey will now be known as Türkiye (at least at the U.N.)",
+            "editeur": "NPR",
+            "url": "https://www.npr.org/2022/06/02/1102596510/turkey-changes-name-turkiye-united-nations",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Eswatini",
+        "code": "SZ",
+        "recit": "Le 19 avril 2018, pour les 50 ans de l'indépendance, le roi Mswati III rebaptise le Swaziland « royaume d'Eswatini », « pays des Swazis » : un retour au nom précolonial.",
+        "sources": [
+          {
+            "titre": "Swaziland gets a name change: call it Eswatini now (titre descriptif)",
+            "editeur": "NPR",
+            "url": "https://www.npr.org/sections/thetwo-way/2018/04/20/604000612/swaziland-gets-a-name-change-call-it-eswatini-now",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Swaziland king changes country’s name to Kingdom of Eswatini",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2018/04/swaziland-king-country-kingdom-eswatini-180419171456858.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Turkey asks United Nations to officially refer to it as Türkiye (titre descriptif)",
+        "editeur": "Euronews",
+        "url": "https://www.euronews.com/2022/06/02/turkey-asks-united-nations-to-officially-refer-to-it-as-turkiye",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-krung-thep",
+    "format": "devine-pays",
+    "categorie": "geographie",
+    "sousCategorie": "Villes du monde",
+    "difficulte": 1,
+    "consigne": "Dans quel pays la capitale porte-t-elle officiellement ce nom ?",
+    "extrait": "« Krung Thep Maha Nakhon »",
+    "original": "กรุงเทพมหานคร (Krung Thep Maha Nakhon)",
+    "choix": [
+      "Laos",
+      "Cambodge",
+      "Thaïlande",
+      "Birmanie"
+    ],
+    "bonneReponse": 2,
+    "explication": "C'est le nom thaï de Bangkok, que les Thaïs abrègent souvent en « Krung Thep ». La forme cérémonielle complète compte 168 lettres en transcription (169 selon certaines sources) : le Guinness World Records y voit le plus long nom de lieu du monde.",
+    "regards": [
+      {
+        "pays": "Thaïlande",
+        "code": "TH",
+        "recit": "En février 2022, le gouvernement approuve une proposition de l'Office de la Société royale : écrire « Krung Thep Maha Nakhon (Bangkok) » au lieu de « Krung Thep Maha Nakhon; Bangkok ». Devant les titres annonçant un changement de nom, la Société royale et le gouvernement précisent que les deux noms restent valables et que seule la ponctuation change.",
+        "sources": [
+          {
+            "titre": "Bangkok will be officially called Krung Thep Maha Nakhon (titre descriptif)",
+            "editeur": "Bangkok Post",
+            "url": "https://www.bangkokpost.com/thailand/general/2265087/bangkok-will-be-officially-called-krung-thep-maha-nakhon",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "City name row stings ORST (titre descriptif)",
+            "editeur": "Bangkok Post",
+            "url": "https://www.bangkokpost.com/thailand/general/2265291/city-name-row-stings-orst",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Bangkok can also be called 'Krung Thep Maha Nakhon'",
+            "editeur": "The Nation Thailand",
+            "url": "https://www.nationthailand.com/in-focus/40012394",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Longest place name",
+        "editeur": "Guinness World Records",
+        "url": "https://guinnessworldrecords.com/world-records/67273-longest-place-name",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Bangkok’s epic name: The longest city name in the world",
+        "editeur": "The Nation Thailand",
+        "url": "https://www.nationthailand.com/life/art-culture/40052670",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-noms-allemagne",
+    "format": "qui-dit-quoi",
+    "categorie": "geographie",
+    "sousCategorie": "Pays et capitales",
+    "difficulte": 2,
+    "question": "D'où vient le nom que chaque langue donne à l'Allemagne ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "D'un peuple : les Alamans",
+        "recit": "« Allemagne » vient du nom des Alamans, une confédération germanique voisine des Francs. Le Dictionnaire de l'Académie fait remonter « alémanique » à l'ancien haut allemand Alaman, « allemand ».",
+        "sources": [
+          {
+            "titre": "Allemande (étymologie, titre descriptif)",
+            "editeur": "Etymonline",
+            "url": "https://www.etymonline.com/fr/word/allemande",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article « alémanique », 9e édition (titre descriptif)",
+            "editeur": "Dictionnaire de l'Académie française",
+            "url": "https://dictionnaire-academie.fr/article/A9A1125",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "reponse": "D'un mot signifiant « du peuple »",
+        "recit": "« Deutschland » vient de l'ancien haut allemand diutisk, « qui appartient au peuple » (diot, « peuple »). Le mot a d'abord désigné la langue du peuple, par opposition au latin des lettrés.",
+        "sources": [
+          {
+            "titre": "Wahrig Herkunftswörterbuch",
+            "editeur": "wissen.de",
+            "url": "https://www.wissen.de/wortherkunft/deutsch",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Wie Deutschland zu seinem Namen kam (titre descriptif)",
+            "editeur": "Universitas, Université de Fribourg",
+            "url": "https://www.unifr.ch/universitas/de/ausgaben/2024/allemagne/wie-deutschland-zu-seinem-namen-kam.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pologne",
+        "code": "PL",
+        "reponse": "D'un mot signifiant « muet »",
+        "recit": "« Niemcy » est rattaché par une grande partie des historiens de la langue à l'adjectif niemy, « muet » : celui qu'on ne comprend pas. Le Centre national de la culture polonais précise que cela ne veut pas dire que les Allemands ne parlaient pas. Cette explication est largement admise, mais pas incontestée.",
+        "sources": [
+          {
+            "titre": "CZY NIEMCY SA NIEMI",
+            "editeur": "Narodowe Centrum Kultury",
+            "url": "https://nck.pl/projekty-kulturalne/projekty/ojczysty-dodaj-do-ulubionych/ciekawostki-jezykowe/CZY_NIEMCY_SA_NIEMI_.ajax",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Polskie nazwy geograficzne z naglosowym Niem-//Nieme-",
+            "editeur": "Université de Łódź (dépôt institutionnel)",
+            "url": "https://repozytorium.uni.lodz.pl/handle/11089/16331",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Finlande",
+        "code": "FI",
+        "reponse": "D'un peuple : les Saxons",
+        "recit": "« Saksa » vient du nom des Saxons, peuple germanique du nord de l'actuelle Allemagne. L'estonien dit de même « Saksamaa », « pays des Saxons ».",
+        "sources": [
+          {
+            "titre": "Saksere (titre descriptif)",
+            "editeur": "Lex.dk (Den Store Danske)",
+            "url": "https://lex.dk/saksere",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "saksa (titre descriptif)",
+            "editeur": "Wiktionary (en)",
+            "url": "https://en.wiktionary.org/wiki/saksa",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Chaque langue a nommé l'Allemagne d'après ce qu'elle en connaissait : un peuple voisin (Alamans, Saxons), la langue du peuple (diutisk), ou l'incompréhension (niemy). Toutes ces étymologies sont admises ; celle du polonais reste discutée par certains auteurs.",
+      "sources": [
+        {
+          "titre": "Names of Germany",
+          "editeur": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Names_of_Germany",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Article d'Idzi Panic sur le nom « Niemcy » dans les sources du haut Moyen Âge (titre descriptif)",
+          "editeur": "Ebookpoint (extrait)",
+          "url": "https://ebookpoint.pl/pobierz-fragment/der-westslawische-name-niemcy-fur-deutsche-und-deutschland-im-schrifttum-des-fruhmittelalters-idzi-panic,e_1g4l/pdf",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vf-amerique-vespucci",
+    "format": "vrai-faux-selon",
+    "categorie": "geographie",
+    "sousCategorie": "Pays et capitales",
+    "difficulte": 1,
+    "affirmation": "L'Amérique doit son nom au navigateur Amerigo Vespucci.",
+    "enFrance": "Saint-Dié-des-Vosges se présente comme la « marraine de l'Amérique » : c'est là qu'a été préparée la carte de 1507 qui porte pour la première fois le nom « America ».",
+    "verdict": "vrai",
+    "explication": "Sur sa carte du monde de 1507, Martin Waldseemüller nomme le nouveau continent « America », en l'honneur de Vespucci. Il reconnaît ainsi à Vespucci l'idée qu'un nouveau continent avait été découvert. Waldseemüller abandonne pourtant ce nom sur ses cartes suivantes, dont la Carta Marina de 1516. Le nom s'est imposé malgré lui.",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "La carte est issue des travaux du « Gymnase vosgien », un cercle de savants fondé vers 1500 à Saint-Dié. Selon l'historien Julien Desprez (université de Lorraine), le titre de « marraine de l'Amérique » a été forgé par des érudits locaux dans le dernier tiers du XIXe siècle, après trois siècles d'oubli.",
+        "sources": [
+          {
+            "titre": "Article de Julien Desprez sur Saint-Dié, « marraine de l'Amérique » (titre descriptif)",
+            "editeur": "HAL, université de Lorraine",
+            "url": "https://hal.univ-lorraine.fr/hal-03104709v1/document",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La plus ancienne carte représentant l’Amérique est vosgienne",
+            "editeur": "INA",
+            "url": "https://fresques.ina.fr/panorama-grand-est/fiche-media/GRDEST00208/la-plus-ancienne-carte-representant-l-amerique-est-vosgienne.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "La Bibliothèque du Congrès a acheté en 2003 le seul exemplaire connu de la carte. Elle la présente comme « l'acte de naissance de l'Amérique ».",
+        "sources": [
+          {
+            "titre": "Page d'exposition sur la carte de Waldseemüller (titre descriptif)",
+            "editeur": "Library of Congress",
+            "url": "https://www.loc.gov/rr/geogmap/waldexh.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The birth certificate for America (titre descriptif)",
+            "editeur": "Library of Congress (blog)",
+            "url": "https://blogs.loc.gov/loc/2021/06/the-birth-certificate-for-america/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Bulletin d'information sur l'acquisition de la carte (titre descriptif)",
+            "editeur": "Library of Congress",
+            "url": "https://loc.gov/loc/lcib/0309/maps.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Map Universalis cosmographia secundum Ptholomaei traditionem et Americi Vespucii alioru[m]que lustrationes Entire map",
+        "editeur": "Library of Congress",
+        "url": "https://www.loc.gov/resource/g3200.ct000725",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
   }
 ]

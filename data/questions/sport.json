@@ -70,7 +70,7 @@
     "affirmation": "Le basket-ball est une invention américaine.",
     "enFrance": "Le basket est souvent présenté comme un sport né aux États-Unis, comme le baseball ou le football américain.",
     "verdict": "nuance",
-    "explication": "Le jeu est bien né aux États-Unis : il a été créé en 1891 à l'école de formation de la YMCA de Springfield (Massachusetts), où le premier match est généralement daté du 21 décembre 1891. Mais son inventeur, James Naismith, est un Canadien, né en 1861 près d'Almonte (Ontario). Le Canada le compte parmi ses « personnes d'importance historique nationale ».",
+    "explication": "Le jeu est bien né aux États-Unis : il a été créé en 1891 à l'école de formation de la YMCA de Springfield (Massachusetts), où le premier match est généralement daté du 21 décembre 1891 (du 15 selon quelques sources). Mais son inventeur, James Naismith, est un Canadien, né en 1861 près d'Almonte (Ontario). Le Canada le compte parmi ses « personnes d'importance historique nationale ».",
     "regards": [
       {
         "pays": "États-Unis",
@@ -103,7 +103,7 @@
       {
         "pays": "Canada",
         "code": "CA",
-        "recit": "Parcs Canada a désigné Naismith « personne d'importance historique nationale », au titre de la Loi sur les lieux et monuments historiques. L'Encyclopédie canadienne rappelle qu'il est né près d'Almonte et qu'il inventa le jeu comme instructeur à Springfield. Bibliothèque et Archives Canada souligne que plusieurs participants au premier match étaient aussi des étudiants canadiens.",
+        "recit": "Parcs Canada a désigné Naismith « personne d'importance historique nationale », au titre de la Loi sur les lieux et monuments historiques. L'Encyclopédie canadienne rappelle qu'il est né près d'Almonte et qu'il inventa le jeu comme instructeur à Springfield. Bibliothèque et Archives Canada souligne que plusieurs participants au premier match étaient aussi canadiens, dont l'un des deux capitaines, T. Duncan Patton, originaire de Montréal.",
         "sources": [
           {
             "titre": "Naismith, James, personne d'importance historique nationale",
@@ -141,6 +141,13 @@
         "titre": "James Naismith",
         "editeur": "Lemelson-MIT",
         "url": "https://lemelson.mit.edu/resources/james-naismith",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Naismith, James (Dictionnaire biographique du Canada)",
+        "editeur": "Université de Toronto / Université Laval",
+        "url": "https://www.biographi.ca/en/bio.php?id=9082",
         "consulte": "2026-12-12",
         "verification": "extrait"
       }
@@ -188,7 +195,7 @@
       {
         "pays": "France",
         "code": "FR",
-        "recit": "Webb Ellis est mort en 1872 à Menton, où il est enterré au cimetière du Vieux-Château. Sa tombe, retrouvée en 1958 par Ross McWhirter, est entretenue par la Fédération française de rugby selon la presse locale anglaise. Le comité d'organisation de la Coupe du monde France 2023 y a rendu hommage.",
+        "recit": "Webb Ellis est mort en 1872 à Menton, où il est enterré au cimetière du Vieux-Château. Sa tombe, retrouvée en 1958 par Ross McWhirter (1959 selon certaines sources), est aujourd'hui entretenue par la Fédération française de rugby, selon des sources britanniques. Le comité d'organisation de la Coupe du monde France 2023 y a rendu hommage.",
         "sources": [
           {
             "titre": "France 2023 pays tribute to William Webb Ellis in Menton",
@@ -208,6 +215,13 @@
             "titre": "Rugby pioneer Webb-Ellis embraced by French resting place",
             "editeur": "eNCA / AFP",
             "url": "https://www.enca.com/sport/rugby-pioneer-webb-ellis-embraced-french-resting-place",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "William Webb Ellis (source secondaire)",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/William_Webb_Ellis",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -265,25 +279,39 @@
             "url": "https://swedishlapland.com/stories/ski-in-swedish-lapland",
             "consulte": "2026-12-12",
             "verification": "extrait"
+          },
+          {
+            "titre": "Kalvträskskidan",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Kalvtr%C3%A4skskidan",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
           }
         ]
       },
       {
         "pays": "Chine",
         "code": "CN",
-        "recit": "En janvier 2015, une « Déclaration d'Altaï », signée selon la presse d'État chinoise par des experts de 18 pays, désigne la région d'Altaï (Xinjiang) comme la plus ancienne région de ski au monde. Elle s'appuie sur des peintures rupestres que les sources chinoises datent de 10 000 à 12 000 ans. Un musée de l'origine du ski y a ouvert en 2025.",
+        "recit": "Le 18 janvier 2015, une « Déclaration d'Altaï », signée selon la presse chinoise par plus de 30 chercheurs de 18 pays, dont la Norvège, désigne la région d'Altaï (Xinjiang) comme la plus ancienne région de ski au monde. Elle s'appuie sur des peintures rupestres découvertes en 2005, qui montrent des chasseurs à skis. Leur âge est discuté : plus de 10 000 ans selon des archéologues chinois, entre 10 000 et 30 000 ans selon l'historien chinois du ski Shan Zhaojian, cité par Al Jazeera. Un musée de l'origine du ski y a ouvert en 2025.",
         "sources": [
           {
-            "titre": "Article sur la Déclaration d'Altaï (février 2022)",
+            "titre": "Article sur Altay et l'origine du ski (février 2022)",
             "editeur": "Global Times",
-            "url": "https://globaltimes.cn/page/202202/1250328.shtml",
+            "url": "https://globaltimes.cn/page/202202/1252354.shtml",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
           {
-            "titre": "From Hunting Grounds To Olympic Slopes",
-            "editeur": "Beijing Review",
-            "url": "https://www.pressreader.com/china/beijing-review/20220217/281981791012516",
+            "titre": "Article sur l'histoire du ski à Altay (17 février 2022)",
+            "editeur": "Science and Technology Daily (Chine)",
+            "url": "https://digitalpaper.stdaily.com/http_www.kjrb.com/ywtk/html/2022-02/17/content_530502.htm?div=1",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Preserving skiing's origins in China's remote west",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/gallery/2018/2/7/preserving-skiings-origins-in-chinas-remote-west-13",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
@@ -312,7 +340,7 @@
       "À Chamonix, site des premiers Jeux d'hiver"
     ],
     "bonneReponse": 2,
-    "explication": "La flamme a été allumée à Øvrebø, la ferme natale du skieur Sondre Norheim, à Morgedal (Telemark). La Norvège honorait ainsi ce qu'elle présente comme le « berceau du ski ». Le même rituel a été repris pour Squaw Valley en 1960 et pour Lillehammer en 1994. Le CIO qualifie la flamme de 1952 de « symbolique », puisqu'elle n'a pas été allumée à Olympie.",
+    "explication": "La flamme a été allumée à Øverbø, la ferme natale du skieur Sondre Norheim, à Morgedal (Telemark). La Norvège honorait ainsi ce qu'elle présente comme le « berceau du ski ». Le feu de Morgedal a de nouveau servi pour Squaw Valley en 1960, puis pour le relais national de Lillehammer en 1994. Le CIO qualifie la flamme de 1952 de « symbolique », puisqu'elle n'a pas été allumée à Olympie.",
     "ailleurs": [
       {
         "pays": "Norvège",
@@ -346,6 +374,13 @@
         "pays": "CIO (instance internationale)",
         "recit": "Le site du CIO décrit le relais de 1952 comme celui d'une flamme « symbolique » et non « olympique », car elle n'avait pas été allumée à Olympie.",
         "sources": [
+          {
+            "titre": "The torch relay makes its Winter Games debut",
+            "editeur": "Comité international olympique",
+            "url": "https://olympics.com/ioc/news/the-torch-relay-makes-its-winter-games-debut",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
           {
             "titre": "Oslo 1952 torch relay (page archivée)",
             "editeur": "Comité international olympique",
@@ -513,6 +548,22 @@
           }
         ]
       }
+    ],
+    "sources": [
+      {
+        "titre": "The London Gazette, n° 24072, p. 1537 (demandes de brevet, 1874)",
+        "editeur": "The London Gazette",
+        "url": "https://www.thegazette.co.uk/London/issue/24072/page/1537/data.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Walter Clopton Wingfield (source secondaire)",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Walter_Clopton_Wingfield",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
     ]
   },
   {
@@ -598,7 +649,7 @@
       "Empire byzantin"
     ],
     "bonneReponse": 1,
-    "explication": "Ce récit vient d'un court texte en moyen-perse (pehlevi), traditionnellement attribué à Bozorgmehr, vizir du roi sassanide Khosrow Ier (VIe siècle). Le jeu inventé en retour, le nēw-ardaxšīr, est le nard, ancêtre du backgammon. Certaines sources datent le texte du VIe siècle ; d'autres estiment qu'il a été mis par écrit plus tard, probablement au IXe siècle (datation non vérifiée sur l'article de l'Encyclopædia Iranica). Les spécialistes y voient une légende.",
+    "explication": "Ce récit vient d'un court texte en moyen-perse (pehlevi), traditionnellement attribué à Bozorgmehr, vizir du roi sassanide Khosrow Ier (VIe siècle). Le jeu inventé en retour, le nēw-ardaxšīr, est le nard, ancêtre du backgammon. La date de sa rédaction est discutée. Les spécialistes y voient un récit légendaire.",
     "regards": [
       {
         "pays": "Iran",
@@ -687,7 +738,7 @@
         "pays": "Pays-Bas",
         "code": "NL",
         "reponse": "Du colf néerlandais",
-        "recit": "Un manuscrit en moyen néerlandais de Jacob van Maerlant (1261) mentionne déjà un jeu de balle « mit ener coluen » (avec une crosse). Des historiens jugent que le colf a apporté certains éléments du golf. En revanche, un match de 1297 à Loenen, popularisé par l'historien Steven van Hengel, a été rejeté faute de sources par des historiens néerlandais du golf.",
+        "recit": "Un poème en moyen néerlandais de Jacob van Maerlant (1261) mentionne déjà un jeu de balle « mit ener coluen » (avec une crosse) ; certains historiens y voient plutôt un jeu proche du hockey. Des historiens jugent que le colf a apporté certains éléments du golf. Une partie jouée en 1297 à Loenen a longtemps passé pour la plus ancienne partie de colf connue ; elle est aujourd'hui remise en question.",
         "sources": [
           {
             "titre": "The Flemish and the game of golf",
@@ -697,9 +748,16 @@
             "verification": "extrait"
           },
           {
-            "titre": "1297 (analyse de la légende de Loenen)",
-            "editeur": "Golfgeschiedenis.nl",
-            "url": "https://static.golfgeschiedenis.nl/2190/2013--1297.pdf",
+            "titre": "Article sur la mention du colf en 1261 (Golfika)",
+            "editeur": "ancientgolf.dse.nl",
+            "url": "https://ancientgolf.dse.nl/pdfs/1261.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "History of golf (source secondaire)",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/History_of_golf",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -709,7 +767,7 @@
         "pays": "Chine",
         "code": "CN",
         "reponse": "Du chuiwan chinois",
-        "recit": "En 1991, le professeur Ling Hongling (université normale du Nord-Ouest, Lanzhou) publie un article affirmant que le golf vient du chuiwan (捶丸), un ancien jeu chinois de balle et de crosse. En 2006, des responsables de l'association chinoise de golf l'ont présenté comme « la mère du golf moderne ».",
+        "recit": "En 1991, le professeur Ling Hongling, de l'université de Lanzhou selon la presse, publie dans le bulletin de l'Australian Society for Sports History un article affirmant que le golf vient du chuiwan (捶丸), un ancien jeu chinois de balle et de crosse. Il s'appuie notamment sur un passage des Dongxuan Records. La presse chinoise décrit le chuiwan comme un jeu populaire sous les Song, doté sous les Yuan d'un traité de règles, le Wan Jing.",
         "sources": [
           {
             "titre": "China says it is the true home of golf",
@@ -729,6 +787,13 @@
             "titre": "Golf: China's ancient game?",
             "editeur": "China Daily",
             "url": "https://regional.chinadaily.com.cn/shandong/sdct/2017-11/06/c_521557.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Chuiwan (source secondaire)",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Chuiwan",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -777,7 +842,7 @@
       "Parce qu'ils détournaient les hommes du tir à l'arc"
     ],
     "bonneReponse": 3,
-    "explication": "La loi de Jacques II, du 6 mars 1457, porte sur les « wapinschaws », les revues d'armes, et veut que les hommes s'exercent au tir à l'arc plutôt qu'au football et au golf, qui doivent être « utterly cryit doune » (totalement proscrits). L'interdiction est répétée en 1471 et en 1491. Les sources divergent sur sa levée : avec le traité de paix perpétuelle de 1502, ou avec le soutien royal de Jacques IV.",
+    "explication": "La loi de Jacques II, datée du 6 mars 1457 par la Bibliothèque nationale d'Écosse (1458 selon d'autres sources), porte sur les « wapinschaws », les revues d'armes, et veut que les hommes s'exercent au tir à l'arc plutôt qu'au football et au golf, qui doivent être « utterly cryit doune » (totalement proscrits). L'interdiction est répétée en 1471 et en 1491. Selon la Bibliothèque nationale d'Écosse, les Écossais aisés jouaient pourtant au golf peu après : en 1502, Jacques IV achète lui-même des clubs.",
     "ailleurs": [
       {
         "pays": "Écosse",
@@ -802,6 +867,13 @@
       }
     ],
     "sources": [
+      {
+        "titre": "Golf in Scotland : banned (la loi de 1457)",
+        "editeur": "National Library of Scotland",
+        "url": "https://digital.nls.uk/golf-in-scotland/banned/1457-act.html",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
       {
         "titre": "Obscure origins",
         "editeur": "University of Chicago Library",
@@ -1012,7 +1084,7 @@
         "pays": "Écosse",
         "code": "GB",
         "reponse": "Kirkpatrick Macmillan (vers 1839)",
-        "recit": "Les Archives nationales d'Écosse présentent le forgeron Kirkpatrick Macmillan comme l'inventeur du vélocipède à pédales. La forge de Courthill, à Keir Mill, porte une plaque en son honneur. Le récit repose sur une campagne menée dans les années 1890 par un neveu, James Johnston.",
+        "recit": "Les Archives nationales d'Écosse présentent le forgeron Kirkpatrick Macmillan comme l'inventeur du vélocipède à pédales. La forge de Courthill, à Keir Mill, porte une plaque en son honneur. Le récit repose sur une campagne menée dans les années 1890 par un parent, James Johnston.",
         "sources": [
           {
             "titre": "Kirkpatrick McMillan (1812-1878)",
@@ -1040,7 +1112,7 @@
     ],
     "preuves": {
       "statut": "definition",
-      "texte": "La draisienne de Drais (1817) est bien attestée, mais elle n'a pas de pédales. L'ajout de pédales est attribué aux Michaux vers 1861, sur la foi de souvenirs familiaux de 1893. Les archives ne montrent pas de production avant 1867, et leur ancien employé Pierre Lallement obtient un brevet américain en 1866. La machine de Macmillan ne repose sur aucun document de l'époque : l'historien Alastair Dodds conclut qu'il n'a rien à voir avec l'invention du vélo tel qu'il s'est développé après 1860. La réponse dépend de ce qu'on appelle « bicyclette ».",
+      "texte": "La draisienne de Drais (1817) est bien attestée, mais elle n'a pas de pédales. L'ajout de pédales est attribué aux Michaux vers 1861, sur la foi de souvenirs familiaux de 1893 ; le Smithsonian juge impossible de dire avec certitude s'il revient à Pierre Michaux ou à son employé Pierre Lallement. Lallement obtient un brevet américain le 20 novembre 1866. La machine de Macmillan ne repose sur aucun document de l'époque, et l'historien Alastair Dodds conteste ce récit. La réponse dépend de ce qu'on appelle « bicyclette ».",
       "sources": [
         {
           "titre": "Old myths never die (Alastair Dodds)",
@@ -1053,6 +1125,13 @@
           "titre": "The development of the velocipede",
           "editeur": "Smithsonian Institution",
           "url": "https://dashboard.si.edu/spotlight/si-bikes/si-bikes-velocipede",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "US59915A, Improvement in velocipedes (P. Lallement, 1866)",
+          "editeur": "Google Patents",
+          "url": "https://patents.google.com/patent/US59915",
           "consulte": "2026-12-12",
           "verification": "extrait"
         },

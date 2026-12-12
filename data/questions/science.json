@@ -136,7 +136,7 @@
         "pays": "Russie",
         "code": "RU",
         "reponse": "Alexandre Popov",
-        "recit": "Le 7 mai 1895, à Saint-Pétersbourg, Alexandre Popov présente un récepteur (cohéreur) capable de détecter les ondes électromagnétiques. Ce n'est pas la transmission d'un message, et il ne dépose pas de brevet. Le 7 mai est le « Jour de la radio » en Russie depuis 1945.",
+        "recit": "Le 7 mai 1895, à Saint-Pétersbourg, Alexandre Popov présente un récepteur (cohéreur) capable de détecter les ondes électromagnétiques. Ce n'est pas la transmission d'un message, et il ne dépose pas de brevet. Le 7 mai est le « Jour de la radio » depuis une décision du gouvernement soviétique de mai 1945, pour les 50 ans de cette démonstration.",
         "sources": [
           {
             "titre": "Who Invented Radio: Guglielmo Marconi or Aleksandr Popov?",
@@ -268,7 +268,7 @@
         "pays": "Corée du Sud",
         "code": "KR",
         "reponse": "Le Jikji, 1377",
-        "recit": "Le Jikji, imprimé en 1377 au temple de Heungdeok-sa, est le plus ancien livre conservé imprimé en caractères métalliques mobiles, 78 ans avant la Bible de Gutenberg. Son seul volume connu est à la BnF. Des sources coréennes mentionnent une impression en caractères métalliques vers 1234, dont aucun exemplaire n'a survécu.",
+        "recit": "Le Jikji, imprimé en 1377 au temple de Heungdeok-sa, est le plus ancien livre conservé imprimé en caractères métalliques mobiles, 78 ans avant la Bible de Gutenberg. Son seul volume connu est à la BnF. Des sources coréennes mentionnent des impressions en caractères métalliques dès le XIIIe siècle, comme le Sangjeong gogeum yemun, dont aucun exemplaire n'a survécu.",
         "sources": [
           {
             "titre": "Le « Jikji », un trésor de l'imprimerie",
@@ -281,6 +281,13 @@
             "titre": "Buljo jikji simche yojeol (dossier de candidature)",
             "editeur": "UNESCO, Mémoire du monde",
             "url": "https://media.unesco.org/sites/default/files/webform/mow001/korea_buljo_jikj_simch_yo_jeol.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The invention of movable metal type: Goryeo technology and wisdom",
+            "editeur": "Google Arts & Culture",
+            "url": "https://artsandculture.google.com/story/zgXxwilonG6kIg",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -317,7 +324,7 @@
     "affirmation": "La pénicilline a été découverte par un Français, Ernest Duchesne, trente ans avant Fleming.",
     "enFrance": "Ernest Duchesne, médecin militaire lyonnais, est parfois présenté en France comme le précurseur français des antibiotiques.",
     "verdict": "faux",
-    "explication": "Dans sa thèse de 1897, Duchesne observe qu'une moisissure Penicillium élimine une bactérie en culture et protège des cobayes. Mais il n'isole aucune substance. Selon l'historien Gilbert Shama (2016), sa moisissure ne produisait très probablement pas de pénicilline. Fleming observe l'effet de la pénicilline en 1928 et publie en 1929. Florey et Chain en font un médicament à Oxford au début des années 1940, et le Nobel 1945 récompense les trois.",
+    "explication": "Dans sa thèse de 1897, Duchesne observe qu'une moisissure Penicillium élimine une bactérie en culture et protège des cobayes. Mais il n'isole aucune substance. Selon Gilbert Shama, de l'université de Loughborough (revue Endeavour, 2016), sa moisissure ne produisait très probablement pas de pénicilline. Fleming observe l'effet de la pénicilline en 1928 et publie en 1929. Florey et Chain en font un médicament à Oxford au début des années 1940, et le Nobel 1945 récompense les trois.",
     "regards": [
       {
         "pays": "France",
@@ -576,7 +583,7 @@
         "pays": "Allemagne",
         "code": "DE",
         "reponse": "Le Z3 de Konrad Zuse (1941)",
-        "recit": "Le Z3, mis en marche par Konrad Zuse à Berlin en mai 1941, est présenté par le Deutsches Museum comme le premier calculateur binaire programmable au monde. L'original a été détruit par les bombardements ; le musée de Munich expose une réplique construite en 1961 par l'entreprise de Zuse.",
+        "recit": "Le Z3, machine électromécanique à relais présentée par Konrad Zuse à Berlin le 12 mai 1941, est présenté par le Deutsches Museum comme le premier calculateur binaire programmable au monde. L'original a été détruit par les bombardements ; le musée de Munich expose une réplique construite en 1961 par l'entreprise de Zuse.",
         "sources": [
           {
             "titre": "Programmed for success: the history of the computer",
@@ -598,13 +605,6 @@
             "url": "https://deutschland.de/en/topic/business/innovation-technology/the-first-computer-came-from-germany",
             "consulte": "2026-12-12",
             "verification": "extrait"
-          },
-          {
-            "titre": "Z3 (computer)",
-            "editeur": "Wikipédia (en)",
-            "url": "https://EN.wikipedia.com/wiki/Z3_(computer)",
-            "consulte": "2026-12-12",
-            "verification": "extrait"
           }
         ]
       },
@@ -612,7 +612,7 @@
         "pays": "Royaume-Uni",
         "code": "GB",
         "reponse": "Colossus, à Bletchley Park (1944)",
-        "recit": "Colossus, construit pour casser le chiffre allemand Lorenz, fonctionne pour la première fois en décembre 1943 et rejoint Bletchley Park en janvier 1944. Historic England y voit le « premier ordinateur programmable au monde » ; on le décrit souvent comme le premier ordinateur électronique numérique programmable. Il se programmait par commutateurs et fiches, et non par un programme enregistré.",
+        "recit": "Colossus, construit pour casser le chiffre allemand Lorenz, fonctionne pour la première fois en décembre 1943 et rejoint Bletchley Park en janvier 1944. Historic England le dit « communément considéré » comme le premier ordinateur numérique programmable au monde ; GCHQ écrit que beaucoup y voient le premier ordinateur numérique. Il se programmait par commutateurs et fiches, et non par un programme enregistré.",
         "sources": [
           {
             "titre": "Where Was the World's First Programmable Computer Created?",
@@ -625,13 +625,6 @@
             "titre": "GCHQ celebrates 80 years of Colossus",
             "editeur": "GCHQ",
             "url": "https://www.gchq.gov.uk/news/colossus-80",
-            "consulte": "2026-12-12",
-            "verification": "extrait"
-          },
-          {
-            "titre": "Colossus computer",
-            "editeur": "Wikipédia (en)",
-            "url": "https://Wikipedia.com/wiki/Colossus_computer",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -665,9 +658,9 @@
       "texte": "Chaque machine est « première » selon un critère différent. Le Z3 est programmable mais électromécanique. Colossus est électronique et programmable, mais spécialisé dans le décryptage. L'ENIAC est électronique et généraliste, mais arrive plus tard. Aucun des trois n'enregistrait son programme en mémoire : l'EDSAC de Cambridge, en 1949, est souvent cité comme le premier à le faire en pratique.",
       "sources": [
         {
-          "titre": "Colossus computer",
-          "editeur": "Wikipédia (en)",
-          "url": "https://Wikipedia.com/wiki/Colossus_computer",
+          "titre": "Where Was the World's First Programmable Computer Created?",
+          "editeur": "Historic England",
+          "url": "https://historicengland.org.uk/listing/what-is-designation/heritage-highlights/worlds-first-programmable-computer/",
           "consulte": "2026-12-12",
           "verification": "extrait"
         },
@@ -729,7 +722,7 @@
         "pays": "Allemagne",
         "code": "DE",
         "reponse": "Lothar Meyer (1864-1870)",
-        "recit": "Les sources allemandes font de Lothar Meyer l'un des fondateurs du tableau périodique, avec Mendeleïev. Son manuel de 1864 contient déjà une table de 50 éléments regroupés par familles. Sa table complète, prête en 1868, n'est publiée qu'en 1870.",
+        "recit": "Les sources allemandes font de Lothar Meyer l'un des fondateurs du tableau périodique, avec Mendeleïev. Son manuel de 1864 contient déjà une table de 28 éléments classés en six familles selon leur valence. Sa table complète, prête en 1868, n'est publiée qu'en 1870.",
         "sources": [
           {
             "titre": "Lothar Meyer",
@@ -780,17 +773,17 @@
         "pays": "France",
         "code": "FR",
         "reponse": "Béguyer de Chancourtois (1862)",
-        "recit": "En 1862, le géologue Alexandre-Émile Béguyer de Chancourtois présente à l'Académie des sciences sa « vis tellurique » : les éléments, rangés par masse atomique sur une hélice. Le schéma n'est pas publié avec le texte, et le travail passe inaperçu. Des publications françaises, comme les Annales des mines, rappellent cette antériorité.",
+        "recit": "En 1862, le géologue Alexandre-Émile Béguyer de Chancourtois présente à l'Académie des sciences sa « vis tellurique » : les éléments, rangés par masse atomique sur une hélice. Le schéma n'est pas publié avec le texte, et le travail passe inaperçu. Des publications françaises reviennent sur ce travail : un article des Comptes rendus Chimie de l'Académie des sciences (P. Avenas, 2020) y voit « la première démonstration de la périodicité des éléments ».",
         "sources": [
           {
-            "titre": "Béguyer de Chancourtois (L. Touret)",
-            "editeur": "Annales des Mines (COFRHIGEO)",
+            "titre": "Béguyer de Chancourtois, « dans l'ombre de ses maîtres » (Touret, COFRHIGÉO)",
+            "editeur": "Annales des Mines (COFRHIGÉO)",
             "url": "https://www.annales.org/edit/archives/cofrhigeo/touret-beguyer.pdf",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
           {
-            "titre": "Article de P. Avenas sur la vis tellurique",
+            "titre": "Les noms des éléments nous racontent leur histoire (P. Avenas, 2020)",
             "editeur": "Comptes Rendus Chimie, Académie des sciences",
             "url": "https://comptes-rendus.academie-sciences.fr/chimie/item/10.5802/crchim.21.pdf",
             "consulte": "2026-12-12",
@@ -828,6 +821,13 @@
           "titre": "Béguyer de Chancourtois, Alexandre-Émile",
           "editeur": "Encyclopedia.com (Complete Dictionary of Scientific Biography)",
           "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/beguyer-de-chancourtois-alexandre",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "John Newlands and the periodic table",
+          "editeur": "Oxford University Press (blog)",
+          "url": "https://blog.oup.com/2014/08/newlands-periodic-table-elements-chemistry/",
           "consulte": "2026-12-12",
           "verification": "extrait"
         }
@@ -897,7 +897,7 @@
       {
         "pays": "Royaume-Uni",
         "code": "GB",
-        "recit": "Le 26 juillet 1609, Thomas Harriot dessine la Lune vue à travers une lunette grossissant environ six fois. C'est le plus ancien dessin connu d'un astre observé à la lunette, plus de quatre mois avant ceux de Galilée. Harriot n'a jamais publié ses observations.",
+        "recit": "Le 26 juillet 1609, Thomas Harriot dessine la Lune vue à travers une lunette grossissant environ six fois. C'est le plus ancien dessin connu d'un astre observé à la lunette, environ quatre mois avant ceux de Galilée. Harriot n'a jamais publié ses observations.",
         "sources": [
           {
             "titre": "First telescope sketch",
@@ -968,7 +968,7 @@
       {
         "pays": "Chine",
         "code": "CN",
-        "recit": "La variolisation, par exemple en soufflant dans le nez des croûtes séchées, est attestée en Chine au plus tard sous la dynastie Ming, entre 1465 et 1572 selon une étude publiée en 2026 dans Emerging Infectious Diseases, la revue des CDC américains. Des récits chinois plus tardifs la font remonter aux Tang ou aux Song ; ces origines restent discutées. Une équipe de l'université de médecine chinoise du Zhejiang, citée par la presse chinoise, présente la variolisation chinoise comme la source des vaccins contre la variole.",
+        "recit": "La variolisation, par exemple en soufflant dans le nez des croûtes séchées, est attestée en Chine au plus tard sous la dynastie Ming, entre 1465 et 1572 selon une étude publiée en 2026 dans Emerging Infectious Diseases, la revue des CDC américains. Des récits chinois plus tardifs la font remonter aux Tang ou aux Song ; ces origines restent discutées. L'étude est signée par une équipe de l'université de médecine chinoise du Zhejiang. En octobre 2026, la presse chinoise (Science and Technology Daily, China Daily) la présente comme un démenti de l'idée d'une origine indienne, et comme la preuve du rôle pionnier de la Chine.",
         "sources": [
           {
             "titre": "Variolation in China (Emerging Infectious Diseases, vol. 32, n° 10, 2026)",
@@ -985,9 +985,9 @@
             "verification": "extrait"
           },
           {
-            "titre": "Article sur l'histoire de la variolisation en Chine",
-            "editeur": "Huanqiu (环球网)",
-            "url": "https://health.huanqiu.com/article/4Np6CUSf6jF",
+            "titre": "中国学者最新研究揭示我国人痘术的全球先驱地位",
+            "editeur": "China Daily (中国日报)",
+            "url": "https://cn.chinadaily.com.cn/a/202610/19/WS6ad5fe84e4b09a165c79032c.html",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
@@ -1058,7 +1058,7 @@
       "Al-Khwarizmi"
     ],
     "bonneReponse": 2,
-    "explication": "Dans le Brāhmasphuṭasiddhānta (628), Brahmagupta définit zéro comme le résultat d'un nombre soustrait à lui-même. Il donne des règles pour additionner et multiplier zéro, « biens » (nombres positifs) et « dettes » (nombres négatifs). Il se trompe sur la division : il pose 0 ÷ 0 = 0. Le manuscrit de Bakhshali, autre texte indien qui note zéro par un point, a été daté en partie des IIIe-IVe siècles par la Bodleian Library en 2017, mais cette datation est contestée par plusieurs historiens des mathématiques.",
+    "explication": "Dans le Brāhmasphuṭasiddhānta (628), Brahmagupta définit zéro comme le résultat d'un nombre soustrait à lui-même. Il donne des règles pour additionner et multiplier zéro, « biens » (nombres positifs) et « dettes » (nombres négatifs). Il se trompe sur la division : il pose 0 ÷ 0 = 0. Le manuscrit de Bakhshali, autre texte indien qui note zéro par un point, a fait l'objet de datations au carbone 14 annoncées par la Bodleian Library en 2017 : ses plus anciens feuillets remonteraient aux IIIe-IVe siècles. Plusieurs historiens des mathématiques contestent que cela date le texte lui-même.",
     "ailleurs": [
       {
         "pays": "Mésopotamie",
@@ -1072,9 +1072,9 @@
             "verification": "extrait"
           },
           {
-            "titre": "Babylonian cuneiform numerals",
-            "editeur": "Wikipédia (en)",
-            "url": "https://en.wikipedia.com/wiki/Babylonian_numerals",
+            "titre": "What Is the Origin of Zero?",
+            "editeur": "Scientific American",
+            "url": "https://www.scientificamerican.com/article/what-is-the-origin-of-zer/",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -1082,7 +1082,7 @@
       },
       {
         "pays": "Mésoamérique (Mayas)",
-        "recit": "Les Mayas notent zéro par un glyphe en forme de coquillage dans leur « compte long », un système de dates de position. Aucune date utilisant zéro n'est connue avant le IIIe siècle, mais le système en suppose l'usage. Ce zéro a été inventé indépendamment de l'Inde.",
+        "recit": "Les Mayas notent zéro par un glyphe en forme de coquillage dans leur « compte long », un système de dates de position. Ce système suppose un zéro de position ; le plus ancien compte long connu, sur une stèle de Chiapa de Corzo (Mexique), date de 36 av. J.-C. Ce zéro a été inventé indépendamment de l'Inde.",
         "sources": [
           {
             "titre": "Mesoamerican Long Count calendar",
@@ -1103,7 +1103,7 @@
       {
         "pays": "Cambodge",
         "code": "KH",
-        "recit": "Une stèle khmère trouvée près de Sambor (K-127) porte l'année 605 de l'ère Shaka, soit 683 de notre ère, avec un point pour zéro. Elle est présentée comme le plus ancien zéro daté de ce type parvenu jusqu'à nous ; des inscriptions de Sumatra de la même époque lui disputent ce titre. Retrouvée en 2013 par le mathématicien Amir Aczel, elle a été confiée au Musée national de Phnom Penh.",
+        "recit": "Une stèle khmère trouvée près de Sambor (K-127) porte l'année 605 de l'ère Shaka, soit 683 de notre ère, avec un point pour zéro (une source lit 604, soit 682). Elle est présentée comme le plus ancien zéro daté de ce type parvenu jusqu'à nous ; des inscriptions de Sumatra de la même époque lui disputent ce titre. Retrouvée en 2013 par le mathématicien Amir Aczel, elle a été rapportée au Musée national de Phnom Penh.",
         "sources": [
           {
             "titre": "The Origin of the Number Zero",
@@ -1162,7 +1162,7 @@
       "Monde arabe"
     ],
     "bonneReponse": 1,
-    "explication": "En chinois, la boussole se dit zhǐnánzhēn, « l'aiguille qui indique le sud ». Son ancêtre, le sinan (司南), était une cuillère en magnétite décrite sous les Han ; certains chercheurs discutent toutefois ce qu'était exactement cet objet. En 1088, Shen Kuo décrit une aiguille aimantée et remarque qu'elle ne pointe pas exactement le sud : c'est la plus ancienne mention connue de la déclinaison magnétique. Le premier usage en mer est attesté par Zhu Yu, dans un livre publié vers 1119. En Europe, la première mention date d'Alexander Neckam, vers 1190.",
+    "explication": "En chinois, la boussole se dit zhǐnánzhēn, « l'aiguille qui indique le sud ». Son ancêtre, le sinan (司南), était une cuillère en magnétite décrite sous les Han ; certains chercheurs discutent toutefois ce qu'était exactement cet objet. En 1088, Shen Kuo décrit une aiguille aimantée et remarque qu'elle ne pointe pas exactement le sud : c'est la plus ancienne mention connue de la déclinaison magnétique. Le premier usage en mer est attesté par Zhu Yu, dans un livre écrit entre 1111 et 1117. En Europe, la première mention date d'Alexander Neckam, à la fin du XIIe siècle (vers 1187-1190 selon les sources).",
     "regards": [
       {
         "pays": "Chine",

@@ -11,7 +11,7 @@
         "pays": "France",
         "code": "FR",
         "reponse": "Les frères Lumière",
-        "recit": "Le 28 décembre 1895, au Salon indien du Grand Café à Paris, a lieu la première projection publique payante du Cinématographe Lumière : dix courts films, une trentaine de spectateurs. Les frères Lumière n'y assistaient pas.",
+        "recit": "Le 28 décembre 1895, au Salon indien du Grand Café à Paris, a lieu la première projection publique payante du Cinématographe Lumière : dix courts films, devant quelques dizaines de spectateurs (33, 35 ou une quarantaine selon les sources). La séance est organisée par leur père, Antoine Lumière.",
         "sources": [
           {
             "titre": "First commercial projection of motion pictures",
@@ -24,6 +24,13 @@
             "titre": "The Lumière Cinématographe and the Grand Café Projection of 1895: A Reexamination",
             "editeur": "SMPTE Journal",
             "url": "https://journal.smpte.org/periodicals/SMPTE%20Journal/105/10/18/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "28 décembre 1895 : naissance du cinéma",
+            "editeur": "Hérodote",
+            "url": "https://www.herodote.net/28_decembre_1895-evenement-18951228.php",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -165,7 +172,7 @@
       "Ralph Anspach"
     ],
     "bonneReponse": 2,
-    "explication": "Elizabeth Magie obtient le 5 janvier 1904 le brevet américain n° 748 626 pour « The Landlord's Game ». Le jeu doit illustrer les idées de l'économiste Henry George sur les méfaits de la rente foncière. Il circule ensuite en versions faites à la main. Parker Brothers publie le Monopoly de Charles Darrow en 1935, et Darrow obtient son brevet le 31 décembre 1935. La même année, l'éditeur rachète à Magie ses droits pour 500 dollars. Le rôle de Magie n'est connu du grand public qu'à partir de 1973, lors du procès de Ralph Anspach, auteur d'un jeu « Anti-Monopoly ».",
+    "explication": "Elizabeth Magie obtient le 5 janvier 1904 le brevet américain n° 748 626 pour « The Landlord's Game ». Le jeu doit illustrer les idées de l'économiste Henry George sur les méfaits de la rente foncière. Il circule ensuite en versions faites à la main. Parker Brothers publie le Monopoly de Charles Darrow en 1935, et Darrow obtient son brevet le 31 décembre 1935. L'éditeur rachète aussi à Magie, pour 500 dollars, le brevet d'une version révisée de son jeu (en 1935 ou 1936 selon les sources). Le rôle de Magie ne refait surface que dans les années 1970, lors du conflit judiciaire entre Parker Brothers et Ralph Anspach, auteur en 1973 d'un jeu « Anti-Monopoly ».",
     "ailleurs": [
       {
         "pays": "États-Unis",

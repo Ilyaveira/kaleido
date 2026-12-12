@@ -8,7 +8,7 @@
     "affirmation": "Le croissant est une invention française.",
     "enFrance": "Le croissant est couramment présenté comme un emblème de la boulangerie française.",
     "verdict": "nuance",
-    "explication": "Son ancêtre, le kipferl, est autrichien : il est attesté dès le XIIIe siècle. Le Viennois August Zang l'a popularisé à Paris en ouvrant sa « Boulangerie viennoise », rue de Richelieu, vers 1838-1839. Mais le croissant feuilleté d'aujourd'hui est une mise au point française : les premières recettes à pâte levée feuilletée datent de 1905-1906 environ. Le croissant de Zang était plus proche d'une brioche.",
+    "explication": "Son ancêtre, le kipferl, est autrichien : il est attesté dès le XIIIe siècle. Le Viennois August Zang l'a popularisé à Paris en ouvrant sa « Boulangerie viennoise », rue de Richelieu, en 1838 ou 1839 selon les sources. Mais le croissant feuilleté d'aujourd'hui est une mise au point française : selon l'historien Jim Chevallier, la première recette de croissant à pâte feuilletée date de 1906. Le croissant de Zang était plus proche d'une brioche.",
     "regards": [
       {
         "pays": "Autriche",
@@ -44,9 +44,9 @@
             "verification": "extrait"
           },
           {
-            "titre": "August Zang and the French Croissant: How Viennoiserie Came to France (Jim Chevallier, 2009)",
-            "editeur": "Fiche du livre (hoopla)",
-            "url": "https://www.hoopladigital.com/ebook/august-zang-and-the-french-croissant-how-viennoiserie-came-to-france-jim-chevallier/17119195",
+            "titre": "August Zang and the French Croissant: How Viennoiserie Came to France (Jim Chevallier)",
+            "editeur": "Fiche du livre (Everand)",
+            "url": "https://www.everand.com/book/579204607/August-Zang-and-the-French-Croissant-How-Viennoiserie-Came-to-France",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -55,9 +55,9 @@
     ],
     "sources": [
       {
-        "titre": "August Zang and the French Croissant: How Viennoiserie Came to France (Jim Chevallier, 2009)",
-        "editeur": "Fiche du livre (hoopla)",
-        "url": "https://www.hoopladigital.com/ebook/august-zang-and-the-french-croissant-how-viennoiserie-came-to-france-jim-chevallier/17119195",
+        "titre": "August Zang and the French Croissant: How Viennoiserie Came to France (Jim Chevallier)",
+        "editeur": "Fiche du livre (Everand)",
+        "url": "https://www.everand.com/book/579204607/August-Zang-and-the-French-Croissant-How-Viennoiserie-Came-to-France",
         "consulte": "2026-12-12",
         "verification": "extrait"
       }
@@ -117,12 +117,26 @@
       {
         "pays": "Grèce",
         "code": "GR",
-        "recit": "La presse grecque a protesté en décembre 2026 contre une candidature turco-azerbaïdjanaise au patrimoine culturel immatériel de l'UNESCO portant sur le baklava. Cette candidature n'a pas été vérifiée ici sur le site de l'UNESCO.",
+        "recit": "Début décembre 2026, l'UNESCO inscrit au patrimoine culturel immatériel une candidature commune de la Turquie et de l'Azerbaïdjan sur le savoir-faire du baklava. La presse grecque y voit une appropriation et rappelle l'ancienneté, en Grèce, des pâtisseries en fines couches de pâte. L'inscription à l'UNESCO ne donne pourtant aucun droit exclusif sur un plat.",
         "sources": [
           {
             "titre": "UNESCO baklava: Turkey and Azerbaijan (article partisan)",
             "editeur": "Greek Reporter",
             "url": "https://greekreporter.com/2026/12/03/unesco-baklava-turkey-azerbaijan/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "UNESCO Lists Baklava as Turkish-Azerbaijani Heritage, Reviving the Debate Over Its Greek Roots (article partisan)",
+            "editeur": "Greek City Times",
+            "url": "https://greekcitytimes.com/2026/12/03/unesco-lists-baklava-as-turkish-azerbaijani-heritage-reviving-the-debate-over-its-greek-roots/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "UNESCO adds baklava tradition to its list of intangible cultural heritage",
+            "editeur": "blue News (Suisse)",
+            "url": "https://www.bluewin.ch/en/news/international/unesco-adds-baklava-tradition-to-its-list-of-intangible-cultural-heritage-li.3696037",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -164,6 +178,13 @@
             "url": "https://www.jta.org/2009/10/25/israel/lebanon-breaks-guinness-hummus-record",
             "consulte": "2026-12-12",
             "verification": "extrait"
+          },
+          {
+            "titre": "Lebanon hummus platter wins Guinness world record",
+            "editeur": "Voice of America",
+            "url": "https://www.voanews.com/a/lebanon-hummus-platter-wins-guinness-world-record-93235589/117327.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
           }
         ]
       },
@@ -173,16 +194,16 @@
         "recit": "En janvier 2010, le village d'Abou Gosh reprend le record avec environ 4 tonnes, quelques mois après le premier record libanais.",
         "sources": [
           {
-            "titre": "Israel recaptures hummus world record",
-            "editeur": "JTA",
-            "url": "https://www.jta.org/2010/01/10/israel/israel-recaptures-hummus-world-record",
+            "titre": "Israel tops Lebanon's hummus record",
+            "editeur": "The Jerusalem Post",
+            "url": "https://jpost.com/middle-east/israel-tops-lebanons-hummus-record",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
           {
-            "titre": "Israel tops Lebanon's hummus record",
-            "editeur": "The Jerusalem Post",
-            "url": "https://jpost.com/middle-east/israel-tops-lebanons-hummus-record",
+            "titre": "Israel wins the latest battle of hummus wars",
+            "editeur": "The Irish Times",
+            "url": "https://www.irishtimes.com/news/israel-wins-the-latest-battle-of-hummus-wars-1.1266669",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -191,9 +212,9 @@
     ],
     "sources": [
       {
-        "titre": "10 Tons Of Chick Peas Lead To Hummus Record",
+        "titre": "Give Chickpeas A Chance: Why Hummus Unites And Divides The Mideast",
         "editeur": "NPR",
-        "url": "https://www.npr.org/2010/05/11/126721544/10-tons-of-chick-peas-lead-to-hummus-record",
+        "url": "https://www.npr.org/sections/thesalt/2016/07/18/483715410/give-chickpeas-a-chance-why-hummus-unites-and-divides-the-mideast",
         "consulte": "2026-12-12",
         "verification": "extrait"
       }
@@ -239,12 +260,26 @@
       {
         "pays": "Danemark",
         "code": "DK",
-        "recit": "Le Danemark soutenait que « feta » était devenu un nom générique. Après l'arrêt, il a laissé exporter vers des pays hors de l'UE un fromage non conforme sous ce nom. Selon une analyse du cabinet Grant Thornton, la Cour de justice a statué contre lui sur ce point le 14 juillet 2022 (affaire C-159/20).",
+        "recit": "Le Danemark soutenait que « feta » était devenu un nom générique. Après l'arrêt, il a laissé ses producteurs exporter hors de l'UE, sous ce nom, un fromage non conforme. Le 14 juillet 2022 (affaire C-159/20), la Cour de justice a jugé qu'il avait ainsi manqué à ses obligations : la protection vaut aussi pour les produits fabriqués dans l'Union et destinés à l'exportation.",
         "sources": [
           {
             "titre": "ECJ, 25 octobre 2005, Feta II (C-465/02 et C-466/02)",
             "editeur": "IPPT",
             "url": "https://www.ippt.eu/sites/default/files/2005/IPPT20051025_ECJ_Feta_II.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Communiqué de presse n° 125/22 : arrêt dans l'affaire C-159/20, Commission contre Danemark (version espagnole)",
+            "editeur": "Cour de justice de l'Union européenne",
+            "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2022-07/cp220125es.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The European Court of Justice confirms that Denmark failed to fulfill its obligations by not preventing the use of the designation 'Feta' for cheese exported to third countries",
+            "editeur": "Kluwer Trademark Blog (Wolters Kluwer)",
+            "url": "https://legalblogs.wolterskluwer.com/trademark-blog/the-european-court-of-justice-confirms-that-denmark-failed-to-fulfill-its-obligations-by-not-preventing-the-use-of-the-designation-feta-for-cheese-exported-to-third-countries/",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
@@ -329,14 +364,35 @@
             "url": "https://www.letemps.ch/opinions/couscous-un-petit-grain-dhumanite-salue-lunesco",
             "consulte": "2026-12-12",
             "verification": "extrait"
+          },
+          {
+            "titre": "Le couscous du Maghreb devient patrimoine immatériel de l'Unesco",
+            "editeur": "Paris Match Belgique",
+            "url": "https://www.parismatch.be/lifestyle/food/2020/12/17/le-couscous-du-maghreb-devient-patrimoine-immateriel-de-lunesco-REN4UMEVQFF2JHNBMVRM53ZVSE/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
           }
         ]
       },
       {
         "pays": "Algérie",
         "code": "DZ",
-        "recit": "Selon Middle East Eye, l'annonce par l'Algérie, en 2016, de son intention de déposer une candidature avait d'abord suscité des frictions avec ses voisins. Le dossier finalement inscrit est commun.",
+        "recit": "En 2016, l'Algérie annonce son intention de présenter seule le couscous à l'UNESCO. Le Maroc, qui n'avait pas été consulté, s'en irrite, et le ton monte sur les réseaux sociaux. Le dossier finalement inscrit est commun aux quatre pays.",
         "sources": [
+          {
+            "titre": "Maroc-Algérie : le couscous de la discorde",
+            "editeur": "EcoActu (Maroc)",
+            "url": "https://ecoactu.ma/maroc-algerie-le-coucous-de-la-discorde/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Le couscous pour réconcilier Maroc et Algérie ?",
+            "editeur": "TelQuel (Maroc)",
+            "url": "https://telquel.ma/2018/01/23/couscous-reconcilier-maroc-algerie_1577448",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
           {
             "titre": "Couscous, Unesco : le Maghreb uni autour d'un patrimoine",
             "editeur": "Middle East Eye (édition française)",
@@ -351,14 +407,7 @@
       {
         "titre": "Savoirs, savoir-faire et pratiques liés à la production et à la consommation du couscous",
         "editeur": "UNESCO, patrimoine culturel immatériel",
-        "url": "https://ich.unesco.org/fr/RL/savoirs-savoir-faire-et-pratiques-lies-a-la-production-et-a-la-consommation-du-couscous-01602",
-        "consulte": "2026-12-12",
-        "verification": "extrait"
-      },
-      {
-        "titre": "Decision of the Intergovernmental Committee: 15.COM 8.b.14",
-        "editeur": "UNESCO",
-        "url": "https://ich.unesco.org/en/decisions/15.COM/8.b.14",
+        "url": "https://ich.unesco.org/fr/RL/savoir-faire-et-pratiques-lies-a-la-production-et-a-la-consommation-du-couscous-01602",
         "consulte": "2026-12-12",
         "verification": "extrait"
       }
@@ -508,6 +557,13 @@
         "url": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/",
         "consulte": "2026-12-12",
         "verification": "extrait"
+      },
+      {
+        "titre": "ISO 24220:2020 Pao cai (salted fermented vegetables)",
+        "editeur": "ANSI Blog",
+        "url": "https://blog.ansi.org/ansi/iso-24220-2020-pao-cai/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
       }
     ]
   },
@@ -630,13 +686,20 @@
             "url": "https://www.decanter.com/wine-news/champagne-body-criticises-scandalous-russia-label-law-461437",
             "consulte": "2026-12-12",
             "verification": "extrait"
+          },
+          {
+            "titre": "90 years of the Champagne appellation",
+            "editeur": "Champagne Education (Comité Champagne)",
+            "url": "https://www.champagne.education/en/90-years-champagne-appellation",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
           }
         ]
       },
       {
         "pays": "États-Unis",
         "code": "US",
-        "recit": "Depuis l'accord sur le vin conclu avec l'UE en 2006 et une loi du 20 décembre 2006, aucun nouveau vin non européen ne peut porter ce nom. Les marques dont l'étiquette a été approuvée avant le 10 mars 2006 peuvent continuer, en indiquant la vraie origine du vin (par exemple « New York Champagne »).",
+        "recit": "Le 10 mars 2006, les États-Unis signent un accord sur le vin avec l'UE. Une loi du 20 décembre 2006 réserve ensuite le nom aux vins de Champagne, sauf pour les marques dont l'étiquette a été approuvée avant le 10 mars 2006. Celles-ci peuvent continuer, en indiquant la vraie origine du vin (par exemple « New York Champagne »).",
         "sources": [
           {
             "titre": "Industry Circular 2006-01 (noms semi-génériques et clause d'antériorité)",
@@ -649,6 +712,13 @@
             "titre": "U.S.–EU Wine Trade Agreement",
             "editeur": "TTB, département du Trésor des États-Unis",
             "url": "https://www.ttb.gov/import-export/agreements/us-eu-wine-trade-agreement",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Consumer Corner : Champagne labeling (archive de la page du TTB)",
+            "editeur": "TTB, archivé par la bibliothèque de l'université de North Texas",
+            "url": "https://webarchive.library.unt.edu/web/20090814032343/http:/ttb.gov/wine/champagne-labeling.shtml",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -700,7 +770,7 @@
     "affirmation": "Marco Polo a rapporté les pâtes de Chine en Italie.",
     "enFrance": "L'anecdote est souvent racontée pour expliquer l'arrivée des pâtes en Italie.",
     "verdict": "faux",
-    "explication": "Marco Polo rentre à Venise vers 1295-1296. Or, dès 1154, le géographe al-Idrisi, au service du roi normand de Sicile Roger II, décrit une production de pâtes sèches en fils, l'itriyya (mot arabe), près de Palerme, destinée à l'exportation. Les historiens Silvano Serventi et Françoise Sabban attribuent la légende de Marco Polo à une revue professionnelle américaine du début du XXe siècle, le Macaroni Journal.",
+    "explication": "Marco Polo rentre à Venise vers 1295. Or, dès 1154, le géographe al-Idrisi, au service du roi normand de Sicile Roger II, décrit à Trabia, près de Palerme, une production de pâtes sèches en fils, l'itriyya (mot arabe), expédiée dans d'autres régions de la Méditerranée. Les historiens Silvano Serventi et Françoise Sabban attribuent la légende de Marco Polo à une revue professionnelle américaine, le Macaroni Journal.",
     "regards": [
       {
         "pays": "Italie",
@@ -710,7 +780,7 @@
           {
             "titre": "It was all a lie: the scandalous history of pasta",
             "editeur": "SBS Food (Australie)",
-            "url": "https://www.sbs.com.au/food/article/it-was-all-a-lie-the-scandalous-history-of-pasta/k9btp88b8",
+            "url": "https://www.sbs.com.au/food/article/2016/07/21/it-was-all-lie-scandalous-history-pasta",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
@@ -722,9 +792,9 @@
             "verification": "extrait"
           },
           {
-            "titre": "Did Marco Polo Really Bring Pasta to Italy from China?",
-            "editeur": "Culinary Lore",
-            "url": "https://culinarylore.com/food-history:marco-polo-and-chinese-pasta/",
+            "titre": "Trabia: city where spaghetti was born",
+            "editeur": "Enjoy Sicilia",
+            "url": "https://enjoysicilia.it/en/curiosities/trabia-citta-spaghetti",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -733,7 +803,7 @@
       {
         "pays": "États-Unis",
         "code": "US",
-        "recit": "La légende serait née dans le Macaroni Journal, revue de l'industrie américaine des pâtes, qui racontait qu'un marin de Marco Polo avait découvert les pâtes en Chine. Ce récit est souvent daté de 1929.",
+        "recit": "La légende vient du Macaroni Journal, revue de l'industrie américaine des pâtes. En octobre 1929, elle raconte qu'un marin de Marco Polo aurait découvert les pâtes en Chine. L'histoire a ensuite été reprise par la publicité et le cinéma.",
         "sources": [
           {
             "titre": "Pasta: The Story of a Universal Food (Silvano Serventi et Françoise Sabban), critique",
@@ -743,9 +813,16 @@
             "verification": "extrait"
           },
           {
-            "titre": "Did Marco Polo Really Bring Pasta to Italy from China?",
-            "editeur": "Culinary Lore",
-            "url": "https://culinarylore.com/food-history:marco-polo-and-chinese-pasta/",
+            "titre": "Up from Macaroni",
+            "editeur": "Washington Examiner",
+            "url": "https://www.washingtonexaminer.com/magazine/152700/up-from-macaroni/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "L'origine des pâtes ou la fin d'un mythe",
+            "editeur": "La Libre Belgique",
+            "url": "https://www.lalibre.be/lifestyle/food/l-origine-des-pates-ou-la-fin-d-un-mythe-51b8eae5e4b0de6db9c69694",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -778,13 +855,20 @@
       "Singapour"
     ],
     "bonneReponse": 1,
-    "explication": "Le 22 juillet 2021, le ministère sud-coréen de la Culture, des Sports et du Tourisme modifie ses règles de traduction. En chinois, le kimchi doit désormais être appelé 辛奇 (xīnqí), et non plus 泡菜 (pàocài), mot qui désigne aussi les légumes fermentés du Sichuan. La règle s'impose aux administrations et organismes publics ; pour les entreprises privées, ce n'est qu'une recommandation. Le même nom avait été proposé dès 2013, sans s'imposer.",
+    "explication": "En juillet 2021, le ministère sud-coréen de la Culture, des Sports et du Tourisme modifie ses règles de traduction des termes publics. En chinois, le kimchi doit désormais être appelé 辛奇 (xīnqí), et non plus 泡菜 (pàocài), mot qui désigne aussi les légumes fermentés du Sichuan. Le ministère explique que 辛 évoque le piquant et 奇 le singulier. Le nom avait été proposé dès 2013 par le ministère de l'Agriculture, sans s'imposer.",
     "regards": [
       {
         "pays": "Corée du Sud",
         "code": "KR",
         "recit": "Le nouveau nom vise à distinguer le kimchi coréen du pao cai chinois, après la querelle de 2020 autour d'une norme ISO.",
         "sources": [
+          {
+            "titre": "Correct Chinese name for kimchi (page « Issues »)",
+            "editeur": "Ministère de la Culture, des Sports et du Tourisme (Corée du Sud)",
+            "url": "https://www.mcst.go.kr/english/useful/issue.jsp",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
           {
             "titre": "Xinqi: South Korea's new Chinese name for kimchi",
             "editeur": "CNN",
@@ -803,6 +887,13 @@
             "titre": "Paocai",
             "editeur": "Wikipédia (en)",
             "url": "https://www.Wikipedia.org/wiki/Paocai",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Kimchi wars: South Korea attempts to differentiate",
+            "editeur": "South China Morning Post",
+            "url": "https://www.scmp.com/news/people-culture/trending-china/article/3142240/kimchi-wars-south-korea-attempts-differentiate",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -834,7 +925,7 @@
       "Italie"
     ],
     "bonneReponse": 2,
-    "explication": "Ces nouilles viennent du site néolithique de Lajia, dans le nord-ouest de la Chine. L'équipe de Houyuan Lu les a décrites en 2005 dans la revue Nature et les attribue à deux espèces de millet. Jusque-là, la plus ancienne trace de nouilles en Chine était un texte de l'époque des Han orientaux. L'identification a ensuite été discutée : en 2014, l'équipe de Lu elle-même écrit que la façon dont ces nouilles ont été fabriquées reste controversée.",
+    "explication": "Ces nouilles viennent du site néolithique de Lajia, dans le nord-ouest de la Chine. L'équipe de Houyuan Lu les a décrites en 2005 dans la revue Nature et les attribue à deux espèces de millet. Jusque-là, la plus ancienne trace de nouilles en Chine était un texte de l'époque des Han orientaux. L'identification a ensuite été discutée : des expériences ultérieures suggèrent que le millet seul se prête mal à la fabrication de nouilles, et que d'autres ingrédients ont dû être ajoutés.",
     "regards": [
       {
         "pays": "Chine",
@@ -874,9 +965,9 @@
         "verification": "extrait"
       },
       {
-        "titre": "Article de l'équipe de Houyuan Lu sur la fabrication des nouilles de millet (Chinese Science Bulletin, 2014)",
-        "editeur": "Springer",
-        "url": "https://link.springer.com/10.1007/s11434-014-0663-1",
+        "titre": "Lajia",
+        "editeur": "Wikipédia (en)",
+        "url": "https://www.Wikipedia.com/wiki/Lajia",
         "consulte": "2026-12-12",
         "verification": "extrait"
       }
@@ -898,7 +989,7 @@
       "Allemagne"
     ],
     "bonneReponse": 0,
-    "explication": "La culture du fritkot a été reconnue patrimoine culturel immatériel par la Communauté flamande en 2014, puis par la Fédération Wallonie-Bruxelles en 2016. La Communauté germanophone et la Région de Bruxelles-Capitale ont suivi au printemps 2017. Il ne s'agit pas d'une inscription à l'UNESCO : en 2022, selon La Libre Belgique, les entités fédérées ne semblaient plus pressées de porter le dossier jusque-là.",
+    "explication": "La culture du fritkot a été reconnue patrimoine culturel immatériel par la Communauté flamande en 2014, puis par la Fédération Wallonie-Bruxelles. La Communauté germanophone (avril 2017) et la Région de Bruxelles-Capitale (juin 2017) ont suivi, et la reconnaissance commune a été célébrée en juillet 2017. Il ne s'agit pas d'une inscription à l'UNESCO : en 2022, selon La Libre Belgique, une candidature n'était pas pour demain.",
     "regards": [
       {
         "pays": "Belgique",
@@ -923,6 +1014,13 @@
             "titre": "La culture du fritkot sera-t-elle un jour reconnue par l'Unesco ? Pas si sûr",
             "editeur": "BX1",
             "url": "https://bx1.be/categories/news/la-culture-du-fritkot-sera-t-elle-un-jour-reconnue-par-lunesco-pas-si-sur/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La culture du fritkot : dossier complet",
+            "editeur": "Fédération Wallonie-Bruxelles, Patrimoine culturel",
+            "url": "https://patrimoineculturel.cfwb.be/fileadmin/sites/colpat/uploads/GRAPHISME/Patrimoine_fwb/images_BD_PCI/41-2022-Fritkot_DOSSIER_COMPLET.pdf",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -950,6 +1048,13 @@
         "url": "https://www.lalibre.be/lifestyle/food/2022/07/17/la-culture-du-fritkot-belge-bientot-classee-a-lunesco-pas-si-vite-HPOENFGEBREP3PVEKA6D57XF4E/",
         "consulte": "2026-12-12",
         "verification": "extrait"
+      },
+      {
+        "titre": "Semaine de la frite 2021 : dossier de presse",
+        "editeur": "APAQ-W (Wallonie)",
+        "url": "https://apaqw.be/sites/default/files/uploads/Actualites%20presse/2021/DPsemfri21.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
       }
     ]
   },
@@ -965,7 +1070,7 @@
         "pays": "Belgique",
         "code": "BE",
         "reponse": "À Namur, à la fin du XVIIe siècle",
-        "recit": "Selon un récit répandu en Belgique, les habitants de la région de Namur auraient frit des pommes de terre à la place des petits poissons de la Meuse, quand le fleuve gelait. Ce récit vient d'un manuscrit de 1781 attribué à Joseph Gérard et diffusé par son descendant, l'historien et journaliste Jo Gérard. Les sources datent la scène de 1680 ou de 1681.",
+        "recit": "Selon un récit répandu en Belgique, les habitants de la région de Namur auraient frit des pommes de terre taillées en forme de petits poissons, à la place des poissons de la Meuse, quand le fleuve gelait. Ce récit a été diffusé par l'historien et journaliste Jo Gérard, d'après un manuscrit de 1781 attribué à son ancêtre Joseph Gérard, que personne n'a pu consulter. Les sources datent la scène de 1680 ou de 1681.",
         "sources": [
           {
             "titre": "Did you know that Belgians consider themselves as the inventors of French fries?",
@@ -986,8 +1091,8 @@
       {
         "pays": "France",
         "code": "FR",
-        "reponse": "À Paris, au début du XIXe siècle",
-        "recit": "L'historien belge Pierre Leclercq soutient une origine parisienne : des pommes de terre frites en bâtonnets sont vendues à Paris au tout début du XIXe siècle par des marchands de beignets. Selon lui, la frite arrive en Belgique en 1844 avec Frédéric Krieger, un forain formé à Paris. Cette thèse est reprise par la presse française.",
+        "reponse": "À Paris, sur le Pont-Neuf",
+        "recit": "En France, la presse reprend la thèse de l'historien belge Pierre Leclercq : la frite serait née dans les rues de Paris, sur le Pont-Neuf, et serait devenue un plat populaire au XIXe siècle. Elle serait arrivée en Belgique avec Frédéric Krieger, un forain d'origine bavaroise formé à Paris (en 1844 selon Paris Match Belgique, en 1842 selon d'autres sources).",
         "sources": [
           {
             "titre": "Fierté nationale : les frites sont-elles réellement belges ? La piste de l'origine française est à considérer sérieusement",
@@ -1015,12 +1120,19 @@
     ],
     "preuves": {
       "statut": "indetermine",
-      "texte": "Aucune source ne permet de dater l'invention. Pour Pierre Leclercq, la thèse namuroise n'est pas plausible : la pomme de terre n'aurait été introduite dans la région que vers 1735. Selon Paris Match Belgique, le manuscrit décrit d'ailleurs des rondelles frites dans l'huile, assez loin de la frite actuelle. La thèse parisienne s'appuie sur des ventes attestées au début du XIXe siècle, mais ne prouve pas que la frite y a été inventée. Le musée Alimentarium juge l'origine de la frite mystérieuse.",
+      "texte": "Aucune source ne permet de dater l'invention. Le manuscrit namurois n'a jamais été produit. Pour Pierre Leclercq, la thèse namuroise n'est pas plausible : la pomme de terre n'aurait été introduite dans la région que vers 1735. La thèse parisienne montre que la frite était vendue dans les rues de Paris avant d'arriver en Belgique, mais ne prouve pas qu'elle y a été inventée. Le musée Alimentarium juge l'origine de la frite énigmatique.",
       "sources": [
         {
           "titre": "France, Belgium argue over french fry origins",
           "editeur": "Fox News",
           "url": "https://www.foxnews.com/food-drink/france-belgium-argue-over-french-fry-origins",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Les frites sont-elles belges ou françaises ?",
+          "editeur": "Business AM",
+          "url": "https://fr.businessam.be/?p=24024",
           "consulte": "2026-12-12",
           "verification": "extrait"
         },
@@ -1082,7 +1194,7 @@
         "pays": "Yémen",
         "code": "YE",
         "reponse": "Chez les soufis du Yémen",
-        "recit": "Les plus anciens témoignages fiables de café bu en infusion viennent du Yémen, au XVe siècle : des confréries soufies le buvaient pour veiller pendant leurs dévotions nocturnes. Le Yémen a ensuite fait connaître le café au monde par le port de Moka.",
+        "recit": "Les plus anciens témoignages de café bu en infusion viennent du Yémen, vers le milieu du XVe siècle : des confréries soufies le buvaient pour veiller pendant leurs dévotions nocturnes. Les récits de sa découverte relèvent surtout de la légende. Le Yémen a ensuite fait connaître le café au monde par le port de Moka.",
         "sources": [
           {
             "titre": "History of coffee",
@@ -1104,13 +1216,20 @@
             "url": "https://english.alarabiya.net/features/2017/08/02/How-Yemen-once-introduced-the-world-to-mocha-coffee-",
             "consulte": "2026-12-12",
             "verification": "extrait"
+          },
+          {
+            "titre": "Built on a rich coffee history, Yemeni cafes find U.S. success and new challenges, too",
+            "editeur": "NPR",
+            "url": "https://www.npr.org/2025/04/26/nx-s1-5342380/yemen-coffee",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
           }
         ]
       }
     ],
     "preuves": {
       "statut": "definition",
-      "texte": "Les deux réponses ne portent pas sur la même chose. La plante est originaire d'Éthiopie, où elle pousse à l'état sauvage. La boisson est attestée d'abord au Yémen, au XVe siècle. Certaines sources évoquent une arrivée plus ancienne de la plante au Yémen, mais aucune preuve de sa consommation en boisson avant le XVe siècle n'est confirmée.",
+      "texte": "Les deux réponses ne portent pas sur la même chose. La plante est originaire d'Éthiopie, où elle pousse à l'état sauvage. La boisson est attestée d'abord au Yémen, au XVe siècle, mais ces débuts reposent en partie sur des récits plus tardifs. Certaines sources évoquent une arrivée plus ancienne de la plante au Yémen, sans preuve de sa consommation en boisson avant le XVe siècle.",
       "sources": [
         {
           "titre": "History of coffee",

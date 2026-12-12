@@ -13,12 +13,19 @@
       "Dans un manuscrit égyptien de l'époque mamelouke"
     ],
     "bonneReponse": 0,
-    "explication": "Antoine Galland publie ses Mille et Une Nuits en français de 1704 à 1717. Il traduit un manuscrit arabe d'origine syrienne, daté selon les sources du XIVe ou du XVe siècle et conservé à la BnF : Aladin et Ali Baba n'y figurent pas. Galland les tient d'un conteur d'Alep, Hanna Diyab, rencontré en 1709. On les appelle les « contes orphelins ». Les deux manuscrits arabes d'Aladin conservés à la BnF sont, selon le chercheur Muhsin Mahdi, des retraductions en arabe du texte de Galland.",
+    "explication": "Antoine Galland publie ses Mille et Une Nuits en français de 1704 à 1717. Il traduit un manuscrit arabe d'origine syrienne, daté selon les sources du XIVe ou du XVe siècle et conservé à la BnF : Aladin et Ali Baba n'y figurent pas. Galland les tient d'un conteur d'Alep, Hanna Diyab, rencontré en 1709. On les appelle les « contes orphelins ». Des manuscrits arabes d'Aladin sont apparus plus tard, copiés par Denis Chavis (années 1780) et Mikhail Sabbagh. Selon le chercheur Muhsin Mahdi, ce sont des faux, fabriqués en partie à partir du texte de Galland.",
     "ailleurs": [
       {
         "pays": "Monde arabe",
-        "recit": "Hanna Diyab, chrétien maronite d'Alep, a raconté de mémoire quatorze contes à Galland. Son autobiographie en arabe, le « Livre des voyages », a été publiée en traduction à partir de 2015. Les chercheurs Ruth Bottigheimer et Paulo Lemos Horta voient en lui l'auteur véritable de certains contes orphelins ; d'autres restent prudents, faute de savoir s'il puisait dans un manuscrit perdu ou dans la tradition orale. La presse arabe s'est saisie du sujet : l'hebdomadaire égyptien Al-Ahram Weekly a titré « The real author of Aladdin? ».",
+        "recit": "Hanna Diyab, chrétien maronite d'Alep, a raconté à Galland, en 1709, une quinzaine de contes, dont Aladin. Galland ne l'a jamais cité comme source. Son autobiographie en arabe, le « Livre des voyages », a été publiée en traduction à partir de 2015. Les chercheurs Ruth Bottigheimer et Paulo Lemos Horta voient en lui l'auteur véritable de certains contes orphelins ; d'autres restent prudents. En novembre 2021, Al Jazeera en arabe a posé la question : Aladin est-il « le récit de vie d'un voyageur arabe ou l'œuvre d'un traducteur français » ? L'hebdomadaire égyptien de langue anglaise Al-Ahram Weekly a titré la même année « The real author of Aladdin? ».",
         "sources": [
+          {
+            "titre": "سيرة رحالة عربي أم عمل مترجم فرنسي.. كيف تشكلت حكاية علاء الدين الأسطورية بين حلب وقصر فرساي؟ (12 novembre 2021)",
+            "editeur": "Al Jazeera (arabe)",
+            "url": "https://www.ajnet.me/culture/2021/11/12/من-حلب-إلى-باريس-كيف-تشكلت-حكاية-علاء",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
           {
             "titre": "The 1001 Tales of Hanna Diyab",
             "editeur": "AramcoWorld",
@@ -69,6 +76,20 @@
         "titre": "Les Mille et Une Nuits",
         "editeur": "Wikipédia (en)",
         "url": "https://en.wikipedia.org/wiki/Les_Mille_et_Une_Nuits",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Galland Manuscript",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Galland_Manuscript",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The age of the Galland manuscript (H. Grotzfeld)",
+        "editeur": "Journal of Arabic and Islamic Studies, Université de Lancaster",
+        "url": "https://www.lancaster.ac.uk/jais/volume/docs/vol1/V1_2_Grotzfeld.htm",
         "consulte": "2026-12-12",
         "verification": "extrait"
       }
@@ -127,7 +148,7 @@
         "pays": "France",
         "code": "FR",
         "reponse": "Perrault, 1697",
-        "recit": "« Cendrillon ou la petite pantoufle de verre » paraît en 1697 dans les Histoires ou contes du temps passé. C'est la version la plus connue : la fée marraine, le carrosse-citrouille et l'heure de minuit y apparaissent pour la première fois. L'Encyclopædia Universalis consacre son article « Cendrillon » à ce conte.",
+        "recit": "« Cendrillon ou la petite pantoufle de verre » paraît en 1697 dans les Histoires ou contes du temps passé. C'est la version la plus connue, avec la fée marraine, le carrosse-citrouille et l'heure de minuit. L'Encyclopædia Universalis consacre son article « Cendrillon » à ce conte.",
         "sources": [
           {
             "titre": "Cendrillon",
@@ -170,8 +191,8 @@
       {
         "pays": "Chine",
         "code": "CN",
-        "reponse": "Ye Xian, vers 850",
-        "recit": "Le conte de Ye Xian (叶限) est consigné par le lettré Duan Chengshi (803-863) dans le Youyang zazu, sous les Tang. Le Quotidien du peuple (2024) rapporte deux thèses opposées : pour la folkloriste britannique Marian Roalfe Cox, la Cendrillon des Grimm dérive de ce texte ; pour d'autres chercheurs, c'est au contraire un conte venu d'ailleurs, adapté en Chine.",
+        "reponse": "Ye Xian, IXe siècle",
+        "recit": "Le conte de Ye Xian (叶限) est consigné au IXe siècle, sous les Tang, par le lettré Duan Chengshi (803-863) dans le Youyang zazu. L'héroïne, maltraitée par sa marâtre, perd une chaussure d'or lors d'une fête, et un roi la retrouve grâce à elle. En 2024, le Quotidien du peuple a consacré un article à ce recueil, présenté comme un « livre extraordinaire » de l'époque Tang.",
         "sources": [
           {
             "titre": "《酉阳杂俎》：脑洞大开的唐代奇书 (Xiong Jian, 19 avril 2024)",
@@ -192,12 +213,12 @@
     ],
     "preuves": {
       "statut": "definition",
-      "texte": "Tout dépend de ce qu'on appelle « Cendrillon ». Le Metropolitan Opera présente l'histoire de Rhodopis, une esclave, située en Égypte et rapportée par le géographe grec Strabon au Ier siècle av. J.-C., comme la plus ancienne version écrite conservée. Ye Xian (vers 850) est le plus ancien conte complet connu : marâtre, fête, chaussure d'or perdue. Basile (1634) donne la première version littéraire européenne, Perrault (1697) la plus diffusée. Les Grimm publient la leur (Aschenputtel) en 1812.",
+      "texte": "Tout dépend de ce qu'on appelle « Cendrillon ». Le Metropolitan Opera présente l'histoire de Rhodopis, une esclave, située en Égypte et rapportée par le géographe grec Strabon (au Ier siècle av. J.-C. selon le Met), comme la plus ancienne version écrite conservée. Ye Xian (IXe siècle) est le plus ancien conte complet connu : marâtre, fête, chaussure d'or perdue. Basile (1634) donne la première version littéraire européenne, Perrault (1697) la plus diffusée. Les Grimm publient la leur (Aschenputtel) en 1812.",
       "sources": [
         {
-          "titre": "A Tale as Old as Time?",
-          "editeur": "Metropolitan Opera (guide pédagogique)",
-          "url": "https://metopera.org/discover/education/educator-guides/cinderella/deep-dive",
+          "titre": "Cendrillon : Fun Facts (guide pédagogique)",
+          "editeur": "Metropolitan Opera",
+          "url": "https://metopera.org/discover/education/educator-guides/cendrillon/fun-facts",
           "consulte": "2026-12-12",
           "verification": "extrait"
         },
@@ -205,6 +226,13 @@
           "titre": "Cendrillon",
           "editeur": "Encyclopædia Universalis",
           "url": "https://www.universalis.fr/encyclopedie/cendrillon/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Cinderella",
+          "editeur": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Cinderella",
           "consulte": "2026-12-12",
           "verification": "extrait"
         },
@@ -244,7 +272,7 @@
       {
         "pays": "Chine",
         "code": "CN",
-        "recit": "Dans Ye Xian, conte consigné vers 850 par Duan Chengshi, l'héroïne perd une chaussure d'or lors d'une fête, et un roi la recherche.",
+        "recit": "Dans Ye Xian, conte consigné au IXe siècle par Duan Chengshi, l'héroïne perd une chaussure d'or lors d'une fête, et un roi la recherche.",
         "sources": [
           {
             "titre": "《酉阳杂俎》：脑洞大开的唐代奇书 (Xiong Jian, 19 avril 2024)",
@@ -308,7 +336,7 @@
       {
         "pays": "Espagne",
         "code": "ES",
-        "recit": "La Real Academia Española écrit que Cervantes est mort à Madrid le 22 avril 1616, à 68 ans. Son acte de décès figure au registre des défunts de la paroisse San Sebastián. Le 23 avril reste la date de la « Fête du livre » espagnole depuis 1930.",
+        "recit": "La Real Academia Española écrit que Cervantes est mort à Madrid le 22 avril 1616, à 68 ans. Le livre des défunts de la paroisse San Sebastián, où il est inscrit, date son inhumation et non sa mort. Le 23 avril reste la date de la « Fête du livre » espagnole depuis 1930.",
         "sources": [
           {
             "titre": "IV Centenario de Miguel de Cervantes",
@@ -318,7 +346,7 @@
             "verification": "extrait"
           },
           {
-            "titre": "Libro de difuntos (dossier d'exposition)",
+            "titre": "Libro de difuntos de la parroquia de San Sebastián (dossier de presse)",
             "editeur": "Biblioteca Nacional de España",
             "url": "https://www.bne.es/sites/default/files/repositorio-archivos/0303-libro-difuntos.pdf",
             "consulte": "2026-12-12",
@@ -351,13 +379,6 @@
             "url": "https://www.shakespeare.org.uk/explore-shakespeare/blogs/birth-and-burial-records-william-shakespeare/",
             "consulte": "2026-12-12",
             "verification": "extrait"
-          },
-          {
-            "titre": "Shakespeare and Cervantes: 400 years",
-            "editeur": "Folger Shakespeare Library",
-            "url": "https://folger.edu/blogs/shakespeare-and-beyond/shakespeare-and-cervantes-400-years",
-            "consulte": "2026-12-12",
-            "verification": "extrait"
           }
         ]
       }
@@ -381,7 +402,7 @@
     "affirmation": "Lord Elgin a emporté les marbres du Parthénon muni d'un firman, une autorisation officielle du sultan ottoman.",
     "enFrance": "On lit souvent qu'Elgin a agi au début du XIXe siècle avec l'autorisation des autorités ottomanes, qui gouvernaient alors Athènes.",
     "verdict": "nuance",
-    "explication": "Le seul document connu est une traduction italienne d'un texte de juillet 1801, conservée au British Museum ; une traduction anglaise en a été produite devant une commission parlementaire en 1816. Aucun original n'a été retrouvé dans les archives ottomanes. Pour le British Museum, c'est un firman. Pour ses contradicteurs, c'est une lettre d'un fonctionnaire ottoman, qui n'autorisait pas à détacher les sculptures du monument. Les sources disponibles ne permettent pas de trancher.",
+    "explication": "Aucun original n'a été retrouvé, ni dans les archives ottomanes ni ailleurs. Le seul texte connu est une traduction italienne, faite pour Elgin d'un document de juillet 1801 et achetée par le British Museum en 2006 ; une traduction anglaise en a été produite devant une commission parlementaire en 1816. Pour le British Museum, c'est un firman. L'historien William St Clair parle plutôt d'une « lettre vizirale » : le titre italien la présente comme une « lettre » du kaïmakam, le remplaçant du grand vizir, au juge et au voïvode d'Athènes. Ses contradicteurs ajoutent que le texte n'autorisait pas à détacher les sculptures du monument ; en 1805, Philip Hunt, l'aumônier d'Elgin, écrivait avoir donné « une extension » aux termes du document. Les sources disponibles ne permettent pas de trancher.",
     "regards": [
       {
         "pays": "Royaume-Uni",
@@ -442,6 +463,20 @@
     ],
     "sources": [
       {
+        "titre": "Appendix A: The Firman Obtained by Lord Elgin in 1801 and Related Documents (W. St Clair, Who Saved the Parthenon?, 2022)",
+        "editeur": "Open Book Publishers",
+        "url": "https://books.openbookpublishers.com/10.11647/obp.0136/ch26.xhtml",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The Italian-language version of Elgin's firman, owned by the British Museum",
+        "editeur": "CultureGrrl (ArtsJournal)",
+        "url": "https://www.artsjournal.com/culturegrrl/2009/08/deciphering_elgins_firman_is_t.html",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
         "titre": "Elgin Marbles",
         "editeur": "Wikipédia (en)",
         "url": "https://en.wikipedia.org/wiki/Elgin_Marbles",
@@ -459,24 +494,24 @@
     "affirmation": "Le sonnet a été inventé par Pétrarque.",
     "enFrance": "Le nom de Pétrarque est souvent attaché au sonnet : son Canzoniere compte 366 poèmes, en grande majorité des sonnets.",
     "verdict": "faux",
-    "explication": "Le sonnet naît environ un siècle avant Pétrarque, à la cour de l'empereur Frédéric II, dans la première moitié du XIIIe siècle. On en attribue généralement l'invention au notaire impérial Giacomo da Lentini, figure majeure de l'« école sicilienne », que Dante cite. L'attribution reste probable plutôt que certaine. Pétrarque n'a pas inventé la forme : il en est devenu le modèle. Le chercheur Hassanally Ladha soutient en outre une influence de la poésie arabe ; c'est une hypothèse discutée.",
+    "explication": "Le sonnet naît environ un siècle avant Pétrarque, à la cour de l'empereur Frédéric II, dans la première moitié du XIIIe siècle. On en attribue généralement l'invention au notaire impérial Giacomo da Lentini, figure majeure de l'« école sicilienne », que Dante cite. L'attribution reste probable plutôt que certaine. Pétrarque n'a pas inventé la forme : il en est devenu le modèle. Le chercheur Hassanaly Ladha soutient en outre une influence de la poésie arabe ; c'est une hypothèse discutée.",
     "regards": [
       {
         "pays": "Italie",
         "code": "IT",
-        "recit": "En Italie, le sonnet est présenté comme une création de l'école poétique sicilienne. Une notice reprise de l'encyclopédie Treccani attribue « probablement » sa paternité à Giacomo da Lentini, fonctionnaire impérial entre 1233 et 1241. Un média sicilien titre : « Tu la connais par Dante et Shakespeare, mais elle est sicilienne ».",
+        "recit": "En Italie, le sonnet est présenté comme une création de l'école poétique sicilienne. L'encyclopédie Treccani juge « indubitable » qu'il naît en Italie avec Giacomo da Lentini, premier poète de cette école, « considéré pour cette raison comme son inventeur ». Son Enciclopedia Italiana de 1932 était plus prudente : il fut « peut-être » l'inventeur de cette forme. Un média sicilien titre : « Tu la connais par Dante et Shakespeare, mais elle est sicilienne ».",
         "sources": [
           {
-            "titre": "Scuola poetica siciliana (L. Leonardi)",
-            "editeur": "Université pour étrangers de Sienne",
-            "url": "https://online.unistrasi.it/docenti/Allegati/513_Lino%20Leonardi_Scuola%20Poetica%20Siciliana.pdf",
+            "titre": "sonetto (Enciclopedia dell'Italiano)",
+            "editeur": "Treccani",
+            "url": "https://www.treccani.it/enciclopedia/sonetto_(Enciclopedia-dell'Italiano)/",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
           {
-            "titre": "Il sonetto di Giacomo da Lentini e la scuola siciliana",
-            "editeur": "Studenti.it",
-            "url": "https://www.studenti.it/scuola-siciliana-giacomo-da-lentini-sonetto.html",
+            "titre": "Giacomo da Lentini (Enciclopedia Italiana, 1932)",
+            "editeur": "Treccani",
+            "url": "https://www.treccani.it/enciclopedia/giacomo-da-lentini_(Enciclopedia-Italiana)/",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
@@ -554,7 +589,7 @@
       {
         "pays": "Irak",
         "code": "IQ",
-        "recit": "Une autre tablette de l'épopée, dite « tablette du rêve », volée dans un musée irakien (en 1991 selon la plupart des sources, en 2003 selon d'autres), a été restituée par les États-Unis en septembre 2021. En décembre, à Bagdad, le ministre de la Culture Hassan Nadhem a salué sa « valeur symbolique » pour les restitutions.",
+        "recit": "Une autre tablette de l'épopée, dite « tablette du rêve », pillée dans un musée irakien pendant la guerre du Golfe de 1991, a été restituée par les États-Unis en septembre 2021. Le 7 décembre, lors d'une cérémonie à Bagdad, le ministre de la Culture Hassan Nadhem a salué sa « valeur symbolique » pour les restitutions.",
         "sources": [
           {
             "titre": "Iraq marks return of looted Gilgamesh Tablet from the US",
@@ -567,6 +602,13 @@
             "titre": "Historic Repatriation of the Gilgamesh Dream Tablet",
             "editeur": "Smithsonian Institution",
             "url": "https://global.si.edu/blog/historic-repatriation-gilgamesh-dream-tablet",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Ancient Gilgamesh tablet returns to Iraq 30 years after being looted",
+            "editeur": "PBS NewsHour (AP)",
+            "url": "https://www.pbs.org/newshour/arts/ancient-gilgamesh-tablet-returns-to-iraq-30-years-after-being-looted",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -620,8 +662,15 @@
       "Inde"
     ],
     "bonneReponse": 3,
-    "explication": "Ce récit vient du Shatapatha Brahmana, texte védique, le plus ancien à raconter le déluge de Manu. Sa date est débattue ; on le situe souvent vers le VIe siècle av. J.-C. Le poisson n'y est associé à aucun dieu. Plus tard, les Purana et le Mahabharata l'identifient à Matsya, avatar de Vishnou.",
+    "explication": "Ce récit vient du Shatapatha Brahmana, texte védique, le plus ancien à raconter le déluge de Manu. Sa date est débattue ; certaines sources le situent vers le VIe siècle av. J.-C. Le poisson n'y est associé à aucun dieu. Plus tard, les Purana et le Mahabharata l'identifient à Matsya, avatar de Vishnou.",
     "sources": [
+      {
+        "titre": "Deluge, The (Encyclopædia Britannica, 11e éd., 1911)",
+        "editeur": "Wikisource",
+        "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Deluge,_The",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
       {
         "titre": "Matsya and the Great Flood",
         "editeur": "EBSCO Research Starters",
@@ -649,10 +698,10 @@
       "Venise",
       "Mantoue",
       "Florence",
-      "Rome"
+      "Naples"
     ],
     "bonneReponse": 2,
-    "explication": "Euridice, de Jacopo Peri, est créée au palais Pitti de Florence le 6 octobre 1600, pour les noces de Marie de Médicis et d'Henri IV ; Peri y chante lui-même Orphée. Sa Dafne, créée à Florence en 1598 (1597 selon certaines sources), est souvent tenue pour le premier opéra, mais sa musique est perdue : seul le livret subsiste. L'Orfeo de Monteverdi, créé à Mantoue en 1607, est le plus ancien opéra encore régulièrement joué.",
+    "explication": "Euridice, de Jacopo Peri, est créée au palais Pitti de Florence le 6 octobre 1600, pour les noces de Marie de Médicis et d'Henri IV ; Peri y chante lui-même Orphée. Sa Dafne, créée à Florence chez Jacopo Corsi pendant le carnaval de 1598 (1597 dans l'ancien calendrier florentin, d'où des dates divergentes), est souvent tenue pour le premier opéra. Mais sa musique est presque entièrement perdue : il en reste le livret et quelques fragments. L'Orfeo de Monteverdi, créé à Mantoue en 1607, est le plus ancien opéra encore régulièrement joué.",
     "ailleurs": [
       {
         "pays": "Japon",
@@ -704,6 +753,13 @@
         "url": "https://www.ebsco.com/research-starters/history/first-performance-monteverdis-la-favola-dorfeo",
         "consulte": "2026-12-12",
         "verification": "extrait"
+      },
+      {
+        "titre": "Dafne",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Dafne",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
       }
     ]
   },
@@ -723,7 +779,7 @@
       "Vietnam"
     ],
     "bonneReponse": 2,
-    "explication": "Le kunqu se développe à Kunshan, près de Suzhou, sous la dynastie Ming (XIVe-XVIIe siècles) ; une découverte récente suggère une origine dès la fin des Yuan. Selon l'UNESCO, ses modèles rythmiques ont beaucoup influencé des formes plus récentes, comme l'opéra du Sichuan ou l'opéra de Pékin. Proclamé en 2001, il est inscrit en 2008 sur la Liste représentative du patrimoine culturel immatériel.",
+    "explication": "Le kunqu se développe à Kunshan, près de Suzhou, sous la dynastie Ming (XIVe-XVIIe siècles) ; des sources chinoises font remonter ses débuts à la fin des Yuan (XIVe siècle). Selon l'UNESCO, ses modèles rythmiques ont beaucoup influencé des formes plus récentes, comme l'opéra du Sichuan ou l'opéra de Pékin. Proclamé en 2001, il est inscrit en 2008 sur la Liste représentative du patrimoine culturel immatériel.",
     "sources": [
       {
         "titre": "L'opéra Kunqu",
@@ -769,7 +825,7 @@
       "Le 6 janvier"
     ],
     "bonneReponse": 1,
-    "explication": "L'idée vient de l'écrivain valencien Vicente Clavel et de la Chambre officielle du livre de Barcelone. Un décret royal de février 1926 (signé le 6, publié le 9 selon les sources) fixe la fête au 7 octobre, date de naissance supposée de Cervantes, déduite de son baptême. Elle est célébrée pour la première fois le 7 octobre 1926. En 1930, un décret la déplace au 23 avril, date retenue pour la mort de Cervantes.",
+    "explication": "L'idée vient de l'écrivain valencien Vicente Clavel et de la Chambre officielle du livre de Barcelone. Un décret royal du 6 février 1926, publié à la Gaceta de Madrid le 9, fixe la fête au 7 octobre, date de naissance supposée de Cervantes, déduite de son baptême. Elle est célébrée pour la première fois le 7 octobre 1926. Un décret du 7 septembre 1930 la déplace au 23 avril, date retenue pour la mort de Cervantes.",
     "ailleurs": [
       {
         "pays": "UNESCO",
@@ -794,16 +850,23 @@
     ],
     "sources": [
       {
-        "titre": "Educació i Història: Revista d'Història de l'Educació (déc. 2013)",
-        "editeur": "DOAJ / Institut d'Estudis Catalans",
-        "url": "https://doaj.org/article/9f1ebb660d8a4db1891e59fd4757cbb8",
+        "titre": "Gaceta de Madrid, n° 40 (9 février 1926)",
+        "editeur": "Agencia Estatal Boletín Oficial del Estado",
+        "url": "https://boe.es/gazeta/dias/1926/02/09/pdfs/GMD-1926-40.pdf",
         "consulte": "2026-12-12",
         "verification": "extrait"
       },
       {
-        "titre": "Article sur la Fête du livre (Educació i Història)",
+        "titre": "Real Decreto 307/1993 (Día del Libro), qui abroge les décrets du 6 février 1926 et du 7 septembre 1930",
+        "editeur": "Agencia Estatal Boletín Oficial del Estado",
+        "url": "https://www.boe.es/eli/es/rd/1993/02/26/307",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Article de Luis Miguel Lázaro sur Vicente Clavel et l'Editorial Cervantes (Educació i Història, n° 22, 2013)",
         "editeur": "Institut d'Estudis Catalans",
-        "url": "https://revistes.iec.cat/index.php/EduH/article/download/75212/74967/82000",
+        "url": "https://revistes.iec.cat/index.php/EduH/article/view/75212",
         "consulte": "2026-12-12",
         "verification": "extrait"
       },

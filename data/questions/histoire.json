@@ -8,12 +8,12 @@
     "affirmation": "Napoléon était petit.",
     "enFrance": "L'image d'un Napoléon de petite taille est répandue, en France comme ailleurs.",
     "verdict": "faux",
-    "explication": "À l'autopsie, le médecin Antommarchi le mesure à 5 pieds 2 pouces 4 lignes, en unités françaises, soit environ 1,686 m : une taille dans la moyenne de son époque. Lue en pieds et pouces anglais, la même mesure donne environ 1,57 m. C'est l'une des sources du mythe.",
+    "explication": "À l'autopsie, le médecin Antommarchi le mesure à environ 5 pieds 2 pouces (plus quelques lignes, selon les transcriptions), en unités françaises, soit environ 1,686 m : une taille dans la moyenne de son époque. Lue en pieds et pouces anglais, la même mesure donne environ 1,57 m. C'est l'une des sources du mythe.",
     "regards": [
       {
         "pays": "Royaume-Uni",
         "code": "GB",
-        "recit": "À partir de 1803, le caricaturiste James Gillray popularise outre-Manche le personnage de « Little Boney », un Napoléon minuscule et colérique. Selon l'historien Tim Clayton, Napoléon était dessiné de stature normale avant cette date.",
+        "recit": "À partir de 1803, le caricaturiste James Gillray popularise outre-Manche le personnage de « Little Boney », un Napoléon minuscule et colérique. Selon l'historien Tim Clayton, cité par la presse, Napoléon était dessiné de stature normale avant cette date.",
         "sources": [
           {
             "titre": "Maniac-raving's, or Little Boney in a strong fit (Gillray, 1803)",
@@ -41,7 +41,7 @@
       {
         "pays": "France",
         "code": "FR",
-        "recit": "La Fondation Napoléon conclut, d'après la mesure d'Antommarchi, à une taille « pas inférieure à 1,686 m ».",
+        "recit": "Un article de l'historien Marcel Dunan (1963), publié sur le site de la Fondation Napoléon, conclut d'après les témoignages d'époque à une taille « pas inférieure à 1,686 m ».",
         "sources": [
           {
             "titre": "La taille de Napoléon",
@@ -120,9 +120,9 @@
             "verification": "extrait"
           },
           {
-            "titre": "The Declaration of War against Japan",
+            "titre": "Declaration of War Against Japan",
             "editeur": "History, Art & Archives, Chambre des représentants",
-            "url": "https://history.house.gov/Historical-Highlights/1901-1950/The-Declaration-of-War-against-Japan/",
+            "url": "https://history.house.gov/Collection/Detail/30209",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -132,7 +132,7 @@
         "pays": "Chine",
         "code": "CN",
         "reponse": "18 septembre 1931",
-        "recit": "La guerre de résistance contre le Japon était datée du 7 juillet 1937 (incident du pont Marco-Polo). En janvier 2017, le ministère de l'Éducation a demandé aux manuels de parler d'une « guerre de résistance de 14 ans », à partir de l'incident de Moukden du 18 septembre 1931.",
+        "recit": "La guerre de résistance contre le Japon était datée du 7 juillet 1937 (incident du pont Marco-Polo). Par une note du 3 janvier 2017, le ministère de l'Éducation a demandé aux manuels de parler d'une « guerre de résistance de 14 ans », à partir de l'incident de Moukden du 18 septembre 1931.",
         "sources": [
           {
             "titre": "China's history textbooks told to modify date war began against Japan",
@@ -142,16 +142,16 @@
             "verification": "extrait"
           },
           {
-            "titre": "China adds six years to second World War in school textbooks",
-            "editeur": "The Irish Times",
-            "url": "https://www.irishtimes.com/news/world/asia-pacific/china-adds-six-years-to-second-world-war-in-school-textbooks-1.2934168",
+            "titre": "China makes war with Japan six years longer",
+            "editeur": "Dawn / AFP",
+            "url": "https://www.dawn.com/news/1307891/china-makes-war-with-japan-six-years-longer",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
           {
-            "titre": "Textbooks revised to underscore 14-year anti-Japanese war",
-            "editeur": "China Daily",
-            "url": "https://covid-19.chinadaily.com.cn/china/2017-02/21/content_28286385.htm",
+            "titre": "China is rewriting textbooks so its eight-year war of resistance against Japan is now six years longer",
+            "editeur": "Quartz",
+            "url": "https://qz.com/881785/china-is-rewriting-textbooks-so-its-eight-year-war-of-resistance-against-japan-is-now-six-years-longer",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -233,7 +233,7 @@
       {
         "pays": "Chine",
         "code": "CN",
-        "recit": "Depuis une décision de l'Assemblée populaire nationale du 27 février 2014, le 3 septembre est le « Jour de la victoire de la guerre de résistance du peuple chinois contre l'agression japonaise ».",
+        "recit": "Depuis une décision du Comité permanent de l'Assemblée populaire nationale du 27 février 2014, le 3 septembre est le « Jour de la victoire de la guerre de résistance du peuple chinois contre l'agression japonaise ».",
         "sources": [
           {
             "titre": "China ratifies national days on anti-Japanese war victory, Nanjing Massacre",
@@ -247,15 +247,8 @@
       {
         "pays": "Japon",
         "code": "JP",
-        "recit": "Le 15 août est, depuis une décision du gouvernement de 1982, le « jour de deuil des morts de la guerre et de prière pour la paix », appelé couramment « jour de la fin de la guerre » (終戦の日). Ce n'est pas un jour de victoire.",
+        "recit": "Le 15 août est, depuis une décision du gouvernement du 13 avril 1982, le « jour de deuil des morts de la guerre et de prière pour la paix », appelé couramment « jour de la fin de la guerre » (終戦の日). Ce n'est pas un jour de victoire.",
         "sources": [
-          {
-            "titre": "戦没者を追悼し平和を祈念する日",
-            "editeur": "Gouvernement du Japon",
-            "url": "https://www.gov-online.go.jp/pr/media/paper/tsukidashi/1723.html",
-            "consulte": "2026-12-12",
-            "verification": "extrait"
-          },
           {
             "titre": "全国戦没者追悼式",
             "editeur": "Ministère japonais de la Santé, du Travail et des Affaires sociales",
@@ -298,16 +291,16 @@
         "recit": "57 % URSS, 20 % États-Unis, 12 % Royaume-Uni.",
         "sources": [
           {
-            "titre": "Ifop : la nation ayant le plus contribué à la défaite de l'Allemagne (série 1945-2014)",
+            "titre": "Ifop, étude n° 2684 (nation ayant le plus contribué à la défaite de l'Allemagne)",
             "editeur": "Ifop",
             "url": "https://www.ifop.com/wp-content/uploads/2018/03/2684-1-study_file.pdf",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
           {
-            "titre": "Synthèse : la Libération",
+            "titre": "Qui a vaincu le nazisme ?",
             "editeur": "Hérodote",
-            "url": "https://www.herodote.net/histoire/synthese.php?ID=2566&get_all=1",
+            "url": "https://www.herodote.net/Qui_a_vaincu_le_nazisme_-synthese-2566.php",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -316,7 +309,7 @@
       {
         "pays": "France (2015 et 2024)",
         "code": "FR",
-        "recit": "2015 : 54 % États-Unis, 23 % URSS, 18 % Royaume-Uni. 2024 : 60 % États-Unis, 25 % URSS, 15 % Royaume-Uni.",
+        "recit": "Mai 2015 : 54 % États-Unis, 23 % URSS. Juin 2024 : 60 % États-Unis, 25 % URSS, 15 % Royaume-Uni.",
         "sources": [
           {
             "titre": "Ifop pour Metronews, mai 2015",
@@ -329,6 +322,13 @@
             "titre": "Ifop-Fiducial pour Sud Radio, 2024",
             "editeur": "Ifop",
             "url": "https://ifop.com/wp-content/uploads/2024/06/120531_23-Resultats.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "69 % des Français estiment que la Russie est une menace pour la France (sondage Ifop-Fiducial)",
+            "editeur": "Sud Radio",
+            "url": "https://www.sudradio.fr/sud-radio/69-des-francais-estiment-que-la-russie-est-une-menace-pour-la-france",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -350,11 +350,11 @@
       "La Porte de l'Occident"
     ],
     "bonneReponse": 0,
-    "explication": "Ce nom se trouve surtout dans des textes andalous des Xe-XIe siècles, qui glorifiaient le califat de Cordoue : ce n'est pas un nom contemporain de la bataille. Universalis le rapproche de la voie romaine proche du site. Charles Martel y bat l'armée d'Abd al-Rahman al-Ghafiqi, qui est tué.",
+    "explication": "Selon Hérodote, ce nom se trouve surtout dans des textes andalous des Xe-XIe siècles, qui glorifiaient le califat de Cordoue : ce n'est pas un nom contemporain de la bataille. Universalis le rapproche de la voie romaine proche du site. Charles Martel y bat l'armée d'Abd al-Rahman al-Ghafiqi, qui est tué.",
     "ailleurs": [
       {
         "pays": "Al-Andalus (monde arabe)",
-        "recit": "La bataille y est mémorisée comme un lieu de martyre et non comme une étape décisive.",
+        "recit": "Selon Hérodote, ces textes mettent l'accent sur les « martyrs » tombés au combat. En Orient, la chronique de Tabari ne mentionne pas Poitiers.",
         "sources": [
           {
             "titre": "Poitiers, bataille de (732/33)",
@@ -416,7 +416,7 @@
       "Les Latins"
     ],
     "bonneReponse": 0,
-    "explication": "Les chroniqueurs arabes parlaient surtout des Franj, sans distinguer croisés, pèlerins et colons. L'expression al-ḥurūb al-ṣalībiyya (« guerres de la croix ») ne s'impose comme nom de ces guerres qu'au XIXe siècle, via des traductions d'histoires françaises. Des travaux récents (Abbès Zouache) relèvent toutefois que le néologisme al-ṣalībiyya circule dès la fin du XIIe siècle.",
+    "explication": "Les chroniqueurs arabes parlaient surtout des Franj, sans distinguer croisés, pèlerins et colons. L'expression al-ḥurūb al-ṣalībiyya (« guerres de la croix ») n'apparaît en arabe que tardivement, dans des traductions d'ouvrages européens : les historiens la datent en général du XIXe siècle, certains plus tard encore. Selon une recension de La Vie des idées (2026), l'historien Abbès Zouache relève toutefois que le néologisme al-ṣalībiyya, pour désigner les croisés, circule dès la fin du XIIe siècle.",
     "ailleurs": [
       {
         "pays": "Monde arabe",
@@ -489,17 +489,17 @@
       {
         "pays": "Algérie",
         "code": "DZ",
-        "recit": "On parle de « Révolution algérienne », de « Révolution du 1er Novembre » ou de « guerre de libération nationale » (ثورة التحرير, thawrat al-taḥrīr, « révolution de libération »). Les manuels scolaires algériens l'appellent « la Révolution », avec une majuscule.",
+        "recit": "On parle de « glorieuse Révolution de libération », de « Révolution du 1er Novembre » ou de « guerre de libération nationale » (ثورة التحرير, thawrat al-taḥrīr, « révolution de libération »). L'historien Gilbert Meynier (Insaniyat, 2004) discute ce mot de « Révolution ».",
         "sources": [
           {
-            "titre": "Cérémonie commémorative au musée du Moudjahid",
+            "titre": "72e anniversaire du déclenchement de la glorieuse Révolution de libération",
             "editeur": "APS (Algérie Presse Service)",
             "url": "https://www.aps.dz/fr/algerie/actualite-nationale/mvxj1p56-ceremonie-commemorative-au-musee-du-moudjahid",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
           {
-            "titre": "La « Révolution » du FLN (1954-1962)",
+            "titre": "Gilbert Meynier, La « Révolution » du FLN (1954-1962)",
             "editeur": "Insaniyat (CRASC)",
             "url": "https://www.insaniyat.crasc.dz/en/article/la-revolution-du-fln-1954-1962",
             "consulte": "2026-12-12",
@@ -595,6 +595,13 @@
             "url": "https://en.vietnamplus.vn/nine-years-taken-to-secure-dien-bien-phu-victory-post288398.vnp",
             "consulte": "2026-12-12",
             "verification": "extrait"
+          },
+          {
+            "titre": "Đường lối chiến tranh nhân dân đánh bại âm mưu chiến lược của thực dân Pháp và can thiệp Mỹ",
+            "editeur": "Nhân Dân",
+            "url": "https://nhandan.vn/duong-loi-chien-tranh-nhan-dan-danh-bai-am-muu-chien-luoc-cua-thuc-dan-phap-va-can-thiep-my-post464554.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
           }
         ]
       }
@@ -678,7 +685,7 @@
       "Guatemala"
     ],
     "bonneReponse": 0,
-    "explication": "Au Mexique, on parle d'« intervention estadounidense » ou « norteamericana », ou encore de « guerre de 47 ». Selon l'historienne Josefina Zoraida Vázquez, on parlait d'abord de « guerre du Texas » en 1846 ; l'expression d'« intervention » s'impose après le débarquement du général Scott à Veracruz. À l'issue de cette guerre, le Mexique cède une grande partie de son territoire.",
+    "explication": "Au Mexique, on parle d'« intervención estadounidense » ou « norteamericana ». Selon l'historienne Josefina Zoraida Vázquez, on parlait d'abord de « guerre du Texas » en 1846 ; l'expression d'« intervention » s'impose après le débarquement du général Scott à Veracruz. À l'issue de cette guerre, le Mexique cède une grande partie de son territoire.",
     "regards": [
       {
         "pays": "Mexique",
@@ -735,7 +742,7 @@
           {
             "titre": "Seven Years' War",
             "editeur": "Mount Vernon Digital Encyclopedia",
-            "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/seven-years-war",
+            "url": "https://mountvernon.org/digital-encyclopedia/article/seven-years-war",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -750,13 +757,6 @@
             "titre": "La guerre de la conquête (Cap-aux-Diamants, n° 99, 2009)",
             "editeur": "Érudit",
             "url": "https://www.erudit.org/en/journals/cd/2009-n99-cd1044830/",
-            "consulte": "2026-12-12",
-            "verification": "extrait"
-          },
-          {
-            "titre": "The War of the Conquest",
-            "editeur": "Alloprof",
-            "url": "https://cms.alloprof.qc.ca/en/students/vl/history/the-war-of-the-conquest-h1153",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
@@ -845,7 +845,7 @@
         "recit": "Le nom désigne l'engagement des « volontaires du peuple chinois ».",
         "sources": [
           {
-            "titre": "抗美援朝战争：打得一拳开，免得百拳来",
+            "titre": "伟大征程丨抗美援朝战争：打得一拳开，免得百拳来",
             "editeur": "Xinhua",
             "url": "https://www.news.cn/politics/20260617/c64d386b95d74cd4b915898d877f8080/c.html",
             "consulte": "2026-12-12",
@@ -866,7 +866,7 @@
         "recit": "« Guerre de libération de la patrie » (조국해방전쟁).",
         "sources": [
           {
-            "titre": "6·25전쟁 명칭",
+            "titre": "한국전쟁? 남북전쟁? 자유수호전쟁?…\"6.25에 진짜 이름 붙이자\"",
             "editeur": "Money Today (Corée du Sud)",
             "url": "https://www.mt.co.kr/politics/2024/10/03/2024100214082887142",
             "consulte": "2026-12-12",
@@ -877,10 +877,10 @@
       {
         "pays": "Corée du Sud",
         "code": "KR",
-        "recit": "Officiellement « guerre du 6-25 » (6·25전쟁, lu yugio jeonjaeng), d'après la date de l'invasion du 25 juin 1950 ; on dit aussi « guerre de Corée » (한국전쟁).",
+        "recit": "Officiellement « guerre du 6-25 » (6·25전쟁, lu yugio jeonjaeng), d'après la date de l'invasion du 25 juin 1950 : c'est le nom retenu par l'Institut national d'histoire coréenne et le ministère de la Défense. On dit aussi « guerre de Corée » (한국전쟁).",
         "sources": [
           {
-            "titre": "6·25전쟁 명칭",
+            "titre": "한국전쟁? 남북전쟁? 자유수호전쟁?…\"6.25에 진짜 이름 붙이자\"",
             "editeur": "Money Today (Corée du Sud)",
             "url": "https://www.mt.co.kr/politics/2024/10/03/2024100214082887142",
             "consulte": "2026-12-12",
@@ -911,7 +911,7 @@
       "Un protectorat français de cinquante ans"
     ],
     "bonneReponse": 1,
-    "explication": "Par l'ordonnance du 17 avril 1825, Charles X reconnaît l'indépendance proclamée en 1804. En échange, il impose une indemnité de 150 millions de francs et des droits de douane avantageux pour la France. L'émissaire arrive avec une escadre de navires de guerre. La somme est ramenée à 90 millions en 1838. Pour payer, Haïti emprunte auprès de banques françaises : d'où l'expression « double dette ». Les sources divergent sur la fin des paiements : 1878 pour la dernière échéance de l'indemnité selon les données du New York Times, 1888 selon un texte de l'Assemblée nationale et Hérodote, et le milieu du XXe siècle si l'on compte les emprunts.",
+    "explication": "Par l'ordonnance du 17 avril 1825, Charles X reconnaît l'indépendance proclamée en 1804. En échange, il impose une indemnité de 150 millions de francs et des droits de douane avantageux pour la France. L'émissaire arrive avec une escadre de navires de guerre. La somme est ramenée à 90 millions en 1838. Pour payer, Haïti emprunte auprès de banques françaises : d'où l'expression « double dette ». Les sources divergent sur la fin des paiements : 1878 pour la dernière échéance de l'indemnité selon les données du New York Times, 1888 selon Hérodote, et 1947 si l'on compte les emprunts contractés pour la payer, selon l'ONU.",
     "ailleurs": [
       {
         "pays": "Haïti",
@@ -979,9 +979,9 @@
         "verification": "extrait"
       },
       {
-        "titre": "Proposition de résolution sur la « double dette » d'Haïti (n° 1267)",
-        "editeur": "Assemblée nationale",
-        "url": "https://questions.assemblee-nationale.fr/dyn/17/textes/l17b1267_proposition-resolution.pdf",
+        "titre": "Indemnité haïtienne et « milliard des émigrés »",
+        "editeur": "Hérodote",
+        "url": "https://www.herodote.net/La_monarchie_solde_les_comptes_des_Revolutions_francaise_et_haitienne-synthese-3555.php",
         "consulte": "2026-12-12",
         "verification": "extrait"
       },
@@ -996,6 +996,13 @@
         "titre": "Haiti's independence debt",
         "editeur": "NPR, Planet Money",
         "url": "https://www.npr.org/sections/money/2021/10/05/1042518732/haitis-independence-debt",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Article d'ONU Info sur la dette de l'indépendance d'Haïti (avril 2025)",
+        "editeur": "Nations unies",
+        "url": "https://news.un.org/en/story/2025/04/1162406",
         "consulte": "2026-12-12",
         "verification": "extrait"
       }
@@ -1051,8 +1058,8 @@
       },
       {
         "titre": "习近平：在庆祝中国共产党成立100周年大会上的讲话",
-        "editeur": "Guangming Daily (gmw.cn)",
-        "url": "https://m.gmw.cn/baijia/2021-07/01/34965021.html",
+        "editeur": "Gouvernement chinois (gov.cn)",
+        "url": "https://www.gov.cn/xinwen/2021-07/01/content_5621847.htm",
         "consulte": "2026-12-12",
         "verification": "extrait"
       },
@@ -1122,7 +1129,7 @@
             "verification": "extrait"
           },
           {
-            "titre": "Article sur le mouvement du 4-Mai",
+            "titre": "Centenary of the May Fourth Movement",
             "editeur": "Université de Pékin",
             "url": "https://english.pku.edu.cn/news_events/news/focus/8388.html",
             "consulte": "2026-12-12",
@@ -1183,7 +1190,7 @@
       "Septime Sévère"
     ],
     "bonneReponse": 1,
-    "explication": "La Banque centrale de Tunisie met en circulation le 17 mars 2014 un billet de 5 dinars (type 2013) qui porte au recto le portrait d'Hannibal et au verso des navires carthaginois. Les billets de 5 dinars précédents (types 1993 et 2008), retirés au 1er janvier 2015, montraient déjà son profil et le port militaire punique. Un nouveau billet de 5 dinars circule depuis avril 2026 : son motif n'a pas été vérifié ici. Le général carthaginois a été vaincu par Scipion l'Africain à Zama, en 202 av. J.-C.",
+    "explication": "La Banque centrale de Tunisie met en circulation le 17 mars 2014 un billet de 5 dinars (type 2013) qui porte au recto le portrait d'Hannibal et au verso des navires carthaginois. Les billets de 5 dinars précédents (types 1993 et 2008), retirés au 1er janvier 2015, montraient déjà son profil et le port militaire punique. Depuis 2022, un autre billet de 5 dinars montre l'agronome Slaheddine El Amami et l'aqueduc romain de Zaghouan ; le billet émis le 10 avril 2026 en est une version actualisée, avec de nouvelles signatures. Le général carthaginois a été vaincu par Scipion l'Africain à Zama, en 202 av. J.-C.",
     "ailleurs": [
       {
         "pays": "Tunisie",
@@ -1205,9 +1212,16 @@
             "verification": "extrait"
           },
           {
-            "titre": "Tunisie : un nouveau billet de 5 dinars entre en circulation",
+            "titre": "Tunisie: Un nouveau billet de 5 dinars entre en circulation",
             "editeur": "AllAfrica",
             "url": "https://fr.allafrica.com/stories/202604110035.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Tunisia new 5-dinar note (B537a) confirmed introduced on 28.04.2022",
+            "editeur": "Banknote News",
+            "url": "https://banknotenews.com/?p=36299",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -1219,7 +1233,7 @@
         "recit": "L'hymne national, Il Canto degli Italiani (paroles de Goffredo Mameli, 1847), chante une Italie qui « s'est coiffée du casque de Scipion » : Scipion l'Africain, le vainqueur d'Hannibal à Zama. Le chant devient hymne provisoire en 1946.",
         "sources": [
           {
-            "titre": "Inno nazionale (traduction anglaise)",
+            "titre": "National Anthem (page en anglais)",
             "editeur": "Présidence de la République italienne (Quirinale)",
             "url": "https://new.quirinale.it/page/inno_en",
             "consulte": "2026-12-12",
@@ -1266,22 +1280,22 @@
     "affirmation": "Philippe II avait baptisé sa flotte de 1588 l'« Invincible Armada ».",
     "enFrance": "En français, la flotte envoyée par Philippe II contre l'Angleterre en 1588 est couramment appelée l'« Invincible Armada », y compris dans les encyclopédies.",
     "verdict": "faux",
-    "explication": "Le nom espagnol est « Grande y Felicísima Armada », la « grande et très heureuse flotte ». Selon les Royal Museums Greenwich, Philippe II la jugeait invincible, mais ce n'était pas son nom. L'origine du surnom est discutée : Hérodote et le quotidien espagnol El Debate y voient un surnom donné après coup, par ironie ; la revue espagnole Muy Interesante rapporte plusieurs hypothèses, dont une origine italienne. La flotte est défaite au large de Gravelines en août 1588.",
+    "explication": "Le nom espagnol est « Grande y Felicísima Armada », la « grande et très heureuse flotte ». Selon le National Maritime Museum de Greenwich, Philippe II la jugeait invincible, mais ce n'était pas son nom. L'origine du surnom est discutée : Hérodote parle d'un surnom donné plus tard, « avec une teinte d'ironie » ; le quotidien espagnol El Debate l'attribue à un conseiller d'Élisabeth Ire ; la revue Muy Interesante, avec les historiens Colin Martin et Geoffrey Parker, situe l'origine de la moquerie dans un texte présenté comme la « copie d'une lettre ». La flotte est défaite au large de Gravelines le 8 août 1588.",
     "regards": [
       {
         "pays": "Espagne",
         "code": "ES",
-        "recit": "Les sources espagnoles retiennent le nom de « Grande y Felicísima Armada ». Le quotidien El Debate (2022) attribue le surnom « Invencible » à l'ironie d'un conseiller d'Élisabeth Ire ; Muy Interesante souligne que l'origine du mot reste discutée.",
+        "recit": "Les sources espagnoles retiennent le nom de « Grande y Felicísima Armada ». Le quotidien El Debate (2022) attribue le surnom « Invencible » à l'ironie d'un conseiller d'Élisabeth Ire. Muy Interesante situe plutôt l'origine de la moquerie dans un texte présenté comme la « copie d'une lettre ».",
         "sources": [
           {
-            "titre": "Article sur l'« Armada Invencible » (2022)",
+            "titre": "Article du 25 juillet 2022 sur l'« Armada Invencible »",
             "editeur": "El Debate",
             "url": "https://www.eldebate.com/historia/20220725/invencible-armada-invencible.html",
             "consulte": "2026-12-12",
             "verification": "extrait"
           },
           {
-            "titre": "Article sur l'origine du nom « Armada Invencible »",
+            "titre": "Article sur l'origine de l'adjectif « invencible »",
             "editeur": "Muy Interesante",
             "url": "https://muyinteresante.okdiario.com/?p=571902",
             "consulte": "2026-12-12",
@@ -1292,11 +1306,11 @@
       {
         "pays": "Royaume-Uni",
         "code": "GB",
-        "recit": "Outre-Manche, on parle simplement de la « Spanish Armada ». Le National Maritime Museum de Greenwich cite aussi le nom espagnol, « la felicissima armada », traduit par « la flotte très heureuse ».",
+        "recit": "Outre-Manche, on parle simplement de la « Spanish Armada ». Selon le National Maritime Museum de Greenwich, Philippe II jugeait sa flotte invincible.",
         "sources": [
           {
             "titre": "Spanish Armada: history, causes and timeline",
-            "editeur": "Royal Museums Greenwich",
+            "editeur": "National Maritime Museum (Royal Museums Greenwich)",
             "url": "https://nmm.ac.uk/stories/topics/spanish-armada-history-causes-timeline",
             "consulte": "2026-12-12",
             "verification": "extrait"
@@ -1306,7 +1320,7 @@
       {
         "pays": "France",
         "code": "FR",
-        "recit": "L'Encyclopædia Universalis indexe la flotte sous « Armada, l'Invincible ». Le site Hérodote précise que ce nom lui a été donné plus tard, avec une certaine ironie.",
+        "recit": "L'Encyclopædia Universalis indexe la flotte sous « Armada, l'Invincible ». Le site Hérodote précise qu'elle a été surnommée ainsi plus tard, « avec une teinte d'ironie », et que Philippe II ne l'a jamais nommée de la sorte.",
         "sources": [
           {
             "titre": "Armada, l'Invincible",
@@ -1316,9 +1330,9 @@
             "verification": "extrait"
           },
           {
-            "titre": "Éphéméride du 8 août 1588 (Invincible Armada)",
+            "titre": "8 août 1588",
             "editeur": "Hérodote",
-            "url": "https://www.herodote.net/histoire/evenement.php?jour=15880808",
+            "url": "https://www.herodote.net/8_aout_1588-evenement-15880808.php",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
@@ -1342,7 +1356,7 @@
       "Pologne"
     ],
     "bonneReponse": 2,
-    "explication": "C'est le nom employé par le parti au pouvoir en RDA (SED) dès la construction du mur, en août 1961 : le mur aurait protégé le pays contre les menées « revanchistes » de l'Ouest. L'Agence fédérale allemande pour l'éducation civique (bpb) rappelle qu'il a surtout mis fin à la fuite massive des habitants vers l'Ouest. Au moins 136 personnes y ont trouvé la mort. À Berlin-Ouest, le maire Willy Brandt parle au contraire, le 16 août 1961, de « Schandmauer », le « mur de la honte ».",
+    "explication": "C'est le nom employé par le parti au pouvoir en RDA (SED) dès la construction du mur, en août 1961 : le mur aurait protégé le pays contre les menées « revanchistes » de l'Ouest. L'Agence fédérale allemande pour l'éducation civique (bpb) rappelle qu'il a surtout mis fin à la fuite massive des habitants vers l'Ouest. Au moins 140 personnes y ont trouvé la mort, selon le bilan des recherches arrêté en 2017. À Berlin-Ouest, le maire Willy Brandt parle au contraire, le 16 août 1961, de « Schandmauer », le « mur de la honte ».",
     "regards": [
       {
         "pays": "Allemagne (RDA)",
@@ -1361,7 +1375,7 @@
       {
         "pays": "Allemagne (RFA, Berlin-Ouest)",
         "code": "DE",
-        "recit": "Le 16 août 1961, devant l'hôtel de ville de Schöneberg, Willy Brandt qualifie le mur de « Schandmauer » (mur de la honte). Le terme est employé officiellement par le Sénat de Berlin-Ouest pendant les années 1960.",
+        "recit": "Le 16 août 1961, devant l'hôtel de ville de Schöneberg, Willy Brandt qualifie le mur de « Schandmauer » (mur de la honte).",
         "sources": [
           {
             "titre": "60 Jahre Mauerbau",
@@ -1371,13 +1385,22 @@
             "verification": "extrait"
           },
           {
-            "titre": "Die Mauer und ihre Bilder",
-            "editeur": "Bundeszentrale für politische Bildung (APuZ)",
-            "url": "https://www.bpb.de/apuz/33194/die-mauer-und-ihre-bilder",
+            "titre": "Speech in front of Schöneberg Town Hall against construction of the Wall in Berlin, 16 August 1961",
+            "editeur": "Willy Brandt Biography",
+            "url": "https://www.willy-brandt-biography.com/historical-sources/significant-speeches/speech-in-front-of-schoeneberg-town-hall-1961/",
             "consulte": "2026-12-12",
             "verification": "extrait"
           }
         ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Die Todesopfer an der Berliner Mauer 1961-1989 (liste, état 2017)",
+        "editeur": "Chronik der Mauer (ZZF Potsdam, Stiftung Berliner Mauer)",
+        "url": "https://www.chronik-der-mauer.de/system/files/dokument_pdf/2017_08_08_140_Mauer_Todesopfer_Liste_Internet_dtsch_FINAL.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
       }
     ]
   },

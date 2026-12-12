@@ -1,0 +1,900 @@
+[
+  {
+    "id": "vf-napoleon-petit",
+    "format": "vrai-faux-selon",
+    "categorie": "histoire",
+    "sousCategorie": "Révolution et Empire",
+    "difficulte": 1,
+    "affirmation": "Napoléon était petit.",
+    "enFrance": "L'image d'un Napoléon de petite taille est répandue, en France comme ailleurs.",
+    "verdict": "faux",
+    "explication": "À l'autopsie, le médecin Antommarchi le mesure à 5 pieds 2 pouces 4 lignes, en unités françaises, soit environ 1,686 m : une taille dans la moyenne de son époque. Lue en pieds et pouces anglais, la même mesure donne environ 1,57 m. C'est l'une des sources du mythe.",
+    "regards": [
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "À partir de 1803, le caricaturiste James Gillray popularise outre-Manche le personnage de « Little Boney », un Napoléon minuscule et colérique. Selon l'historien Tim Clayton, Napoléon était dessiné de stature normale avant cette date.",
+        "sources": [
+          {
+            "titre": "Maniac-raving's, or Little Boney in a strong fit (Gillray, 1803)",
+            "editeur": "British Museum",
+            "url": "https://www.britishmuseum.org/collection/object/P_1851-0901-1145",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Napoleon complex: was Napoleon short?",
+            "editeur": "History.com",
+            "url": "https://www.history.com/articles/napoleon-complex-short",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Napoleon complex and height discrimination",
+            "editeur": "National Geographic",
+            "url": "https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "La Fondation Napoléon conclut, d'après la mesure d'Antommarchi, à une taille « pas inférieure à 1,686 m ».",
+        "sources": [
+          {
+            "titre": "La taille de Napoléon",
+            "editeur": "Fondation Napoléon",
+            "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-taille-de-napoleon",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-debut-seconde-guerre",
+    "format": "qui-dit-quoi",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "question": "Quand commence « la » guerre, dans le récit national de chaque pays ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Septembre 1939",
+        "recit": "L'Allemagne envahit la Pologne le 1er septembre 1939 ; le Royaume-Uni et la France lui déclarent la guerre le 3 septembre, à 11 h et à 17 h.",
+        "sources": [
+          {
+            "titre": "France 1939. La drôle de guerre",
+            "editeur": "Chemins de mémoire, ministère des Armées",
+            "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/seconde-guerre-mondiale/operations-militaires/1939-1940-6",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Drôle de guerre",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/drole-de-guerre/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "reponse": "22 juin 1941",
+        "recit": "La Russie date bien la Seconde Guerre mondiale de 1939, mais son récit national s'organise autour de la « Grande Guerre patriotique » : la guerre germano-soviétique, du 22 juin 1941 (opération Barbarossa) au 9 mai 1945.",
+        "sources": [
+          {
+            "titre": "The Eastern Front: The German War against the Soviet Union",
+            "editeur": "United States Holocaust Memorial Museum",
+            "url": "https://encyclopedia.ushmm.org/narrative/6718",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Great Patriotic War (term)",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Great_Patriotic_War_(term)",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "7 décembre 1941",
+        "recit": "L'attaque de Pearl Harbor, le 7 décembre 1941, fait entrer les États-Unis dans la guerre : le Congrès déclare la guerre au Japon le 8 décembre.",
+        "sources": [
+          {
+            "titre": "Joint Address to Congress Leading to a Declaration of War Against Japan",
+            "editeur": "National Archives (États-Unis)",
+            "url": "https://www.archives.gov/milestone-documents/joint-address-to-congress-declaration-of-war-against-japan",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Declaration of War against Japan",
+            "editeur": "History, Art & Archives, Chambre des représentants",
+            "url": "https://history.house.gov/Historical-Highlights/1901-1950/The-Declaration-of-War-against-Japan/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "reponse": "18 septembre 1931",
+        "recit": "La guerre de résistance contre le Japon était datée du 7 juillet 1937 (incident du pont Marco-Polo). En janvier 2017, le ministère de l'Éducation a demandé aux manuels de parler d'une « guerre de résistance de 14 ans », à partir de l'incident de Moukden du 18 septembre 1931.",
+        "sources": [
+          {
+            "titre": "China's history textbooks told to modify date war began against Japan",
+            "editeur": "Caixin Global",
+            "url": "https://www.caixinglobal.com/2017-01-11/chinas-history-textbooks-told-to-modify-date-war-began-against-japan-101042782.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "China adds six years to second World War in school textbooks",
+            "editeur": "The Irish Times",
+            "url": "https://www.irishtimes.com/news/world/asia-pacific/china-adds-six-years-to-second-world-war-in-school-textbooks-1.2934168",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Textbooks revised to underscore 14-year anti-Japanese war",
+            "editeur": "China Daily",
+            "url": "https://covid-19.chinadaily.com.cn/china/2017-02/21/content_28286385.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Aucune de ces dates n'est contestée en tant que fait. Le choix dépend du critère retenu : début du conflit en Europe (1939), entrée en guerre de son propre pays (1941 pour l'URSS et les États-Unis), ou début de l'agression japonaise en Chine (1931 ou 1937). La date européenne de 1939 est aussi un regard parmi d'autres.",
+      "sources": [
+        {
+          "titre": "China's history textbooks told to modify date war began against Japan",
+          "editeur": "Caixin Global",
+          "url": "https://www.caixinglobal.com/2017-01-11/chinas-history-textbooks-told-to-modify-date-war-began-against-japan-101042782.html",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Drôle de guerre",
+          "editeur": "Encyclopædia Universalis",
+          "url": "https://www.universalis.fr/encyclopedie/drole-de-guerre/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qcm-9-mai-russie",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "question": "Pourquoi la Russie célèbre-t-elle la victoire sur l'Allemagne nazie le 9 mai, et non le 8 ?",
+    "choix": [
+      "Parce que la capitulation a pris effet le 8 mai à 23 h 01, heure d'Europe centrale, alors qu'il était déjà le 9 mai à Moscou",
+      "Parce que la nouvelle n'est arrivée à Moscou que le lendemain",
+      "Parce que les combats ont duré un jour de plus sur le front de l'Est",
+      "Parce que l'URSS utilisait encore le calendrier julien"
+    ],
+    "bonneReponse": 0,
+    "explication": "Un premier acte de capitulation est signé à Reims le 7 mai 1945, puis l'acte définitif à Berlin-Karlshorst le 8 mai. La cessation des hostilités est fixée au 8 mai à 23 h 01, heure d'Europe centrale : il est alors déjà le 9 mai à Moscou.",
+    "ailleurs": [
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "recit": "Le 9 mai, « Jour de la Victoire », reste la principale fête commémorative du pays.",
+        "sources": [
+          {
+            "titre": "The German Surrender in May 1945",
+            "editeur": "Museum Berlin-Karlshorst",
+            "url": "https://www.museum-karlshorst.de/english-the-german-surrender-in-may-1945/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Many say the war ended on May 8. Russia disagrees",
+            "editeur": "Stars and Stripes / AP",
+            "url": "https://www.stripes.com/special-reports/world-war-ii-the-final-chapter/2015-05-07/many-say-the-war-ended-on-may-8.-russia-disagrees-1807097.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Pour la guerre contre le Japon, Truman proclame le 2 septembre 1945, jour de la signature à bord de l'USS Missouri, « V-J Day ». Beaucoup d'Américains avaient fêté la reddition dès son annonce, le 14 août.",
+        "sources": [
+          {
+            "titre": "What (and When) Is V-J Day?",
+            "editeur": "The National WWII Museum",
+            "url": "https://www.nationalww2museum.org/war/articles/what-and-when-v-j-day",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Depuis une décision de l'Assemblée populaire nationale du 27 février 2014, le 3 septembre est le « Jour de la victoire de la guerre de résistance du peuple chinois contre l'agression japonaise ».",
+        "sources": [
+          {
+            "titre": "China ratifies national days on anti-Japanese war victory, Nanjing Massacre",
+            "editeur": "China Daily / APN",
+            "url": "https://subsites.chinadaily.com.cn/npc/2014-02/28/c_678151.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Le 15 août est, depuis une décision du gouvernement de 1982, le « jour de deuil des morts de la guerre et de prière pour la paix », appelé couramment « jour de la fin de la guerre » (終戦の日). Ce n'est pas un jour de victoire.",
+        "sources": [
+          {
+            "titre": "戦没者を追悼し平和を祈念する日",
+            "editeur": "Gouvernement du Japon",
+            "url": "https://www.gov-online.go.jp/pr/media/paper/tsukidashi/1723.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "全国戦没者追悼式",
+            "editeur": "Ministère japonais de la Santé, du Travail et des Affaires sociales",
+            "url": "https://www.mhlw.go.jp/stf/web_magazine/closeup/02.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Surrender of Germany",
+        "editeur": "National Archives (États-Unis)",
+        "url": "https://www.archives.gov/milestone-documents/surrender-of-germany",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-sondage-ifop-1945",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 3,
+    "question": "En mai 1945, d'après un sondage Ifop, quelle nation les Français jugeaient-ils avoir le plus contribué à la défaite de l'Allemagne ?",
+    "choix": [
+      "L'URSS",
+      "Les États-Unis",
+      "Le Royaume-Uni",
+      "La France"
+    ],
+    "bonneReponse": 0,
+    "explication": "En mai 1945, 57 % des personnes interrogées citent l'URSS, 20 % les États-Unis et 12 % le Royaume-Uni. La perception s'est ensuite inversée : en 2004, 58 % citent les États-Unis et 20 % l'URSS. Les méthodes d'enquête de 1945 n'ont pas été vérifiées ici.",
+    "ailleurs": [
+      {
+        "pays": "France (1945)",
+        "code": "FR",
+        "recit": "57 % URSS, 20 % États-Unis, 12 % Royaume-Uni.",
+        "sources": [
+          {
+            "titre": "Ifop : la nation ayant le plus contribué à la défaite de l'Allemagne (série 1945-2014)",
+            "editeur": "Ifop",
+            "url": "https://www.ifop.com/wp-content/uploads/2018/03/2684-1-study_file.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Synthèse : la Libération",
+            "editeur": "Hérodote",
+            "url": "https://www.herodote.net/histoire/synthese.php?ID=2566&get_all=1",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France (2015 et 2024)",
+        "code": "FR",
+        "recit": "2015 : 54 % États-Unis, 23 % URSS, 18 % Royaume-Uni. 2024 : 60 % États-Unis, 25 % URSS, 15 % Royaume-Uni.",
+        "sources": [
+          {
+            "titre": "Ifop pour Metronews, mai 2015",
+            "editeur": "Ifop",
+            "url": "https://www.ifop.com/wp-content/uploads/2018/03/3025-1-study_file.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Ifop-Fiducial pour Sud Radio, 2024",
+            "editeur": "Ifop",
+            "url": "https://ifop.com/wp-content/uploads/2024/06/120531_23-Resultats.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-poitiers-nom-arabe",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Moyen Âge",
+    "difficulte": 2,
+    "question": "Comment des textes arabes d'al-Andalus appellent-ils la bataille de Poitiers (732 ou 733) ?",
+    "choix": [
+      "La Chaussée des martyrs (Balāṭ al-Shuhadāʾ)",
+      "La Victoire des Francs",
+      "La Bataille de la Loire",
+      "La Porte de l'Occident"
+    ],
+    "bonneReponse": 0,
+    "explication": "Ce nom se trouve surtout dans des textes andalous des Xe-XIe siècles, qui glorifiaient le califat de Cordoue : ce n'est pas un nom contemporain de la bataille. Universalis le rapproche de la voie romaine proche du site. Charles Martel y bat l'armée d'Abd al-Rahman al-Ghafiqi, qui est tué.",
+    "ailleurs": [
+      {
+        "pays": "Al-Andalus (monde arabe)",
+        "recit": "La bataille y est mémorisée comme un lieu de martyre et non comme une étape décisive.",
+        "sources": [
+          {
+            "titre": "Poitiers, bataille de (732/33)",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/bataille-de-poitiers/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La bataille de Poitiers",
+            "editeur": "Hérodote",
+            "url": "https://www.herodote.net/La_bataille_de_Poitiers-synthese-3034.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le récit national a fait de Poitiers l'endroit où Charles Martel « arrête les Arabes ». Les historiens William Blanc et Christophe Naudin (2015) analysent comment la bataille est devenue un mythe identitaire. Universalis et Hérodote évoquent plutôt une expédition de pillage (razzia) qu'une invasion ; sa portée reste débattue.",
+        "sources": [
+          {
+            "titre": "Charles Martel et la bataille de Poitiers : de l'histoire au mythe identitaire (Blanc et Naudin, Libertalia, 2015)",
+            "editeur": "Notice BibBase",
+            "url": "https://bibbase.org/network/publication/blanc-naudin-charlesmarteletlabatailledepoitiersdelhistoireaumytheidentitaire-2015",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Poitiers, bataille de (732/33)",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/bataille-de-poitiers/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Philippe Sénac, L'autre bataille de Poitiers",
+            "editeur": "La Vie des idées",
+            "url": "https://laviedesidees.fr/Philippe-Senac-L-autre-bataille-de-Poitiers",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-croisades-franj",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Moyen Âge",
+    "difficulte": 2,
+    "question": "Comment la plupart des chroniqueurs arabes de l'époque désignaient-ils les croisés ?",
+    "choix": [
+      "Les Franj (les Francs)",
+      "Les Normands",
+      "Les Rūm (les Romains)",
+      "Les Latins"
+    ],
+    "bonneReponse": 0,
+    "explication": "Les chroniqueurs arabes parlaient surtout des Franj, sans distinguer croisés, pèlerins et colons. L'expression al-ḥurūb al-ṣalībiyya (« guerres de la croix ») ne s'impose comme nom de ces guerres qu'au XIXe siècle, via des traductions d'histoires françaises. Des travaux récents (Abbès Zouache) relèvent toutefois que le néologisme al-ṣalībiyya circule dès la fin du XIIe siècle.",
+    "ailleurs": [
+      {
+        "pays": "Monde arabe",
+        "recit": "Amin Maalouf, dans Les Croisades vues par les Arabes (J.-C. Lattès, 1983), raconte ces guerres à partir des chroniqueurs arabes de l'époque : le point de vue des « Franj » vus de l'autre rive.",
+        "sources": [
+          {
+            "titre": "Les Croisades vues par les Arabes (notice)",
+            "editeur": "Bibliothèques de Paris",
+            "url": "https://bibliotheques.paris.fr/Default/doc/SYRACUSE/274483/les-croisades-vues-par-les-arabes",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Have Muslims in the Middle East Really Remembered the Pain of the Crusades for a Thousand Years?",
+            "editeur": "History News Network (Edward Peters)",
+            "url": "https://historynewsnetwork.org/article/1398",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Abbès Zouache, La croisade. Une histoire partagée",
+            "editeur": "La Vie des idées",
+            "url": "https://laviedesidees.fr/Abbes-Zouache-La-croisade-Une-histoire-partagee",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-guerre-algerie-nom",
+    "format": "vrai-faux-selon",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "affirmation": "En France, on a toujours officiellement parlé de « guerre d'Algérie ».",
+    "enFrance": "« Guerre d'Algérie » est aujourd'hui l'expression courante en France.",
+    "verdict": "faux",
+    "explication": "Le mot « guerre » n'est reconnu officiellement que par la loi n° 99-882 du 18 octobre 1999. Elle remplace, dans le code des pensions militaires, « aux opérations effectuées en Afrique du Nord » par « à la guerre d'Algérie ou aux combats en Tunisie et au Maroc ». Jusque-là, selon le Service historique de la Défense, l'expression officielle était « opérations de maintien de l'ordre ».",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Pendant le conflit et longtemps après, on parle officiellement d'« opérations » et couramment d'« événements d'Algérie ». La reconnaissance du mot « guerre » date de 1999.",
+        "sources": [
+          {
+            "titre": "Question écrite n° 96198, réponse ministérielle",
+            "editeur": "Assemblée nationale",
+            "url": "https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE96198.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Répertoire 1H (guerre d'Algérie), introduction",
+            "editeur": "Service historique de la Défense",
+            "url": "https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGR_REP_1H_1091_A_4881_T1.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "18 octobre 1999 : reconnaître la guerre d'Algérie",
+            "editeur": "Chemins de mémoire",
+            "url": "https://cheminsdememoire.gouv.fr/fr/revue/18-octobre-1999-reconnaitre-la-guerre-dalgerie",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Algérie",
+        "code": "DZ",
+        "recit": "On parle de « Révolution algérienne », de « Révolution du 1er Novembre » ou de « guerre de libération nationale » (ثورة التحرير, thawrat al-taḥrīr, « révolution de libération »). Les manuels scolaires algériens l'appellent « la Révolution », avec une majuscule.",
+        "sources": [
+          {
+            "titre": "Cérémonie commémorative au musée du Moudjahid",
+            "editeur": "APS (Algérie Presse Service)",
+            "url": "https://www.aps.dz/fr/algerie/actualite-nationale/mvxj1p56-ceremonie-commemorative-au-musee-du-moudjahid",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La « Révolution » du FLN (1954-1962)",
+            "editeur": "Insaniyat (CRASC)",
+            "url": "https://www.insaniyat.crasc.dz/en/article/la-revolution-du-fln-1954-1962",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-guerre-vietnam",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 1,
+    "consigne": "Dans quel pays appelle-t-on ainsi la guerre du Vietnam ?",
+    "extrait": "« Guerre de résistance contre l'Amérique pour le salut de la nation »",
+    "original": "Kháng chiến chống Mỹ, cứu nước",
+    "choix": [
+      "Vietnam",
+      "Chine",
+      "Cambodge",
+      "Laos"
+    ],
+    "bonneReponse": 0,
+    "explication": "C'est le nom officiel au Vietnam, souvent abrégé en « Kháng chiến chống Mỹ » (guerre de résistance contre l'Amérique). Les sources vietnamiennes la datent de 1954 à 1975.",
+    "regards": [
+      {
+        "pays": "Vietnam",
+        "code": "VN",
+        "recit": "Le nom met l'accent sur la résistance à une puissance étrangère et sur l'unité nationale, et non sur un conflit localisé « au Vietnam ».",
+        "sources": [
+          {
+            "titre": "Cuộc kháng chiến chống Mỹ, cứu nước - thắng lợi vĩ đại…",
+            "editeur": "Nhân Dân",
+            "url": "https://nhandan.vn/post-857012.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Hội nghị Pari về Việt Nam",
+            "editeur": "Portail du gouvernement vietnamien",
+            "url": "https://chinhphu.vn/giai-doan-1955-1975-xay-dung-cnxh-va-dau-tranh-thong-nhat-dat-nuoc/5-hoi-nghi-pari-ve-viet-nam-cuoc-dam-phan-hoa-binh-gay-go-nhat-the-ky-xx-10001595",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Decisive factors to the victory of the Resistance War against the US for National Salvation",
+        "editeur": "Revue de la défense nationale (Vietnam)",
+        "url": "https://tapchiqptd.vn/en/research-and-discussion/decisive-factors-to-the-victory-of-the-resistance-war-against-the-us-for-national-salvation/8870.html",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-guerre-indochine",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 1,
+    "consigne": "Dans quel pays appelle-t-on ainsi la guerre d'Indochine ?",
+    "extrait": "« Guerre de résistance contre la France »",
+    "original": "Kháng chiến chống Pháp",
+    "choix": [
+      "Vietnam",
+      "Algérie",
+      "Cambodge",
+      "Madagascar"
+    ],
+    "bonneReponse": 0,
+    "explication": "Au Vietnam, la guerre d'Indochine est la « guerre de résistance contre la France », ou plus formellement « contre les colonialistes français ». Les sources vietnamiennes la datent de 1945 à 1954 : la « résistance de neuf ans ».",
+    "regards": [
+      {
+        "pays": "Vietnam",
+        "code": "VN",
+        "recit": "Le nom fait de ce conflit une guerre de résistance nationale, ouverte dès 1945 par les combats dans le Sud.",
+        "sources": [
+          {
+            "titre": "Vì đẩy mạnh cuộc kháng chiến chống Pháp",
+            "editeur": "Portail du gouvernement vietnamien",
+            "url": "https://chinhphu.vn/giai-doan-1945-1954-khang-chien-va-kien-quoc/vi-day-manh-cuoc-khang-chien-chong-phap-10001591",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Nine years taken to secure Dien Bien Phu Victory",
+            "editeur": "VietnamPlus",
+            "url": "https://en.vietnamplus.vn/nine-years-taken-to-secure-dien-bien-phu-victory-post288398.vnp",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-crise-caraibes",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "consigne": "Quel pays appelle ainsi la crise des missiles de Cuba (octobre 1962) ?",
+    "extrait": "« La crise des Caraïbes »",
+    "original": "Карибский кризис (Karibski krizis)",
+    "choix": [
+      "URSS / Russie",
+      "Cuba",
+      "États-Unis",
+      "Turquie"
+    ],
+    "bonneReponse": 0,
+    "explication": "La même crise porte trois noms : « crise des missiles de Cuba » aux États-Unis (et en France), « crise des Caraïbes » en URSS puis en Russie, et « crise d'Octobre » à Cuba.",
+    "regards": [
+      {
+        "pays": "URSS / Russie",
+        "code": "RU",
+        "recit": "Le nom situe la crise dans une région, sans mettre en avant les missiles soviétiques.",
+        "sources": [
+          {
+            "titre": "Cuban Missile Crisis",
+            "editeur": "SAGE Encyclopedia of War",
+            "url": "https://sk.sagepub.com/ency/edvol/embed/war/chpt/cuban-missile-crisis",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "На пороге войны. К годовщине Карибского кризиса",
+            "editeur": "Argumenty i Fakty",
+            "url": "https://aif.ru/society/opinion/na_poroge_voyny_k_godovshchine_karibskogo_krizisa",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Cuba",
+        "code": "CU",
+        "recit": "À Cuba, c'est la « Crisis de Octubre ».",
+        "sources": [
+          {
+            "titre": "Crisis de Octubre",
+            "editeur": "EcuRed (encyclopédie cubaine)",
+            "url": "https://www.ecured.cu/Crisis_de_Octubre",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "¿Crisis de los Misiles o Crisis de Octubre? (Esteban Morales Domínguez)",
+            "editeur": "Université Ritsumeikan",
+            "url": "https://www.ritsumei.ac.jp/ir/isaru/assets/file/journal/16-2_esteban.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-intervention-mexique",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XIXe siècle",
+    "difficulte": 2,
+    "consigne": "Dans quel pays appelle-t-on ainsi la guerre américano-mexicaine (1846-1848) ?",
+    "extrait": "« L'intervention états-unienne au Mexique »",
+    "original": "Intervención estadounidense en México",
+    "choix": [
+      "Mexique",
+      "Espagne",
+      "Cuba",
+      "Guatemala"
+    ],
+    "bonneReponse": 0,
+    "explication": "Au Mexique, on parle d'« intervention estadounidense » ou « norteamericana », ou encore de « guerre de 47 ». Selon l'historienne Josefina Zoraida Vázquez, on parlait d'abord de « guerre du Texas » en 1846 ; l'expression d'« intervention » s'impose après le débarquement du général Scott à Veracruz. À l'issue de cette guerre, le Mexique cède une grande partie de son territoire.",
+    "regards": [
+      {
+        "pays": "Mexique",
+        "code": "MX",
+        "recit": "Le Mexique consacre un musée national aux interventions étrangères qu'il a subies, dont celle-ci.",
+        "sources": [
+          {
+            "titre": "Museo Nacional de las Intervenciones",
+            "editeur": "INAH (Mexique)",
+            "url": "https://lugares.inah.gob.mx/en/museos-inah/474-museo-nacional-de-las-intervenciones.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Josefina Zoraida Vázquez, sur la guerre de 1846-1848",
+            "editeur": "El Colegio de México",
+            "url": "https://repositorio.colmex.mx/downloads/xg94hq301?locale=en",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La guerra nuestra con los Estados Unidos (INEHRM, 2024)",
+            "editeur": "Gouvernement du Mexique",
+            "url": "https://www.constitucion1917.gob.mx/recursos/Libros/2024_laguerra_nuestra_conlos_estados_unidos.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-french-and-indian-war",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "Ancien Régime (1500-1789)",
+    "difficulte": 2,
+    "consigne": "Dans quel pays appelle-t-on ainsi le volet nord-américain de la guerre de Sept Ans ?",
+    "extrait": "« French and Indian War »",
+    "choix": [
+      "États-Unis",
+      "Royaume-Uni",
+      "Canada (Québec)",
+      "France"
+    ],
+    "bonneReponse": 0,
+    "explication": "Aux États-Unis, le théâtre nord-américain de la guerre de Sept Ans est la « French and Indian War » : la guerre contre les Français et leurs alliés autochtones. Au Québec, on parle de « guerre de la Conquête » (1754-1760), un nom centré sur sa conséquence, le passage de la Nouvelle-France à la Couronne britannique.",
+    "regards": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Le nom désigne les adversaires des colons britanniques.",
+        "sources": [
+          {
+            "titre": "Seven Years' War",
+            "editeur": "Mount Vernon Digital Encyclopedia",
+            "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/seven-years-war",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Québec",
+        "code": "CA",
+        "recit": "« Guerre de la Conquête », d'après l'ouvrage de référence de Guy Frégault (1955). Ailleurs au Canada, on dit aussi « guerre de Sept Ans ».",
+        "sources": [
+          {
+            "titre": "La guerre de la conquête (Cap-aux-Diamants, n° 99, 2009)",
+            "editeur": "Érudit",
+            "url": "https://www.erudit.org/en/journals/cd/2009-n99-cd1044830/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The War of the Conquest",
+            "editeur": "Alloprof",
+            "url": "https://cms.alloprof.qc.ca/en/students/vl/history/the-war-of-the-conquest-h1153",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Conquête",
+            "editeur": "L'Encyclopédie canadienne",
+            "url": "https://thecanadianencyclopedia.ca/fr/article/conquete",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-agression-tripartite",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "consigne": "Quel pays appelle ainsi la crise de Suez (1956) ?",
+    "extrait": "« L'Agression tripartite »",
+    "original": "العدوان الثلاثي (al-ʿUdwān al-Thulāthī)",
+    "choix": [
+      "Égypte",
+      "Israël",
+      "Royaume-Uni",
+      "Syrie"
+    ],
+    "bonneReponse": 0,
+    "explication": "En Égypte et dans le monde arabe, la crise de Suez est « l'Agression tripartite » : celle du Royaume-Uni, de la France et d'Israël après la nationalisation du canal par Nasser. On dit aussi « guerre de Suez ».",
+    "regards": [
+      {
+        "pays": "Égypte",
+        "code": "EG",
+        "recit": "Le nom désigne les agresseurs ; « crise de Suez » met plutôt l'accent sur l'enjeu, le canal.",
+        "sources": [
+          {
+            "titre": "العدوان الثلاثي شاهد على نهاية الإمبراطوريتين البريطانية والفرنسية",
+            "editeur": "Maspero (télévision publique égyptienne)",
+            "url": "https://www.maspero.eg/tv-stars/2024/10/29/817579/%D8%A7%D9%84%D8%B9%D8%AF%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A-%D8%B4%D8%A7%D9%87%D8%AF-%D8%B9%D9%84%D9%89-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A8%D8%B1%D8%A7%D8%B7%D9%88%D8%B1%D9%8A%D8%AA%D9%8A%D9%86-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "العدوان الثلاثي على مصر",
+            "editeur": "Al Jazeera, encyclopédie",
+            "url": "https://www.aljazeera.net/encyclopedia/2022/10/31/%d8%a7%d9%84%d8%b9%d8%af%d9%88%d8%a7%d9%86-%d8%a7%d9%84%d8%ab%d9%84%d8%a7%d8%ab%d9%8a-%d8%b9%d9%84%d9%89-%d9%85%d8%b5%d8%b1-2",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "1956 : l'agression tripartite",
+        "editeur": "CNRS Éditions / OpenEdition",
+        "url": "https://books.openedition.org/editionscnrs/37382?lang=en",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-guerre-coree-chine",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "consigne": "Dans quel pays appelle-t-on ainsi la guerre de Corée ?",
+    "extrait": "« Guerre pour résister à l'Amérique et aider la Corée »",
+    "original": "抗美援朝战争 (Kàng Měi Yuán Cháo zhànzhēng)",
+    "choix": [
+      "Chine",
+      "Corée du Nord",
+      "Corée du Sud",
+      "URSS"
+    ],
+    "bonneReponse": 0,
+    "explication": "C'est le nom chinois de la participation de la Chine à la guerre, à partir d'octobre 1950. La traduction officielle anglaise ajoute « US aggression », absent des caractères chinois. Le nom générique de la guerre en chinois est 朝鲜战争.",
+    "regards": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Le nom désigne l'engagement des « volontaires du peuple chinois ».",
+        "sources": [
+          {
+            "titre": "抗美援朝战争：打得一拳开，免得百拳来",
+            "editeur": "Xinhua",
+            "url": "https://www.news.cn/politics/20260617/c64d386b95d74cd4b915898d877f8080/c.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "中国人民志愿军抗美援朝出国作战70周年",
+            "editeur": "Quotidien du peuple",
+            "url": "https://paper.people.com.cn/rmrbwap/html/2020-10/23/nw.D110000renmrb_20201023_1-02.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Corée du Nord",
+        "code": "KP",
+        "recit": "« Guerre de libération de la patrie » (조국해방전쟁).",
+        "sources": [
+          {
+            "titre": "6·25전쟁 명칭",
+            "editeur": "Money Today (Corée du Sud)",
+            "url": "https://www.mt.co.kr/politics/2024/10/03/2024100214082887142",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Corée du Sud",
+        "code": "KR",
+        "recit": "Officiellement « guerre du 6-25 » (6·25전쟁, lu yugio jeonjaeng), d'après la date de l'invasion du 25 juin 1950 ; on dit aussi « guerre de Corée » (한국전쟁).",
+        "sources": [
+          {
+            "titre": "6·25전쟁 명칭",
+            "editeur": "Money Today (Corée du Sud)",
+            "url": "https://www.mt.co.kr/politics/2024/10/03/2024100214082887142",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "6·25전쟁",
+            "editeur": "Archives nationales de Corée",
+            "url": "https://theme.archives.go.kr/next/625/intro.do",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  }
+]

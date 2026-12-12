@@ -1,0 +1,98 @@
+[
+  {
+    "id": "qdq-invention-cinema",
+    "format": "qui-dit-quoi",
+    "categorie": "divertissement",
+    "sousCategorie": "Cinéma international",
+    "difficulte": 2,
+    "question": "Qui a inventé le cinéma ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Les frères Lumière",
+        "recit": "Le 28 décembre 1895, au Salon indien du Grand Café à Paris, a lieu la première projection publique payante du Cinématographe Lumière : dix courts films, une trentaine de spectateurs. Les frères Lumière n'y assistaient pas.",
+        "sources": [
+          {
+            "titre": "First commercial projection of motion pictures",
+            "editeur": "EBSCO Research Starters",
+            "url": "https://www.ebsco.com/research-starters/history/first-commercial-projection-motion-pictures",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Lumière Cinématographe and the Grand Café Projection of 1895: A Reexamination",
+            "editeur": "SMPTE Journal",
+            "url": "https://journal.smpte.org/periodicals/SMPTE%20Journal/105/10/18/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "Edison et Dickson",
+        "recit": "Le Kinétoscope d'Edison et Dickson, présenté en prototype en 1891, permet de voir un film seul, dans une boîte. Le premier salon de Kinétoscopes ouvre à New York le 14 avril 1894.",
+        "sources": [
+          {
+            "titre": "Origins of Motion Pictures",
+            "editeur": "Library of Congress",
+            "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/origins-of-motion-pictures/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Peephole Kinetoscope",
+            "editeur": "Thomas A. Edison Papers, Rutgers",
+            "url": "https://edison.rutgers.edu/research/motion-picture-catalogs/catalogs-and-the-early-motion-picture-industry/the-peephole-kinetoscope",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "reponse": "Les frères Skladanowsky",
+        "recit": "Le 1er novembre 1895, près de deux mois avant les Lumière, les frères Skladanowsky projettent des films devant un public payant au Wintergarten de Berlin, avec leur Bioscop.",
+        "sources": [
+          {
+            "titre": "Max Skladanowsky: Glasmaler, Tüftler oder Filmpionier?",
+            "editeur": "Bundesarchiv",
+            "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/geschichtsgalerien/max-skladanowsky-glasmaler-tueftler-oder-filmpionier",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Max Skladanowsky",
+            "editeur": "Goethe-Institut",
+            "url": "https://www.goethe.de/ins/ca/en/kul/loe/mag/20652941.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Edison et Dickson sont les premiers à enregistrer et montrer des films, mais en vision individuelle. Les Skladanowsky sont les premiers en Europe à projeter des films devant un public payant. Le Cinématographe Lumière est le premier système de projection techniquement abouti, d'où la date conventionnelle de « naissance du cinéma ». La réponse dépend du critère retenu.",
+      "sources": [
+        {
+          "titre": "Origins of Motion Pictures",
+          "editeur": "Library of Congress",
+          "url": "https://www.loc.gov/collections/edison-company-motion-pictures-and-sound-recordings/articles-and-essays/history-of-edison-motion-pictures/origins-of-motion-pictures/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Bioscop",
+          "editeur": "Den Store Danske",
+          "url": "https://lex.dk/Bioscop",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  }
+]

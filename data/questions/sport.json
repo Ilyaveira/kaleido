@@ -1,0 +1,64 @@
+[
+  {
+    "id": "vf-football-angleterre",
+    "format": "vrai-faux-selon",
+    "categorie": "sport",
+    "sousCategorie": "Football",
+    "difficulte": 2,
+    "affirmation": "Le football a été inventé en Angleterre.",
+    "enFrance": "L'Angleterre est couramment présentée comme la patrie du football.",
+    "verdict": "nuance",
+    "explication": "Le football moderne a bien été codifié en Angleterre : la Football Association est fondée le 26 octobre 1863 à Londres et en rédige les premières règles. Mais des jeux de balle au pied bien plus anciens existent ailleurs. La FIFA présente le cuju chinois comme la plus ancienne forme du jeu attestée, d'après un manuel militaire des IIIe-IIe siècles av. J.-C.",
+    "regards": [
+      {
+        "pays": "Angleterre",
+        "code": "GB",
+        "recit": "La FA est fondée le 26 octobre 1863 à la Freemasons' Tavern de Londres, où Ebenezer Cobb Morley rédige les premières lois du jeu.",
+        "sources": [
+          {
+            "titre": "The FA: history",
+            "editeur": "The Football Association",
+            "url": "https://www.thefa.com/about-football-association/who-we-are/history",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Laws of the Game first formalised in London in 1863",
+            "editeur": "FIFA",
+            "url": "https://www.fifa.com/en/news/en/news/london-s-football-history-laws-of-the-game-2902981",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Le cuju (« frapper la balle du pied ») est présenté en Chine comme l'ancêtre du football. La FIFA voit dans un manuel militaire chinois la plus ancienne trace attestée du jeu, sans préciser lequel. Le musée de la FIFA juge « presque certainement mythique » l'attribution du cuju à l'Empereur jaune.",
+        "sources": [
+          {
+            "titre": "Origins: cuju in China",
+            "editeur": "FIFA Museum",
+            "url": "https://www.fifamuseum.com/fr/explore/fifamuseumplus/blog/origins-cuju-in-china",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Why China's World Cup failings might be explained by…",
+            "editeur": "South China Morning Post",
+            "url": "https://www.scmp.com/magazines/post-magazine/short-reads/article/2152717/why-chinas-world-cup-failings-might-be-explained",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Did China invent football?",
+            "editeur": "Yicai Global",
+            "url": "https://www2.yicaiglobal.com/news/did-china-invent-football-",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  }
+]

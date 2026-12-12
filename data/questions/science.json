@@ -1,0 +1,567 @@
+[
+  {
+    "id": "qdq-premier-avion",
+    "format": "qui-dit-quoi",
+    "categorie": "science",
+    "sousCategorie": "Inventions et scientifiques",
+    "difficulte": 1,
+    "question": "Qui a fait voler le premier avion ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Clément Ader (1890)",
+        "recit": "Le 9 octobre 1890, dans le parc du château d'Armainvilliers, l'Éole de Clément Ader aurait parcouru une cinquantaine de mètres à une vingtaine de centimètres du sol. Le seul récit est celui d'Ader lui-même, rendu public tardivement (1907) ; la machine n'était ni contrôlable ni capable de vol soutenu.",
+        "sources": [
+          {
+            "titre": "9 October 1890: first take-off of Ader's Eole",
+            "editeur": "FAI (Fédération aéronautique internationale)",
+            "url": "https://fai.org/node/186840",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "9 octobre 1890 : l'Éole de Clément Ader",
+            "editeur": "Hérodote",
+            "url": "https://www.herodote.net/9_octobre_1890-evenement-18901009.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "Les frères Wright (1903)",
+        "recit": "Le 17 décembre 1903, près de Kitty Hawk (Caroline du Nord), le Flyer réalise selon le Smithsonian le premier vol motorisé, contrôlé et soutenu avec un pilote. Il décolle d'un rail, face à un vent fort.",
+        "sources": [
+          {
+            "titre": "1903 Wright Flyer (Milestones of Flight, page archivée)",
+            "editeur": "Smithsonian National Air and Space Museum",
+            "url": "https://webarchive.library.unt.edu/web/20090116004707/http:/www.nasm.si.edu/exhibitions/gal100/wright1903.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "1903 – The first heavier-than-air flight",
+            "editeur": "US Air Force History",
+            "url": "https://www.afhistory.af.mil/FAQs/Fact-Sheets/Article/459013/1903-the-first-heavier-than-air-flight",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Brésil",
+        "code": "BR",
+        "reponse": "Alberto Santos-Dumont (1906)",
+        "recit": "Le 23 octobre 1906 à Bagatelle (Paris), le 14-bis d'Alberto Santos-Dumont décolle sur ses propres roues devant des témoins officiels. Le 12 novembre, il parcourt 220 m en 21 s 1/5 : ce sont les premières performances homologuées. Le Brésil le considère comme le premier aviateur.",
+        "sources": [
+          {
+            "titre": "12 November 1906: first flight of Santos-Dumont",
+            "editeur": "FAI",
+            "url": "https://fai.org/news/12-november-1906-first-flight-santos-dumont",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Aviation, histoire de l'aviation (1906-1914)",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/aviation-histoire-de-l-aviation/2-de-1906-a-1914/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "A century on, Brazil still claims flight's first",
+            "editeur": "The Christian Science Monitor",
+            "url": "https://www.csmonitor.com/2006/1023/p07s02-woam.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Les trois événements sont attestés, mais ne prouvent pas la même chose. Le saut de l'Éole (1890) n'est pas un vol contrôlé et ne repose que sur le témoignage d'Ader. Les vols des Wright (1903) sont généralement reconnus comme les premiers vols motorisés contrôlés et soutenus, mais devant peu de témoins et avec un décollage sur rail aidé par le vent. Les vols de Santos-Dumont (1906) sont les premiers décollages autonomes observés publiquement et homologués. La réponse dépend du critère retenu.",
+      "sources": [
+        {
+          "titre": "History Faceoff: Who Was First in Flight?",
+          "editeur": "History.com",
+          "url": "https://www.history.com/news/history-faceoff-who-was-first-in-flight",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Aviation, histoire de l'aviation (1906-1914)",
+          "editeur": "Encyclopædia Universalis",
+          "url": "https://www.universalis.fr/encyclopedie/aviation-histoire-de-l-aviation/2-de-1906-a-1914/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-inventeur-radio",
+    "format": "qui-dit-quoi",
+    "categorie": "science",
+    "sousCategorie": "Inventions et scientifiques",
+    "difficulte": 2,
+    "question": "Qui a inventé la radio ?",
+    "regards": [
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "reponse": "Guglielmo Marconi",
+        "recit": "Guglielmo Marconi dépose en 1896 un brevet britannique de télégraphie sans fil (accordé en 1897), puis commercialise le système. Il partage le prix Nobel de physique 1909 avec Karl Ferdinand Braun.",
+        "sources": [
+          {
+            "titre": "Marconi collection: history",
+            "editeur": "History of Science Museum, Oxford",
+            "url": "https://www.mhs.ox.ac.uk/marconi/collection/history.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Guglielmo Marconi – Biographical",
+            "editeur": "NobelPrize.org",
+            "url": "https://www.nobelprize.org/prizes/physics/1909/marconi/biographical/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "reponse": "Alexandre Popov",
+        "recit": "Le 7 mai 1895, à Saint-Pétersbourg, Alexandre Popov présente un récepteur (cohéreur) capable de détecter les ondes électromagnétiques. Ce n'est pas la transmission d'un message, et il ne dépose pas de brevet. Le 7 mai est le « Jour de la radio » en Russie depuis 1945.",
+        "sources": [
+          {
+            "titre": "Who Invented Radio: Guglielmo Marconi or Aleksandr Popov?",
+            "editeur": "IEEE Spectrum",
+            "url": "https://spectrum.ieee.org/who-invented-radio-guglielmo-marconi-or-aleksandr-popov",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Popov's wireless radio receiver",
+            "editeur": "Physics Today",
+            "url": "https://physicstoday.aip.org/news/popovs-wireless-radio-receiver",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "День радио",
+            "editeur": "RBC",
+            "url": "https://www.rbc.ru/life/news/6634e9319a7947dceb128ca1",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Inde",
+        "code": "IN",
+        "reponse": "Jagadish Chandra Bose",
+        "recit": "Entre 1894 et 1896, Jagadish Chandra Bose mène à Calcutta des expériences de communication par ondes millimétriques, dont une démonstration publique en 1895. L'IEEE lui a dédié un « Milestone » en 2012.",
+        "sources": [
+          {
+            "titre": "Milestones: First Millimeter-wave Communication Experiments by J.C. Bose, 1894-96",
+            "editeur": "ETHW / IEEE",
+            "url": "https://ethw.org/Milestones:First_Millimeter-wave_Communication_Experiments_by_J.C._Bose,_1894-96",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The work of Jagadis Chandra Bose (D. T. Emerson)",
+            "editeur": "NRAO",
+            "url": "https://www.cv.nrao.edu/~demerson/bose/bose.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Ce sont des réalisations différentes. Popov et Bose détectent et démontrent les ondes en 1895. Marconi obtient le premier brevet d'un système pratique de télégraphie sans fil et le commercialise. On lit souvent que la Cour suprême des États-Unis a désigné Tesla comme inventeur de la radio en 1943 : c'est inexact. Son arrêt invalide seulement les revendications larges d'un brevet ultérieur de Marconi sur l'accord des circuits, en citant des travaux antérieurs de Lodge, Stone et Tesla, et ne tranche pas la question de l'inventeur.",
+      "sources": [
+        {
+          "titre": "Marconi Wireless Telegraph Co. of America v. United States, 320 U.S. 1 (1943)",
+          "editeur": "Legal Information Institute, Cornell",
+          "url": "https://www.law.cornell.edu/supremecourt/text/320/1",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Misreading the Supreme Court",
+          "editeur": "Antique Wireless Association (Mercurians)",
+          "url": "https://www.mercurians.org/1998_fall/misreading.htm",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Who Invented Radio: Guglielmo Marconi or Aleksandr Popov?",
+          "editeur": "IEEE Spectrum",
+          "url": "https://spectrum.ieee.org/who-invented-radio-guglielmo-marconi-or-aleksandr-popov",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-caracteres-mobiles",
+    "format": "qui-dit-quoi",
+    "categorie": "science",
+    "sousCategorie": "Inventions et scientifiques",
+    "difficulte": 2,
+    "question": "Quelle date ou quel nom chaque pays retient-il pour l'invention de l'imprimerie à caractères mobiles ?",
+    "regards": [
+      {
+        "pays": "Allemagne (et Europe)",
+        "code": "DE",
+        "reponse": "Gutenberg, vers 1450",
+        "recit": "À Mayence, vers 1450, Gutenberg met au point un système complet : caractères métalliques, encre et presse. La Bible à 42 lignes date de 1452-1455 environ.",
+        "sources": [
+          {
+            "titre": "The Gutenberg Bible",
+            "editeur": "Library of Congress",
+            "url": "https://www.loc.gov/exhibits/bibles/interactives/gutenberg/index.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The beginning of printing in Mainz",
+            "editeur": "Princeton University Library",
+            "url": "https://dpul.princeton.edu/gutenberg/feature/the-beginning-of-printing-in-mainz",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "reponse": "Bi Sheng, vers 1040",
+        "recit": "Entre 1041 et 1048, Bi Sheng invente des caractères mobiles en argile cuite. Le seul témoignage est celui de Shen Kuo, dans ses Propos sur le torrent des rêves (vers 1088).",
+        "sources": [
+          {
+            "titre": "Bi Sheng invents movable type",
+            "editeur": "HistoryofInformation.com",
+            "url": "https://historyofinformation.com/detail.php?entryid=25",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Bi Sheng",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Bi_Sheng",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Corée du Sud",
+        "code": "KR",
+        "reponse": "Le Jikji, 1377",
+        "recit": "Le Jikji, imprimé en 1377 au temple de Heungdeok-sa, est le plus ancien livre conservé imprimé en caractères métalliques mobiles, 78 ans avant la Bible de Gutenberg. Son seul volume connu est à la BnF. Des sources coréennes mentionnent une impression en caractères métalliques vers 1234, dont aucun exemplaire n'a survécu.",
+        "sources": [
+          {
+            "titre": "Le « Jikji », un trésor de l'imprimerie",
+            "editeur": "Bibliothèque nationale de France",
+            "url": "https://www.bnf.fr/fr/le-jikji-un-tresor-de-limprimerie",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Buljo jikji simche yojeol (dossier de candidature)",
+            "editeur": "UNESCO, Mémoire du monde",
+            "url": "https://media.unesco.org/sites/default/files/webform/mow001/korea_buljo_jikj_simch_yo_jeol.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Chacun a inventé autre chose : des caractères mobiles en argile (Bi Sheng, XIe siècle), le plus ancien livre conservé imprimé en caractères métalliques (Jikji, 1377), et un système complet, caractères métalliques et presse, qui a diffusé l'imprimerie en Europe (Gutenberg). Ce qui est établi : Gutenberg n'est pas le premier à utiliser des caractères mobiles.",
+      "sources": [
+        {
+          "titre": "Le « Jikji », un trésor de l'imprimerie",
+          "editeur": "Bibliothèque nationale de France",
+          "url": "https://www.bnf.fr/fr/le-jikji-un-tresor-de-limprimerie",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Bi Sheng invents movable type",
+          "editeur": "HistoryofInformation.com",
+          "url": "https://historyofinformation.com/detail.php?entryid=25",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vf-penicilline-duchesne",
+    "format": "vrai-faux-selon",
+    "categorie": "science",
+    "sousCategorie": "Corps humain et santé",
+    "difficulte": 3,
+    "affirmation": "La pénicilline a été découverte par un Français, Ernest Duchesne, trente ans avant Fleming.",
+    "enFrance": "Ernest Duchesne, médecin militaire lyonnais, est parfois présenté en France comme le précurseur français des antibiotiques.",
+    "verdict": "faux",
+    "explication": "Dans sa thèse de 1897, Duchesne observe qu'une moisissure Penicillium élimine une bactérie en culture et protège des cobayes. Mais il n'isole aucune substance. Selon l'historien Gilbert Shama (2016), sa moisissure ne produisait très probablement pas de pénicilline. Fleming observe l'effet de la pénicilline en 1928 et publie en 1929. Florey et Chain en font un médicament à Oxford au début des années 1940, et le Nobel 1945 récompense les trois.",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Duchesne soutient à Lyon, le 17 décembre 1897, une thèse sur l'« antagonisme entre les moisissures et les microbes ». Le titre de précurseur, pour l'observation de cet antagonisme, est défendable ; celui de découvreur de la pénicilline ne l'est pas.",
+        "sources": [
+          {
+            "titre": "C'est arrivé le 12 avril 1912",
+            "editeur": "Le Quotidien du Médecin",
+            "url": "https://pediatrie.lequotidiendumedecin.fr/archives/cest-arrive-le-12-avril-1912",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La moisissure et la bactérie: deconstructing the fable of the discovery of penicillin by Ernest Duchesne (G. Shama, 2016)",
+            "editeur": "Université de Loughborough",
+            "url": "https://repository.lboro.ac.uk/articles/journal_contribution/La_moisissure_et_la_bact_rie_deconstructing_the_fable_of_the_discovery_of_penicillin_by_Ernest_Duchesne/9244226/1",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Fleming observe en septembre 1928, à l'hôpital St Mary de Londres, l'action d'une moisissure sur des cultures de staphylocoques, et publie en 1929. Florey et Chain, à Oxford, produisent et testent la pénicilline ; le premier patient est traité en février 1941.",
+        "sources": [
+          {
+            "titre": "On the antibacterial action of cultures of a Penicillium (Fleming, 1929)",
+            "editeur": "Université d'Oxford (NDORMS)",
+            "url": "https://www.ndorms.ox.ac.uk/files/news/19290510_afleming_ontheantibacterilactionofculturesofapenicillium_bjep.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Nobel Prize in Physiology or Medicine 1945",
+            "editeur": "NobelPrize.org",
+            "url": "https://www.nobelprize.org/prizes/medicine/1945/summary/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Howard Walter Florey and Ernst Boris Chain",
+            "editeur": "Science History Institute",
+            "url": "https://www.sciencehistory.org/education/scientific-biographies/howard-walter-florey-and-ernst-boris-chain",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-avant-pythagore",
+    "format": "qcm",
+    "categorie": "science",
+    "sousCategorie": "Mathématiques",
+    "difficulte": 2,
+    "question": "Plus de mille ans avant Pythagore, quelle civilisation a laissé une tablette de triplets « pythagoriciens » (comme 3-4-5) ?",
+    "choix": [
+      "La Mésopotamie (Babylone)",
+      "L'Égypte ancienne",
+      "La Grèce mycénienne",
+      "La civilisation de l'Indus"
+    ],
+    "bonneReponse": 0,
+    "explication": "La tablette Plimpton 322, conservée à l'université Columbia, date d'environ 1800 av. J.-C. et dresse une liste de triplets pythagoriciens. Son usage exact reste débattu. Une autre tablette babylonienne, YBC 7289, donne une excellente valeur de √2, la diagonale d'un carré.",
+    "ailleurs": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "On parle du « théorème de gougu » (勾股定理). Il figure dans le Zhoubi suanjing, un texte compilé sur plusieurs siècles jusqu'à l'époque Han. La démonstration par figure vient d'un commentaire de Zhao Shuang (IIIe siècle).",
+        "sources": [
+          {
+            "titre": "A Radical Proposition for the Time and Place of the Authorship of The Mathematical Classic of the Gnomon of Zhou (Morgan, 2018)",
+            "editeur": "HAL",
+            "url": "https://halshs.archives-ouvertes.fr/halshs-01900269v1/file/Morgan%20-%202018%20draft%20-%20A%20Radical%20Proposition%20for%20the%20Time%20and%20Place%20of%20the%20Authorship%20of%20The%20Mathematical%20Classic%20of%20the%20Gnomon%20of%20Zhou.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Zhoubi Suanjing",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Zhoubi_Suanjing",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Inde",
+        "code": "IN",
+        "recit": "Le Baudhāyana Śulbasūtra, vers 800 av. J.-C., énonce la règle de la diagonale du rectangle, sans démonstration.",
+        "sources": [
+          {
+            "titre": "The Indian Sulbasutras",
+            "editeur": "MacTutor, université de St Andrews",
+            "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_sulbasutras/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Grèce",
+        "code": "GR",
+        "recit": "Aucune démonstration de Pythagore ne nous est parvenue. La plus ancienne démonstration générale conservée est celle d'Euclide (Éléments, I.47, vers 300 av. J.-C.). L'attribution à Pythagore vient d'auteurs tardifs comme Proclus (Ve siècle), qui la rapporte lui-même par ouï-dire.",
+        "sources": [
+          {
+            "titre": "Heath's commentary on Euclid, Elements I.47",
+            "editeur": "Trinity College Dublin",
+            "url": "https://www.maths.tcd.ie/~dwilkins/Euclid/Euclid_HeathCommentaries/EuclidElements_HeathCommentary_ElementsBk1Prop47_DraftTranscription.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Pythagoras' Rule (D. Mumford)",
+            "editeur": "Brown University",
+            "url": "https://www.dam.brown.edu/people/mumford/BookBlogPosts/Pythagoras%20Rule.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Plimpton 322",
+        "editeur": "ISAW, New York University",
+        "url": "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/plimpton-322/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "YBC 7289",
+        "editeur": "ISAW, New York University",
+        "url": "https://isaw.nyu.edu/exhibitions/before-pythagoras/items/ybc-7289",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-triangle-pascal",
+    "format": "qui-dit-quoi",
+    "categorie": "science",
+    "sousCategorie": "Mathématiques",
+    "difficulte": 3,
+    "question": "Le « triangle de Pascal » porte un autre nom selon les pays. Lequel ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Triangle de Pascal",
+        "recit": "Pascal rédige son Traité du triangle arithmétique en 1654 ; il est publié en 1665, après sa mort.",
+        "sources": [
+          {
+            "titre": "Traité du triangle arithmétique (traduction Pulskamp)",
+            "editeur": "Royal Holloway, University of London",
+            "url": "https://gtfp.cs.rhul.ac.uk/pulskamp/Pascal/Sources/arith_triangle.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "reponse": "Triangle de Yang Hui",
+        "recit": "Yang Hui le présente en 1261, en l'attribuant à Jia Xian (XIe siècle), dont l'œuvre est perdue.",
+        "sources": [
+          {
+            "titre": "Yang Hui",
+            "editeur": "MacTutor",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Yang_Hui/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Jia Xian",
+            "editeur": "MacTutor",
+            "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Jia_Xian/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Iran",
+        "code": "IR",
+        "reponse": "Triangle de Khayyam",
+        "recit": "Il est appelé « triangle de Khayyam » (مثلث خیام), d'après Omar Khayyam ; le texte de Khayyam sur le sujet est perdu.",
+        "sources": [
+          {
+            "titre": "Pascal's triangle",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Pascal%27s_triangle",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Omar Khayyam (biographie)",
+            "editeur": "MacTutor",
+            "url": "https://mathshistory.st-andrews.ac.uk/SH/khayyam_sh.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "reponse": "Triangle de Tartaglia",
+        "recit": "Tartaglia le publie dans son General trattato di numeri et misure (deuxième partie, 1556).",
+        "sources": [
+          {
+            "titre": "Tartaglia (Dictionary of Scientific Biography)",
+            "editeur": "MacTutor",
+            "url": "https://mathshistory.st-andrews.ac.uk/DSB/Tartaglia.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Il est établi que le triangle était connu bien avant Pascal : Yang Hui le publie en 1261 en citant Jia Xian (XIe siècle). Selon Wikipédia, al-Karaji le décrivait déjà aux Xe-XIe siècles. Chaque nom honore celui qui l'a fait connaître dans sa tradition.",
+      "sources": [
+        {
+          "titre": "Jia Xian",
+          "editeur": "MacTutor",
+          "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Jia_Xian/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Pascal's triangle",
+          "editeur": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Pascal%27s_triangle",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  }
+]

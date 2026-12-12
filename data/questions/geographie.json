@@ -1,0 +1,163 @@
+[
+  {
+    "id": "vf-mont-blanc-sommet",
+    "format": "vrai-faux-selon",
+    "categorie": "geographie",
+    "sousCategorie": "Relief, fleuves et mers",
+    "difficulte": 2,
+    "affirmation": "Le sommet du mont Blanc est entièrement en France.",
+    "enFrance": "Les cartes françaises de l'IGN placent tout le sommet en territoire français.",
+    "verdict": "nuance",
+    "explication": "La frontière franco-italienne y est contestée depuis plus de 150 ans. Le désaccord porte sur environ 65 hectares au sommet et une dizaine au dôme du Goûter. Les deux États n'ont pas réglé ce différend : chaque camp s'appuie sur une lecture différente des textes de 1860-1861.",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le traité de Turin (1860) renvoie à « la limite actuelle » entre Savoie et Piémont. Selon la position française, une carte « ne fait jamais foi sur le texte ». La France suit le tracé relevé par le capitaine Mieulet (1865), repris par l'IGN, qui place tout le sommet en France.",
+        "sources": [
+          {
+            "titre": "Note sur la frontière au mont Blanc",
+            "editeur": "CNIG (État français)",
+            "url": "https://cnig.gouv.fr/IMG/documents_wordpress/frontiere/20201111montblanc.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Expertise sur la frontière franco-italienne",
+            "editeur": "CNIG (État français)",
+            "url": "https://cnig.gouv.fr/IMG/documents_wordpress/frontiere/2015-expertiseFRIT.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "La convention de délimitation du 7 mars 1861 et sa carte annexée font passer la frontière par la ligne de partage des eaux, donc par le sommet, que l'Italie considère comme partagé. Les cartes officielles italiennes (IGM) suivent ce tracé. Une étude de l'université de Turin (2024) soutient cette lecture.",
+        "sources": [
+          {
+            "titre": "Étude sur la frontière du mont Blanc (revue De Europa)",
+            "editeur": "Université de Turin",
+            "url": "https://ojs.unito.it/index.php/deeuropa/article/download/10810/9065",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Monte Bianco, storia di un confine ancora conteso",
+            "editeur": "Linkiesta",
+            "url": "https://www.linkiesta.it/2015/09/monte-bianco-storia-di-un-confine-ancora-conteso-dopo-150-anni/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Lo scherzetto del capitano Mieulet",
+            "editeur": "Montagna.tv",
+            "url": "https://www.montagna.tv/224679/lo-scherzetto-del-capitano-mieulet-la-vetta-del-monte-bianco-e-totalmente-francese/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Mont-Blanc : un massif transfrontalier entre désaccords frontaliers",
+        "editeur": "CNES Géoimage",
+        "url": "https://cnes.fr/geoimage/france-italie-suisse-mont-blanc-un-massif-transfrontalier-entre-desaccords-frontaliers-laboratoire",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-everest-nom",
+    "format": "qcm",
+    "categorie": "geographie",
+    "sousCategorie": "Relief, fleuves et mers",
+    "difficulte": 2,
+    "question": "D'où vient le nom « Everest » ?",
+    "choix": [
+      "De Sir George Everest, ancien responsable de la cartographie de l'Inde britannique",
+      "Du nom d'un village sherpa au pied du sommet",
+      "Du premier alpiniste à avoir tenté l'ascension",
+      "D'un mot sanskrit signifiant « le plus haut »"
+    ],
+    "bonneReponse": 0,
+    "explication": "La Royal Geographical Society adopte en 1865 le nom proposé par Andrew Waugh, en hommage à son prédécesseur Sir George Everest, ancien Surveyor General de l'Inde. Everest s'y était opposé : il n'avait pas pris part à la découverte, et son nom ne pouvait être ni écrit ni prononcé par les habitants. Les relevés britanniques appelaient auparavant le sommet « Peak XV ».",
+    "ailleurs": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Nom officiel : 珠穆朗玛峰 (Zhūmùlǎngmǎ Fēng), transcrit Qomolangma, d'après le tibétain Chomolungma. En décembre 2020, la Chine et le Népal ont annoncé ensemble la nouvelle altitude : 8 848,86 m.",
+        "sources": [
+          {
+            "titre": "Qomolangma remeasured at 8,848.86 m",
+            "editeur": "China Daily",
+            "url": "https://govt.chinadaily.com.cn/s/202012/09/WS5fd09fc4498eaba5051bd741/qomolangma-remeasured-at-8-848-86-m.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "中尼共同宣布珠穆朗玛峰高程",
+            "editeur": "Quotidien du peuple",
+            "url": "https://paper.people.com.cn/rmrbwap/html/2020-12/09/nw.D110000renmrb_20201209_2-01.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Népal",
+        "code": "NP",
+        "recit": "Nom népalais : Sagarmatha, proposé par l'historien Baburam Acharya en 1938 puis officialisé au milieu du XXe siècle ; les sources divergent sur la date (1956 ou début des années 1960). Des historiens népalais discutent de son authenticité comme nom local.",
+        "sources": [
+          {
+            "titre": "A peak of many names",
+            "editeur": "The Kathmandu Post",
+            "url": "https://kathmandupost.com/columns/2025/06/12/a-peak-of-many-names",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Name Game",
+            "editeur": "Himal Southasian",
+            "url": "https://www.himalmag.com/comment/the-name-game",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le nom « Everest » vient de la cartographie coloniale britannique (Great Trigonometrical Survey) ; il s'est imposé dans la plupart des langues.",
+        "sources": [
+          {
+            "titre": "What are other names for Mount Everest?",
+            "editeur": "Britannica",
+            "url": "https://eb.com/question/What-are-other-names-for-Mount-Everest",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Who Is Mount Everest Named After?",
+            "editeur": "History.com",
+            "url": "https://www.history.com/articles/who-is-mount-everest-named-after",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Mt Everest: Nepal and China announce revised height",
+        "editeur": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2020/12/8/mt-everest-nepal-china-announce-revised-height-at-8848-metres",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  }
+]

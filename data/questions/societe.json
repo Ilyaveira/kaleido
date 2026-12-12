@@ -1,0 +1,135 @@
+[
+  {
+    "id": "qdq-12-octobre",
+    "format": "qui-dit-quoi",
+    "categorie": "societe",
+    "sousCategorie": "Fêtes, traditions et religions",
+    "difficulte": 3,
+    "question": "Le 12 octobre, anniversaire de l'arrivée de Christophe Colomb aux Amériques (1492), porte des noms officiels différents. Lequel dans chaque pays ?",
+    "regards": [
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "reponse": "Fête nationale d'Espagne",
+        "recit": "Le nom légal depuis la loi 18/1987 est « Fiesta Nacional de España ». « Día de la Hispanidad », nom officiel sous le franquisme (1958), reste d'usage courant.",
+        "sources": [
+          {
+            "titre": "Ley 18/1987, que establece el día de la Fiesta Nacional de España",
+            "editeur": "BOE",
+            "url": "https://boe.es/buscar/pdf/1987/BOE-A-1987-22831-consolidado.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "¿Realmente es el Día de la Hispanidad el 12 de octubre?",
+            "editeur": "El Debate",
+            "url": "https://www.eldebate.com/espana/20231012/realmente-di-hispanidad-12-octubre_145819.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Venezuela",
+        "code": "VE",
+        "reponse": "Jour de la résistance indigène",
+        "recit": "Depuis un décret de 2002 (présidence Chávez), le 12 octobre est le « Día de la Resistencia Indígena ».",
+        "sources": [
+          {
+            "titre": "Decreto N° 2.028",
+            "editeur": "Justia Venezuela",
+            "url": "https://venezuela.justia.com/federales/decretos/decreto-n-2-028/gdoc",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Por qué el 12 de octubre se llama el Día de la Resistencia Indígena en Venezuela",
+            "editeur": "Bloomberg Línea",
+            "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/por-que-el-12-de-octubre-se-llama-el-dia-de-la-resistencia-indigena-en-venezuela/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Mexique",
+        "code": "MX",
+        "reponse": "Jour de la nation pluriculturelle",
+        "recit": "Un décret de décembre 2020 renomme le « Día de la Raza » en « Día de la Nación Pluricultural ».",
+        "sources": [
+          {
+            "titre": "Decreto (Diario Oficial de la Federación, 2020)",
+            "editeur": "SIDOF, gouvernement du Mexique",
+            "url": "https://sidof.segob.gob.mx/notas/5608175",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "12 de octubre, Día de la Nación Pluricultural en México",
+            "editeur": "México Desconocido",
+            "url": "https://www.mexicodesconocido.com.mx/12-de-octubre-dia-de-la-nacion-pluricultural-en-mexico.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Argentine",
+        "code": "AR",
+        "reponse": "Jour du respect de la diversité culturelle",
+        "recit": "Un décret de 2010, confirmé par la loi 27.399 (2017), remplace « Día de la Raza » par « Día del Respeto a la Diversidad Cultural ». Depuis 2024, le gouvernement Milei réemploie « Día de la Raza » dans sa communication, sans changement du nom légal selon Chequeado.",
+        "sources": [
+          {
+            "titre": "Decreto 1584/2010",
+            "editeur": "Biblioteca AFIP",
+            "url": "https://biblioteca.afip.gob.ar/dcp/DEC_C_001584_2010_11_02",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Día de la Raza: por qué el Gobierno de Milei volvió a llamar así este feriado",
+            "editeur": "Chequeado",
+            "url": "https://chequeado.com/nota/dia-de-la-raza-por-que-el-gobierno-de-milei-volvio-a-llamar-asi-este-feriado-y-como-se-conoce-en-otros-paises",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "Columbus Day",
+        "recit": "« Columbus Day » est un jour férié fédéral. En 2021, le président Biden a proclamé pour la première fois un « Indigenous Peoples' Day » le même jour, sans en faire un jour férié fédéral.",
+        "sources": [
+          {
+            "titre": "A Proclamation on Indigenous Peoples' Day, 2021",
+            "editeur": "Maison-Blanche (archives)",
+            "url": "https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2021/10/08/a-proclamation-indigenous-peoples-day-2021",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Proclamation 2253 — Columbus Day (1937)",
+            "editeur": "The American Presidency Project (UCSB)",
+            "url": "https://www.presidency.ucsb.edu/documents/proclamation-2253-columbus-day",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Il n'y a pas de « bonne » réponse unique : chaque nom est officiel dans son pays. Les noms reflètent des lectures opposées de 1492, de la célébration d'une hispanité commune à la mémoire de la résistance des peuples autochtones. En France, on parle traditionnellement de « découverte de l'Amérique », une expression qui adopte le point de vue européen.",
+      "sources": [
+        {
+          "titre": "Día de la Raza: por qué el Gobierno de Milei volvió a llamar así este feriado",
+          "editeur": "Chequeado",
+          "url": "https://chequeado.com/nota/dia-de-la-raza-por-que-el-gobierno-de-milei-volvio-a-llamar-asi-este-feriado-y-como-se-conoce-en-otros-paises",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  }
+]

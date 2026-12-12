@@ -1,0 +1,202 @@
+[
+  {
+    "id": "vf-croissant",
+    "format": "vrai-faux-selon",
+    "categorie": "gastronomie",
+    "sousCategorie": "Pâtisserie et sucreries",
+    "difficulte": 1,
+    "affirmation": "Le croissant est une invention française.",
+    "enFrance": "Le croissant est couramment présenté comme un emblème de la boulangerie française.",
+    "verdict": "nuance",
+    "explication": "Son ancêtre, le kipferl, est autrichien : il est attesté dès le XIIIe siècle. Le Viennois August Zang l'a popularisé à Paris en ouvrant sa « Boulangerie viennoise », rue de Richelieu, vers 1838-1839. Mais le croissant feuilleté d'aujourd'hui est une mise au point française : les premières recettes à pâte levée feuilletée datent de 1905-1906 environ. Le croissant de Zang était plus proche d'une brioche.",
+    "regards": [
+      {
+        "pays": "Autriche",
+        "code": "AT",
+        "recit": "Le kipferl, viennoiserie en forme de croissant, fait partie de la tradition autrichienne. Il figure dans un poème parmi les friandises de Noël offertes au duc Léopold en 1227. Selon une légende répandue, le croissant aurait été créé à Vienne en 1683 pour fêter la victoire sur les Ottomans ; aucun document ne l'atteste.",
+        "sources": [
+          {
+            "titre": "Is the Croissant Really French?",
+            "editeur": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/arts-culture/croissant-really-french-180955130/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The history of the croissant",
+            "editeur": "Europeana",
+            "url": "https://europeana.eu/mt/stories/the-history-of-the-croissant",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le croissant feuilleté, tel qu'on le connaît, est bien une création française du début du XXe siècle, à partir de la viennoiserie importée par Zang.",
+        "sources": [
+          {
+            "titre": "Is the Croissant Really French?",
+            "editeur": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/arts-culture/croissant-really-french-180955130/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "August Zang and the French Croissant: How Viennoiserie Came to France (Jim Chevallier, 2009)",
+            "editeur": "Fiche du livre (hoopla)",
+            "url": "https://www.hoopladigital.com/ebook/august-zang-and-the-french-croissant-how-viennoiserie-came-to-france-jim-chevallier/17119195",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "August Zang and the French Croissant: How Viennoiserie Came to France (Jim Chevallier, 2009)",
+        "editeur": "Fiche du livre (hoopla)",
+        "url": "https://www.hoopladigital.com/ebook/august-zang-and-the-french-croissant-how-viennoiserie-came-to-france-jim-chevallier/17119195",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-baklava-igp",
+    "format": "qcm",
+    "categorie": "gastronomie",
+    "sousCategorie": "Pâtisserie et sucreries",
+    "difficulte": 2,
+    "question": "En 2013, quel pays a obtenu l'enregistrement d'un baklava comme indication géographique protégée (IGP) dans l'Union européenne ?",
+    "choix": [
+      "La Turquie",
+      "La Grèce",
+      "Chypre",
+      "Le Liban"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le règlement d'exécution (UE) n° 1399/2013 du 18 décembre 2013 enregistre « Antep Baklavası / Gaziantep Baklavası » comme IGP. C'est le premier produit turc doté d'une indication géographique européenne. L'IGP protège le baklava de Gaziantep, pas le baklava en général.",
+    "ailleurs": [
+      {
+        "pays": "Turquie",
+        "code": "TR",
+        "recit": "La Turquie a fait reconnaître le baklava de Gaziantep, à la demande de la chambre d'industrie de cette ville.",
+        "sources": [
+          {
+            "titre": "Règlement d'exécution (UE) n° 1399/2013",
+            "editeur": "EUR-Lex",
+            "url": "https://eur-lex.europa.eu/eli/reg/2013/1399/oj",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Antep baklava first ever registered Turkish product in EU",
+            "editeur": "Hürriyet Daily News",
+            "url": "https://www.hurriyetdailynews.com/antep-baklava-first-ever-registered-turkish-product-in-eu-59841",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chypre",
+        "code": "CY",
+        "recit": "En 2006, une affiche de l'UE présentant le baklava comme chypriote provoque une polémique avec la Turquie. Le ministre chypriote des Affaires étrangères, Ioannis Kasoulides, déclare alors qu'on ne peut pas le revendiquer exclusivement et qu'il s'agit d'un patrimoine partagé.",
+        "sources": [
+          {
+            "titre": "Sweet makers claim desserts in Cyprus row",
+            "editeur": "IOL",
+            "url": "https://www.iol.co.za/news/world/sweet-makers-claim-desserts-in-cyprus-row-277547",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Grèce",
+        "code": "GR",
+        "recit": "La presse grecque a protesté en décembre 2026 contre une candidature turco-azerbaïdjanaise au patrimoine culturel immatériel de l'UNESCO portant sur le baklava. Cette candidature n'a pas été vérifiée ici sur le site de l'UNESCO.",
+        "sources": [
+          {
+            "titre": "UNESCO baklava: Turkey and Azerbaijan (article partisan)",
+            "editeur": "Greek Reporter",
+            "url": "https://greekreporter.com/2026/12/03/unesco-baklava-turkey-azerbaijan/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-houmous-record",
+    "format": "qcm",
+    "categorie": "gastronomie",
+    "sousCategorie": "Cuisines du monde",
+    "difficulte": 2,
+    "question": "Quel pays détient le record Guinness de la plus grande assiette de houmous (plus de 10 tonnes) ?",
+    "choix": [
+      "Le Liban",
+      "Israël",
+      "La Turquie",
+      "L'Égypte"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le record du 8 mai 2010 à Beyrouth (10 452 kg) clôt une succession rapide. Le Liban établit d'abord un record en octobre 2009 (environ 2 tonnes). Le village arabe israélien d'Abou Gosh le reprend en janvier 2010 (environ 4 tonnes). Le Liban le reconquiert en mai 2010.",
+    "ailleurs": [
+      {
+        "pays": "Liban",
+        "code": "LB",
+        "recit": "Record établi le 8 mai 2010 à Beyrouth : 10 452 kg, préparés par le chef Ramzi Choueiri et des étudiants.",
+        "sources": [
+          {
+            "titre": "Largest serving of hummus",
+            "editeur": "Guinness World Records",
+            "url": "https://guinnessworldrecords.com/world-records/largest-serving-of-hummus",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Lebanon breaks Guinness hummus record",
+            "editeur": "JTA",
+            "url": "https://www.jta.org/2009/10/25/israel/lebanon-breaks-guinness-hummus-record",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Israël",
+        "code": "IL",
+        "recit": "En janvier 2010, le village d'Abou Gosh reprend le record avec environ 4 tonnes, quelques mois après le premier record libanais.",
+        "sources": [
+          {
+            "titre": "Israel recaptures hummus world record",
+            "editeur": "JTA",
+            "url": "https://www.jta.org/2010/01/10/israel/israel-recaptures-hummus-world-record",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Israel tops Lebanon's hummus record",
+            "editeur": "The Jerusalem Post",
+            "url": "https://jpost.com/middle-east/israel-tops-lebanons-hummus-record",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "10 Tons Of Chick Peas Lead To Hummus Record",
+        "editeur": "NPR",
+        "url": "https://www.npr.org/2010/05/11/126721544/10-tons-of-chick-peas-lead-to-hummus-record",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  }
+]

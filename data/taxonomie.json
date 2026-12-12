@@ -1,0 +1,12 @@
+{
+  "categories": [
+    { "id": "sport", "emoji": "🏀", "nom": "Sport", "sousCategories": ["Football", "Basket / NBA", "Tennis", "Rugby", "F1 et sports mécaniques", "JO et athlétisme", "Cyclisme", "Sports d'hiver", "Natation et nautisme", "Sports de combat", "Autres sports et règles"] },
+    { "id": "arts", "emoji": "📚", "nom": "Arts / Littérature", "sousCategories": ["Littérature française", "Littérature étrangère", "Poésie et théâtre", "Peinture, sculpture et architecture", "Mythologies", "Musique classique et opéra", "Contes et jeunesse", "Philosophie"] },
+    { "id": "divertissement", "emoji": "🎬", "nom": "Divertissement", "sousCategories": ["Cinéma français", "Cinéma international", "Séries TV", "Animation", "Chanson française", "Musique internationale", "BD et mangas", "Jeux vidéo", "Télé et émissions", "Jeux de société et jouets"] },
+    { "id": "histoire", "emoji": "🏛️", "nom": "Histoire / Politique", "sousCategories": ["Antiquité", "Moyen Âge", "Ancien Régime (1500-1789)", "Révolution et Empire", "XIXe siècle", "Guerres mondiales", "XXe et XXIe siècles", "Politique française", "Institutions et politique internationale"] },
+    { "id": "geographie", "emoji": "🌍", "nom": "Géographie / Économie", "sousCategories": ["Pays et capitales", "Villes du monde", "France", "Relief, fleuves et mers", "Monuments et sites", "Entreprises et marques (hors mode)", "Économie et monnaies"] },
+    { "id": "gastronomie", "emoji": "🍽️", "nom": "Gastronomie", "sousCategories": ["Cuisine française", "Cuisines du monde", "Fromages et produits laitiers", "Viandes, charcuterie et poissons", "Fruits et légumes", "Pâtisserie et sucreries", "Vins et boissons", "Épices et condiments"] },
+    { "id": "science", "emoji": "🧪", "nom": "Science / Technologie", "sousCategories": ["Corps humain et santé", "Animaux", "Plantes et nature", "Astronomie", "Physique et chimie", "Mathématiques", "Informatique", "Inventions et scientifiques", "Terre et climat"] },
+    { "id": "societe", "emoji": "🎲", "nom": "Sociales et divers", "sousCategories": ["Langue française", "Prénoms", "Métiers", "Mode et luxe", "Vie quotidienne", "Fêtes, traditions et religions", "Transports", "Symboles et codes"] }
+  ]
+}

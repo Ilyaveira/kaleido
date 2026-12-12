@@ -131,5 +131,204 @@
         }
       ]
     }
+  },
+  {
+    "id": "qcm-chiffres-indiens",
+    "format": "qcm",
+    "categorie": "societe",
+    "sousCategorie": "Symboles et codes",
+    "difficulte": 1,
+    "question": "En France, on parle de « chiffres arabes ». Au Proche-Orient arabe, comment appelle-t-on couramment les chiffres en usage (٠ ١ ٢ ٣…) ?",
+    "choix": [
+      "Les chiffres persans",
+      "Les chiffres syriaques",
+      "Les chiffres indiens",
+      "Les chiffres coptes"
+    ],
+    "bonneReponse": 2,
+    "explication": "Au Machrek, les chiffres d'usage courant s'appellent al-arqām al-hindiyya (الأرقام الهندية), « les chiffres indiens ». Le système décimal de position vient en effet d'Inde. Vers 825, al-Khwarizmi lui consacre un traité, connu en latin sous le titre Algoritmi de numero Indorum (« al-Khwarizmi sur les nombres des Indiens »), d'où vient le mot « algorithme ». Ces chiffres arrivent en Europe par l'Occident musulman, l'Afrique du Nord et l'Espagne, d'où le nom de « chiffres arabes ».",
+    "ailleurs": [
+      {
+        "pays": "Inde",
+        "code": "IN",
+        "recit": "L'article 343 de la Constitution de 1950 fixe pour l'usage officiel de l'Union la « forme internationale des chiffres indiens » : les chiffres 0 à 9 que la France appelle arabes.",
+        "sources": [
+          {
+            "titre": "Constitution of India, Part XVII (Official Language)",
+            "editeur": "Ministère des Affaires extérieures de l'Inde",
+            "url": "https://www.mea.gov.in/Images/pdf1/Part17.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article 343: Official language of the Union",
+            "editeur": "Constitution of India (constitutionofindia.net)",
+            "url": "https://www.constitutionofindia.net/articles/article-343-official-language-of-the-union",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Maghreb",
+        "recit": "Au Maghreb, on utilise des formes dites ghubār (« de poussière »), proches des chiffres européens. Selon l'historien marocain Abdelhadi Tazi, cité par Al Jazeera, Ibn al-Yasamin (mort en 1204) est le premier à décrire cette forme maghrébine et à la distinguer de la forme orientale.",
+        "sources": [
+          {
+            "titre": "سرّ الزوايا واختراع الصفر.. الأرقام العربية ثورة إنسانية في تاريخ العلوم",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.net/culture/2023/7/22/سرّ-الزوايا-واختراع-الصفر-الأرقام",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "« الأرقام العربية ».. لماذا صدَّرها المسلمون إلى العالم وقرروا استخدام الأرقام الهندية؟",
+            "editeur": "Arabi Post",
+            "url": "https://arabicpost.net/%d8%ab%d9%82%d8%a7%d9%81%d8%a9/history/2020/07/21/%d8%a7%d9%84%d8%a3%d8%b1%d9%82%d8%a7%d9%85-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d9%87%d9%86%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d8%b1%d9%85%d9%84%d9%8a%d8%a9/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "Dans son Liber abaci (1202), Léonard de Pise, dit Fibonacci, présente le calcul avec ces chiffres comme la « méthode des Indiens » (modus Indorum), qu'il dit avoir apprise en Afrique du Nord.",
+        "sources": [
+          {
+            "titre": "Liber Abaci (Fibonacci, 1202)",
+            "editeur": "Mathematical Association of America",
+            "url": "https://old.maa.org/node/1734149",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Liber Abaci",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Liber_Abaci",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "تعلمها في الجزائر قبل أن ينشرها للعالم.. قصة انتشار الأرقام العربية عالمياً",
+            "editeur": "Arabi Post",
+            "url": "https://arabicpost.net/%d8%ab%d9%82%d8%a7%d9%81%d8%a9/2022/02/27/%d8%a7%d9%84%d8%a3%d8%b1%d9%82%d8%a7%d9%85-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "The Arabic numeral system",
+        "editeur": "MacTutor, université de St Andrews",
+        "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Arabic_numerals/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-noel-orthodoxe",
+    "format": "qui-dit-quoi",
+    "categorie": "societe",
+    "sousCategorie": "Fêtes, traditions et religions",
+    "difficulte": 2,
+    "question": "Quel jour Noël est-il fêté dans ces pays de tradition chrétienne orientale ?",
+    "regards": [
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "reponse": "Le 7 janvier",
+        "recit": "L'Église orthodoxe russe suit le calendrier julien : son 25 décembre tombe le 7 janvier de notre calendrier. Le Code du travail (article 112) fait du 7 janvier, « Noël », un jour férié, au milieu des congés du Nouvel An.",
+        "sources": [
+          {
+            "titre": "Статья 112 ТК РФ. Нерабочие праздничные дни",
+            "editeur": "ConsultantPlus",
+            "url": "https://www.consultant.ru/document/cons_doc_LAW_148790/?dst=102377",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Orthodox Christmas Day in Russia",
+            "editeur": "timeanddate.com",
+            "url": "https://www.timeanddate.com/holidays/russia/christmas-day",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Arménie",
+        "code": "AM",
+        "reponse": "Le 6 janvier",
+        "recit": "L'Église apostolique arménienne fête le même jour la naissance et le baptême du Christ, le 6 janvier, selon un usage ancien qu'elle n'a pas abandonné. Le 6 janvier est un jour non travaillé en Arménie.",
+        "sources": [
+          {
+            "titre": "Holidays and memorial days",
+            "editeur": "Mairie d'Erevan",
+            "url": "https://yerevan.am/en/holidays-and-memorial-days",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Celebrating Christ's Birth and Baptism",
+            "editeur": "Diocèse de l'Église arménienne d'Amérique (Est)",
+            "url": "https://armenianchurch.us/?p=5290",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Grèce",
+        "code": "GR",
+        "reponse": "Le 25 décembre",
+        "recit": "L'Église de Grèce adopte en 1924 le calendrier julien révisé pour les fêtes fixes : Noël passe au 25 décembre, comme en Occident, mais Pâques reste calculée selon le calendrier julien. Les monastères du mont Athos, eux, fêtent toujours Noël le 7 janvier.",
+        "sources": [
+          {
+            "titre": "Why Greece Celebrates Christmas on December 25, While Mount Athos Observes It on January 7",
+            "editeur": "Greek City Times",
+            "url": "https://greekcitytimes.com/2025/12/26/why-greece-celebrates-christmas-on-december-25-while-mount-athos-observes-it-on-january-7/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Adoption of the Revised Julian calendar",
+            "editeur": "Université d'Utrecht (R. H. van Gent)",
+            "url": "https://webspace.science.uu.nl/~gent0113/easter/easter_text5d.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Toutes ces Églises fêtent la Nativité ; c'est le calendrier qui change. Le calendrier julien a aujourd'hui 13 jours de retard sur le grégorien, d'où le 7 janvier ; l'écart passera à 14 jours en 2100, et ce Noël tombera alors le 8 janvier. L'Église arménienne a gardé l'usage ancien d'une fête unique, Nativité et Baptême, le 6 janvier. En France, Noël est un jour férié le 25 décembre (Code du travail, article L. 3133-1).",
+      "sources": [
+        {
+          "titre": "Orthodox Christmas Day in Russia",
+          "editeur": "timeanddate.com",
+          "url": "https://www.timeanddate.com/holidays/russia/christmas-day",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Celebrating Christ's Birth and Baptism",
+          "editeur": "Diocèse de l'Église arménienne d'Amérique (Est)",
+          "url": "https://armenianchurch.us/?p=5290",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Jours fériés et ponts dans le secteur privé",
+          "editeur": "Service-Public.fr",
+          "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2405?annee=2027",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
   }
 ]

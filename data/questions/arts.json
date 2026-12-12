@@ -1,0 +1,819 @@
+[
+  {
+    "id": "qcm-contes-orphelins",
+    "format": "qcm",
+    "categorie": "arts",
+    "sousCategorie": "Contes et jeunesse",
+    "difficulte": 2,
+    "question": "Aladin et Ali Baba comptent parmi les contes les plus célèbres des Mille et Une Nuits. Dans quel manuscrit arabe ancien les trouve-t-on ?",
+    "choix": [
+      "Dans aucun : on ne les connaît pas avant la traduction française de Galland",
+      "Dans le manuscrit syrien qui a servi de base à la traduction de Galland",
+      "Dans un manuscrit de Bagdad du temps d'Hâroun al-Rachîd",
+      "Dans un manuscrit égyptien de l'époque mamelouke"
+    ],
+    "bonneReponse": 0,
+    "explication": "Antoine Galland publie ses Mille et Une Nuits en français de 1704 à 1717. Il traduit un manuscrit arabe d'origine syrienne, daté selon les sources du XIVe ou du XVe siècle et conservé à la BnF : Aladin et Ali Baba n'y figurent pas. Galland les tient d'un conteur d'Alep, Hanna Diyab, rencontré en 1709. On les appelle les « contes orphelins ». Les deux manuscrits arabes d'Aladin conservés à la BnF sont, selon le chercheur Muhsin Mahdi, des retraductions en arabe du texte de Galland.",
+    "ailleurs": [
+      {
+        "pays": "Monde arabe",
+        "recit": "Hanna Diyab, chrétien maronite d'Alep, a raconté de mémoire quatorze contes à Galland. Son autobiographie en arabe, le « Livre des voyages », a été publiée en traduction à partir de 2015. Les chercheurs Ruth Bottigheimer et Paulo Lemos Horta voient en lui l'auteur véritable de certains contes orphelins ; d'autres restent prudents, faute de savoir s'il puisait dans un manuscrit perdu ou dans la tradition orale. La presse arabe s'est saisie du sujet : l'hebdomadaire égyptien Al-Ahram Weekly a titré « The real author of Aladdin? ».",
+        "sources": [
+          {
+            "titre": "The 1001 Tales of Hanna Diyab",
+            "editeur": "AramcoWorld",
+            "url": "https://www.aramcoworld.com/articles/2021/the-1001-tales-of-hanna-diyab",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The real author of Aladdin?",
+            "editeur": "Al-Ahram Weekly (Égypte)",
+            "url": "https://english.ahram.org.eg/NewsContent/50/1205/438359/AlAhram-Weekly/Culture/The-real-author-of-Aladdin.aspx",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "How the Author of Aladdin Got Erased From History",
+            "editeur": "Literary Hub",
+            "url": "https://lithub.com/how-the-author-of-aladdin-got-erased-from-history/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "The Thousand and One Nights",
+        "editeur": "BnF, Bibliothèques d'Orient",
+        "url": "https://heritage.bnf.fr/bibliothequesorient/en/thousand-and-one-nights-0",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Traductions par Antoine Galland",
+        "editeur": "BnF, Bibliothèques d'Orient",
+        "url": "https://heritage.bnf.fr/bibliothequesorient/traductions-antoine-galland",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "les Mille et Une Nuits (Alf layla wa layla)",
+        "editeur": "Larousse, Encyclopédie",
+        "url": "https://www.larousse.fr/encyclopedie/litterature/les_Mille_et_Une_Nuits_Alf_layla_wa_layla/175344",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Les Mille et Une Nuits",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Les_Mille_et_Une_Nuits",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-hazar-afsan",
+    "format": "devine-pays",
+    "categorie": "arts",
+    "sousCategorie": "Littérature étrangère",
+    "difficulte": 3,
+    "consigne": "Ce recueil perdu, cité au Xe siècle par l'historien al-Masʿûdî, est considéré comme l'ancêtre des Mille et Une Nuits. De quelle aire culturelle vient-il ?",
+    "extrait": "Hazār afsān, « Mille contes »",
+    "original": "هزار افسان (Hazār afsān)",
+    "choix": [
+      "Chine",
+      "Éthiopie",
+      "Perse",
+      "Arménie"
+    ],
+    "bonneReponse": 2,
+    "explication": "Al-Masʿûdî (mort en 956) est le plus ancien témoin d'un recueil de ce titre : il le cite parmi des contes traduits du persan, du sanskrit et du grec. Selon l'orientaliste Ulrich Marzolph, le récit-cadre des Nuits provient de cet ouvrage en moyen-persan (pehlevi), qui reprenait lui-même en partie des éléments indiens. L'origine persane a été débattue : au XIXe siècle, Joseph von Hammer la défendait, Silvestre de Sacy la rejetait.",
+    "sources": [
+      {
+        "titre": "Alf layla wa layla",
+        "editeur": "Encyclopaedia Iranica",
+        "url": "https://www.iranicaonline.org/articles/alf-layla",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Persian Nights (U. Marzolph)",
+        "editeur": "Université de Göttingen",
+        "url": "https://wwwuser.gwdguser.de/~umarzol/files/58Marzolph_Persian-Nights.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Thousand and One Nights (D. Reynolds)",
+        "editeur": "Baruch College, CUNY",
+        "url": "https://blogs.baruch.cuny.edu/greatworks17/files/2017/03/Dwight-Reynolds-Thousand-and-One-Nights.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-premiere-cendrillon",
+    "format": "qui-dit-quoi",
+    "categorie": "arts",
+    "sousCategorie": "Contes et jeunesse",
+    "difficulte": 2,
+    "question": "D'où vient Cendrillon ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Perrault, 1697",
+        "recit": "« Cendrillon ou la petite pantoufle de verre » paraît en 1697 dans les Histoires ou contes du temps passé. C'est la version la plus connue : la fée marraine, le carrosse-citrouille et l'heure de minuit y apparaissent pour la première fois. L'Encyclopædia Universalis consacre son article « Cendrillon » à ce conte.",
+        "sources": [
+          {
+            "titre": "Cendrillon",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/cendrillon/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Charles Perrault",
+            "editeur": "Encyclopedia.com",
+            "url": "https://www.encyclopedia.com:443/children/academic-and-educational-journals/charles-perrault",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "reponse": "Basile, Naples, 1634",
+        "recit": "« La gatta Cenerentola » figure dans Lo cunto de li cunti de Giambattista Basile, recueil de contes en napolitain publié à titre posthume à Naples entre 1634 et 1636. On la présente comme la première version littéraire européenne ; la presse italienne titre « Cenerentola è napoletana » et voit en Basile « le père baroque du conte européen ».",
+        "sources": [
+          {
+            "titre": "Cenerentola è napoletana",
+            "editeur": "Fanpage.it",
+            "url": "https://www.fanpage.it/cultura/cenerentola-e-napoletana/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Riscoprire Basile, il padre barocco della fiaba europea",
+            "editeur": "Avvenire",
+            "url": "https://www.avvenire.it/agora/cultura/riscoprire-basile-il-padre-barocco-della-fiaba-europea_103936",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "reponse": "Ye Xian, vers 850",
+        "recit": "Le conte de Ye Xian (叶限) est consigné par le lettré Duan Chengshi (803-863) dans le Youyang zazu, sous les Tang. Le Quotidien du peuple (2024) rapporte deux thèses opposées : pour la folkloriste britannique Marian Roalfe Cox, la Cendrillon des Grimm dérive de ce texte ; pour d'autres chercheurs, c'est au contraire un conte venu d'ailleurs, adapté en Chine.",
+        "sources": [
+          {
+            "titre": "《酉阳杂俎》：脑洞大开的唐代奇书 (Xiong Jian, 19 avril 2024)",
+            "editeur": "Quotidien du peuple, édition outre-mer",
+            "url": "https://paper.people.com.cn/rmrbhwb/html/2024-04/19/content_26053195.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Miscellaneous Morsels from Youyang",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Miscellaneous_Morsels_from_Youyang",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Tout dépend de ce qu'on appelle « Cendrillon ». Le Metropolitan Opera présente l'histoire de Rhodopis, une esclave, située en Égypte et rapportée par le géographe grec Strabon au Ier siècle av. J.-C., comme la plus ancienne version écrite conservée. Ye Xian (vers 850) est le plus ancien conte complet connu : marâtre, fête, chaussure d'or perdue. Basile (1634) donne la première version littéraire européenne, Perrault (1697) la plus diffusée. Les Grimm publient la leur (Aschenputtel) en 1812.",
+      "sources": [
+        {
+          "titre": "A Tale as Old as Time?",
+          "editeur": "Metropolitan Opera (guide pédagogique)",
+          "url": "https://metopera.org/discover/education/educator-guides/cinderella/deep-dive",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Cendrillon",
+          "editeur": "Encyclopædia Universalis",
+          "url": "https://www.universalis.fr/encyclopedie/cendrillon/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Miscellaneous Morsels from Youyang",
+          "editeur": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Miscellaneous_Morsels_from_Youyang",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Brothers Grimm fairy tales were never meant for kids",
+          "editeur": "National Geographic",
+          "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/brothers-grimm-fairy-tales",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qcm-pantoufle-verre",
+    "format": "qcm",
+    "categorie": "arts",
+    "sousCategorie": "Littérature française",
+    "difficulte": 1,
+    "question": "Dans le conte de Perrault (1697), de quoi est faite la pantoufle de Cendrillon ?",
+    "choix": [
+      "De vair, une fourrure",
+      "De verre",
+      "De soie",
+      "D'or"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le titre le dit : « Cendrillon ou la petite pantoufle de verre ». Balzac et Littré ont jugé le verre invraisemblable et l'ont remplacé par le vair, une fourrure qui ne se brise pas en tombant. Mais, selon l'Encyclopædia Universalis, « les éditions parues du vivant des adaptateurs portent toutes le mot verre » : le conte repose sur une suite d'impossibilités.",
+    "ailleurs": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Dans Ye Xian, conte consigné vers 850 par Duan Chengshi, l'héroïne perd une chaussure d'or lors d'une fête, et un roi la recherche.",
+        "sources": [
+          {
+            "titre": "《酉阳杂俎》：脑洞大开的唐代奇书 (Xiong Jian, 19 avril 2024)",
+            "editeur": "Quotidien du peuple, édition outre-mer",
+            "url": "https://paper.people.com.cn/rmrbhwb/html/2024-04/19/content_26053195.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Miscellaneous Morsels from Youyang",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Miscellaneous_Morsels_from_Youyang",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "Chez les frères Grimm (Aschenputtel, 1812), pas de fée marraine : les vœux de l'héroïne sont exaucés par un noisetier qui pousse sur la tombe de sa mère, arrosé de ses larmes.",
+        "sources": [
+          {
+            "titre": "Brothers Grimm fairy tales were never meant for kids",
+            "editeur": "National Geographic",
+            "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/brothers-grimm-fairy-tales",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Cendrillon",
+        "editeur": "Encyclopædia Universalis",
+        "url": "https://www.universalis.fr/encyclopedie/cendrillon/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Histoires ou contes du temps passé, avec des moralitez (éd. 1697)",
+        "editeur": "Wikisource",
+        "url": "https://fr.wikisource.org/wiki/Livre:Perrault_-_Histoires_ou_contes_du_temps_pass%C3%A9,_avec_des_moralitez,_1697.djvu",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-cervantes-shakespeare-meme-jour",
+    "format": "vrai-faux-selon",
+    "categorie": "arts",
+    "sousCategorie": "Littérature étrangère",
+    "difficulte": 1,
+    "affirmation": "Cervantes et Shakespeare sont morts le même jour, le 23 avril 1616.",
+    "enFrance": "La coïncidence est souvent citée pour expliquer le choix du 23 avril comme Journée mondiale du livre et du droit d'auteur, proclamée par l'UNESCO à Paris en 1995.",
+    "verdict": "faux",
+    "explication": "Même date, pas même jour. Shakespeare meurt le 23 avril 1616 selon le calendrier julien, alors en usage en Angleterre ; dans le calendrier grégorien, déjà adopté en Espagne, c'est le 3 mai. Cervantes, lui, meurt le 22 avril à Madrid ; le 23 est le jour de son inhumation. Les deux morts sont séparées d'une dizaine de jours.",
+    "regards": [
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "recit": "La Real Academia Española écrit que Cervantes est mort à Madrid le 22 avril 1616, à 68 ans. Son acte de décès figure au registre des défunts de la paroisse San Sebastián. Le 23 avril reste la date de la « Fête du livre » espagnole depuis 1930.",
+        "sources": [
+          {
+            "titre": "IV Centenario de Miguel de Cervantes",
+            "editeur": "Real Academia Española",
+            "url": "https://www.rae.es/la-institucion/iv-centenario-de-miguel-de-cervantes",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Libro de difuntos (dossier d'exposition)",
+            "editeur": "Biblioteca Nacional de España",
+            "url": "https://www.bne.es/sites/default/files/repositorio-archivos/0303-libro-difuntos.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La curiosidad del Día del Libro: Cervantes y Shakespeare realmente no murieron el mismo día",
+            "editeur": "Vozpópuli",
+            "url": "https://www.vozpopuli.com/altavoz/cultura/la-curiosidad-del-dia-del-libro-cervantes-y-shakespeare-realmente-no-murieron-el-mismo-dia.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Selon le Shakespeare Birthplace Trust, l'inhumation de Shakespeare est inscrite au registre paroissial de Stratford-upon-Avon le 25 avril 1616 ; son monument, dans l'église de la Sainte-Trinité, indique le 23 avril. La cause de sa mort est inconnue.",
+        "sources": [
+          {
+            "titre": "When did Shakespeare die?",
+            "editeur": "Shakespeare Birthplace Trust",
+            "url": "https://www.shakespeare.org.uk/explore-shakespeare/shakespedia/william-shakespeare/when-did-shakespeare-die/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Birth and burial records of William Shakespeare",
+            "editeur": "Shakespeare Birthplace Trust",
+            "url": "https://www.shakespeare.org.uk/explore-shakespeare/blogs/birth-and-burial-records-william-shakespeare/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Shakespeare and Cervantes: 400 years",
+            "editeur": "Folger Shakespeare Library",
+            "url": "https://folger.edu/blogs/shakespeare-and-beyond/shakespeare-and-cervantes-400-years",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Cultural diversity highlighted in UN World Book and Copyright Day",
+        "editeur": "ONU Info",
+        "url": "https://news.un.org/en/story/2007/04/216342",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-firman-elgin",
+    "format": "vrai-faux-selon",
+    "categorie": "arts",
+    "sousCategorie": "Peinture, sculpture et architecture",
+    "difficulte": 2,
+    "affirmation": "Lord Elgin a emporté les marbres du Parthénon muni d'un firman, une autorisation officielle du sultan ottoman.",
+    "enFrance": "On lit souvent qu'Elgin a agi au début du XIXe siècle avec l'autorisation des autorités ottomanes, qui gouvernaient alors Athènes.",
+    "verdict": "nuance",
+    "explication": "Le seul document connu est une traduction italienne d'un texte de juillet 1801, conservée au British Museum ; une traduction anglaise en a été produite devant une commission parlementaire en 1816. Aucun original n'a été retrouvé dans les archives ottomanes. Pour le British Museum, c'est un firman. Pour ses contradicteurs, c'est une lettre d'un fonctionnaire ottoman, qui n'autorisait pas à détacher les sculptures du monument. Les sources disponibles ne permettent pas de trancher.",
+    "regards": [
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le British Museum affirme qu'Elgin avait obtenu un firman et qu'une commission parlementaire de 1816 a jugé ses actes « entièrement légaux », avant que les sculptures n'entrent dans ses collections par une loi du Parlement. La loi de 1963 sur le British Museum interdit à ses administrateurs de céder définitivement des objets, sauf exceptions étroites ; les prêts restent possibles.",
+        "sources": [
+          {
+            "titre": "The Parthenon Sculptures",
+            "editeur": "British Museum",
+            "url": "https://www.britishmuseum.org/about-us/british-museum-story/objects-news/parthenon-sculptures",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Parthenon marbles: George Osborne wants to return the statues, but can he? A legal expert explains",
+            "editeur": "Université de Liverpool",
+            "url": "https://news.liverpool.ac.uk/2023/01/10/the-parthenon-marbles-george-osborne-wants-to-return-the-statues-to-athens-but-can-he-a-legal-expert-explains/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Grèce",
+        "code": "GR",
+        "recit": "La Grèce réclame la « réunification » des sculptures au musée de l'Acropole et juge leur enlèvement illégal. En juin 2024, la ministre de la Culture, Lina Mendoni, a estimé que les déclarations d'une responsable turque renforçaient cette position.",
+        "sources": [
+          {
+            "titre": "Greece is Buoyed by Turkish Official's Comments about Parthenon Sculptures Taken by Britain",
+            "editeur": "Asharq Al-Awsat / AP",
+            "url": "https://english.aawsat.com/culture/5027997-greece-buoyed-turkish-officials-comments-about-parthenon-sculptures-taken-britain",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Greece demands return of Elgin marbles from UK",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/amp/features/2016/6/8/greece-demands-return-of-elgin-marbles-from-uk",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Turquie",
+        "code": "TR",
+        "recit": "En juin 2024, lors d'une réunion à l'UNESCO à Paris, Zeynep Boz, responsable turque de la lutte contre le trafic d'antiquités, a déclaré qu'aucun document de ce type n'avait été retrouvé dans les archives ottomanes.",
+        "sources": [
+          {
+            "titre": "Turkish official says no record of legitimate sale of the Parthenon Marbles",
+            "editeur": "Euronews",
+            "url": "https://www.euronews.com/culture/2024/06/06/turkish-official-says-no-record-of-legitimate-sale-of-the-parthenon-marbles",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Elgin Marbles",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Elgin_Marbles",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-sonnet-petrarque",
+    "format": "vrai-faux-selon",
+    "categorie": "arts",
+    "sousCategorie": "Poésie et théâtre",
+    "difficulte": 2,
+    "affirmation": "Le sonnet a été inventé par Pétrarque.",
+    "enFrance": "Le nom de Pétrarque est souvent attaché au sonnet : son Canzoniere compte 366 poèmes, en grande majorité des sonnets.",
+    "verdict": "faux",
+    "explication": "Le sonnet naît environ un siècle avant Pétrarque, à la cour de l'empereur Frédéric II, dans la première moitié du XIIIe siècle. On en attribue généralement l'invention au notaire impérial Giacomo da Lentini, figure majeure de l'« école sicilienne », que Dante cite. L'attribution reste probable plutôt que certaine. Pétrarque n'a pas inventé la forme : il en est devenu le modèle. Le chercheur Hassanally Ladha soutient en outre une influence de la poésie arabe ; c'est une hypothèse discutée.",
+    "regards": [
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "En Italie, le sonnet est présenté comme une création de l'école poétique sicilienne. Une notice reprise de l'encyclopédie Treccani attribue « probablement » sa paternité à Giacomo da Lentini, fonctionnaire impérial entre 1233 et 1241. Un média sicilien titre : « Tu la connais par Dante et Shakespeare, mais elle est sicilienne ».",
+        "sources": [
+          {
+            "titre": "Scuola poetica siciliana (L. Leonardi)",
+            "editeur": "Université pour étrangers de Sienne",
+            "url": "https://online.unistrasi.it/docenti/Allegati/513_Lino%20Leonardi_Scuola%20Poetica%20Siciliana.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Il sonetto di Giacomo da Lentini e la scuola siciliana",
+            "editeur": "Studenti.it",
+            "url": "https://www.studenti.it/scuola-siciliana-giacomo-da-lentini-sonetto.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La conosci per Dante e Shakespeare ma è siciliana",
+            "editeur": "Balarm",
+            "url": "https://www.balarm.it/news/la-conosci-per-dante-e-shakespeare-ma-e-siciliana-com-e-nata-la-nota-forma-poetica-153894",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le sonnet entre dans la poésie anglaise au XVIe siècle avec Thomas Wyatt, qui traduit et adapte Pétrarque, puis avec Henry Howard, comte de Surrey, qui lui donne sa division en quatrains. Leurs sonnets paraissent en 1557 dans le recueil de Tottel.",
+        "sources": [
+          {
+            "titre": "Sir Thomas Wyatt",
+            "editeur": "LEMDO, Université de Victoria",
+            "url": "https://lemdo.uvic.ca/emee/SirThomasWyatt.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Sonnets",
+            "editeur": "Internet Shakespeare Editions, Université de Victoria",
+            "url": "https://internetshakespeare.uvic.ca/Library/SLT/literature/poetry/sonnets.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Thomas Wyatt (poet)",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Thomas_Wyatt_(poet)",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "The Heretical Origins of the Sonnet",
+        "editeur": "JSTOR Daily",
+        "url": "https://daily.jstor.org/the-heretical-origins-of-the-sonnet",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Sonnet",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Sonnet",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-deluge-gilgamesh",
+    "format": "qcm",
+    "categorie": "arts",
+    "sousCategorie": "Mythologies",
+    "difficulte": 1,
+    "question": "En 1872, George Smith, assistant au British Museum, déchiffre une tablette d'argile venue de Ninive qui raconte un déluge très proche de celui de Noé. De quel texte s'agit-il ?",
+    "choix": [
+      "Le Code de Hammurabi",
+      "L'Épopée de Gilgamesh",
+      "Le Livre des morts égyptien",
+      "Les Hymnes homériques"
+    ],
+    "bonneReponse": 1,
+    "explication": "C'est la onzième tablette de l'Épopée de Gilgamesh (British Museum, K.3375), d'époque néo-assyrienne. Utnapishtim y raconte à Gilgamesh le déluge auquel il a survécu. Il lâche une colombe, puis une hirondelle, qui reviennent, et enfin un corbeau, qui ne revient pas : les eaux ont baissé. Smith présente sa découverte le 3 décembre 1872. Le récit est plus ancien encore : l'Épopée d'Atrahasis le raconte dès le XVIIe siècle av. J.-C., et les premières sources écrites, en sumérien, datent de la fin du IIIe millénaire av. J.-C.",
+    "ailleurs": [
+      {
+        "pays": "Irak",
+        "code": "IQ",
+        "recit": "Une autre tablette de l'épopée, dite « tablette du rêve », volée dans un musée irakien (en 1991 selon la plupart des sources, en 2003 selon d'autres), a été restituée par les États-Unis en septembre 2021. En décembre, à Bagdad, le ministre de la Culture Hassan Nadhem a salué sa « valeur symbolique » pour les restitutions.",
+        "sources": [
+          {
+            "titre": "Iraq marks return of looted Gilgamesh Tablet from the US",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2021/12/7/iraq-marks-return-of-looted-gilgamesh-tablet-from-the-us",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Historic Repatriation of the Gilgamesh Dream Tablet",
+            "editeur": "Smithsonian Institution",
+            "url": "https://global.si.edu/blog/historic-repatriation-gilgamesh-dream-tablet",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "The Flood Tablet (K.3375)",
+        "editeur": "British Museum",
+        "url": "https://www.britishmuseum.org/collection/object/W%5FK-3375",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The history of the Gilgamesh epic's discovery",
+        "editeur": "National Geographic",
+        "url": "https://www.nationalgeographic.com/history/world-history-magazine/article/history-gilgamesh-epic-discovery",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Flood Stories (Ira Spar, 2009)",
+        "editeur": "The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/en/essays/flood-stories",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The Atrahasis Epic: The Great Flood & the Meaning of Suffering",
+        "editeur": "World History Encyclopedia",
+        "url": "https://worldhistory.org/article/227",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-deluge-manu",
+    "format": "devine-pays",
+    "categorie": "arts",
+    "sousCategorie": "Mythologies",
+    "difficulte": 2,
+    "consigne": "De quelle tradition vient ce récit du déluge ?",
+    "extrait": "Un petit poisson demande protection à Manu et lui promet de le sauver d'un déluge à venir. Manu le garde dans un pot, où il grandit, puis construit un bateau, comme le poisson le lui a dit. Le déluge arrive au moment annoncé.",
+    "original": "मनु (Manu) · मत्स्य (Matsya, « poisson »)",
+    "choix": [
+      "Mésopotamie",
+      "Grèce antique",
+      "Chine",
+      "Inde"
+    ],
+    "bonneReponse": 3,
+    "explication": "Ce récit vient du Shatapatha Brahmana, texte védique, le plus ancien à raconter le déluge de Manu. Sa date est débattue ; on le situe souvent vers le VIe siècle av. J.-C. Le poisson n'y est associé à aucun dieu. Plus tard, les Purana et le Mahabharata l'identifient à Matsya, avatar de Vishnou.",
+    "sources": [
+      {
+        "titre": "Matsya and the Great Flood",
+        "editeur": "EBSCO Research Starters",
+        "url": "https://ebsco.com/research-starters/religion-and-philosophy/matsya-and-great-flood",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Matsya",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Matsya",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-premier-opera",
+    "format": "qcm",
+    "categorie": "arts",
+    "sousCategorie": "Musique classique et opéra",
+    "difficulte": 2,
+    "question": "Dans quelle ville a été créé le plus ancien opéra dont la musique nous soit parvenue en entier ?",
+    "choix": [
+      "Venise",
+      "Mantoue",
+      "Florence",
+      "Rome"
+    ],
+    "bonneReponse": 2,
+    "explication": "Euridice, de Jacopo Peri, est créée au palais Pitti de Florence le 6 octobre 1600, pour les noces de Marie de Médicis et d'Henri IV ; Peri y chante lui-même Orphée. Sa Dafne, créée à Florence en 1598 (1597 selon certaines sources), est souvent tenue pour le premier opéra, mais sa musique est perdue : seul le livret subsiste. L'Orfeo de Monteverdi, créé à Mantoue en 1607, est le plus ancien opéra encore régulièrement joué.",
+    "ailleurs": [
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Le nôgaku, théâtre chanté et dansé, connaît son apogée aux XIVe et XVe siècles, avec Kan'ami (1333-1384) et Zeami (1363-1443). L'UNESCO l'a proclamé chef-d'œuvre du patrimoine oral et immatériel en 2001, puis l'a inscrit en 2008 sur sa Liste représentative.",
+        "sources": [
+          {
+            "titre": "Nôgaku theatre",
+            "editeur": "UNESCO, patrimoine culturel immatériel",
+            "url": "https://ich.unesco.org/en/RL/ngaku-theatre-00012",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Nogaku",
+            "editeur": "Délégation permanente du Japon auprès de l'UNESCO",
+            "url": "https://www.unesco.emb-japan.go.jp/htm/nogaku.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Noh e Kyogen",
+            "editeur": "Ambassade du Japon au Brésil",
+            "url": "https://www.br.emb-japan.go.jp/cultura/pdf/nohjyogen.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Talk Like An Opera Geek: The Birth Of Opera",
+        "editeur": "NPR",
+        "url": "https://www.npr.org/sections/deceptivecadence/2012/02/22/147256237/talk-like-an-opera-geek-the-birth-of-opera",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "What was the first opera ever written?",
+        "editeur": "BBC Music Magazine (classical-music.com)",
+        "url": "https://www.classical-music.com/features/articles/what-was-the-first-opera-ever-written",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "First Performance of Monteverdi's La favola d'Orfeo",
+        "editeur": "EBSCO Research Starters",
+        "url": "https://www.ebsco.com/research-starters/history/first-performance-monteverdis-la-favola-dorfeo",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-kunqu",
+    "format": "devine-pays",
+    "categorie": "arts",
+    "sousCategorie": "Poésie et théâtre",
+    "difficulte": 2,
+    "consigne": "Ce théâtre chanté, proclamé chef-d'œuvre du patrimoine oral et immatériel de l'humanité par l'UNESCO en 2001, vient de quel pays ?",
+    "extrait": "Le kunqu, présenté comme la plus ancienne forme encore jouée de l'opéra de son pays.",
+    "original": "昆曲 (kūnqǔ)",
+    "choix": [
+      "Japon",
+      "Corée du Sud",
+      "Chine",
+      "Vietnam"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le kunqu se développe à Kunshan, près de Suzhou, sous la dynastie Ming (XIVe-XVIIe siècles) ; une découverte récente suggère une origine dès la fin des Yuan. Selon l'UNESCO, ses modèles rythmiques ont beaucoup influencé des formes plus récentes, comme l'opéra du Sichuan ou l'opéra de Pékin. Proclamé en 2001, il est inscrit en 2008 sur la Liste représentative du patrimoine culturel immatériel.",
+    "sources": [
+      {
+        "titre": "L'opéra Kunqu",
+        "editeur": "UNESCO, patrimoine culturel immatériel",
+        "url": "https://ich.unesco.org/fr/RL/lopera-kunqu-00004",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Kun Qu opera",
+        "editeur": "UNESCO, Routes de la soie",
+        "url": "https://en.unesco.org/silkroad/silk-road-themes/intangible-cultural-heritage/kun-qu-opera",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Masterpieces of oral and intangible heritage of humanity: a new list by Unesco",
+        "editeur": "The Art Newspaper",
+        "url": "https://www.theartnewspaper.com/2001/11/30/masterpieces-of-oral-and-intangible-heritage-of-humanity-a-new-list-by-unesco",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Kunqu",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Kunqu",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-fete-du-livre-espagne",
+    "format": "qcm",
+    "categorie": "arts",
+    "sousCategorie": "Littérature étrangère",
+    "difficulte": 3,
+    "question": "En 1926, l'Espagne crée une « Fête du livre ». À quelle date est-elle d'abord célébrée ?",
+    "choix": [
+      "Le 23 avril",
+      "Le 7 octobre",
+      "Le 12 octobre",
+      "Le 6 janvier"
+    ],
+    "bonneReponse": 1,
+    "explication": "L'idée vient de l'écrivain valencien Vicente Clavel et de la Chambre officielle du livre de Barcelone. Un décret royal de février 1926 (signé le 6, publié le 9 selon les sources) fixe la fête au 7 octobre, date de naissance supposée de Cervantes, déduite de son baptême. Elle est célébrée pour la première fois le 7 octobre 1926. En 1930, un décret la déplace au 23 avril, date retenue pour la mort de Cervantes.",
+    "ailleurs": [
+      {
+        "pays": "UNESCO",
+        "recit": "En 1995, la 28e Conférence générale de l'UNESCO, réunie à Paris, fait du 23 avril la Journée mondiale du livre et du droit d'auteur, en invoquant la mort, en 1616, de Cervantes, de Shakespeare et de l'Inca Garcilaso de la Vega.",
+        "sources": [
+          {
+            "titre": "Cultural diversity highlighted in UN World Book and Copyright Day",
+            "editeur": "ONU Info",
+            "url": "https://news.un.org/en/story/2007/04/216342",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Día Mundial del Libro y del Derecho de Autor",
+            "editeur": "Présidence de la Nation argentine",
+            "url": "https://www.argentina.gob.ar/node/252793",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Educació i Història: Revista d'Història de l'Educació (déc. 2013)",
+        "editeur": "DOAJ / Institut d'Estudis Catalans",
+        "url": "https://doaj.org/article/9f1ebb660d8a4db1891e59fd4757cbb8",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Article sur la Fête du livre (Educació i Història)",
+        "editeur": "Institut d'Estudis Catalans",
+        "url": "https://revistes.iec.cat/index.php/EduH/article/download/75212/74967/82000",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Día del libro",
+        "editeur": "Valencia Bonita",
+        "url": "https://www.valenciabonita.es/2017/04/23/dia-del-libro/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  }
+]

@@ -198,5 +198,935 @@
         "verification": "extrait"
       }
     ]
+  },
+  {
+    "id": "qcm-feta-cjue-2005",
+    "format": "qcm",
+    "categorie": "gastronomie",
+    "sousCategorie": "Fromages et produits laitiers",
+    "difficulte": 2,
+    "question": "En 2005, la Cour de justice des Communautés européennes tranche un long litige sur la feta. Que décide-t-elle ?",
+    "choix": [
+      "« Feta » est un nom générique, utilisable dans toute l'Union",
+      "« Feta » désigne tout fromage en saumure au lait de brebis, d'où qu'il vienne",
+      "« Feta » n'est pas un nom générique : elle reste une appellation d'origine protégée grecque",
+      "« Feta » est une appellation partagée entre la Grèce et Chypre"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le 25 octobre 2005 (affaires jointes C-465/02 et C-466/02), la Cour rejette les recours de l'Allemagne et du Danemark. Ces deux pays contestaient le règlement (CE) n° 1829/2002, qui enregistre « feta » comme appellation d'origine protégée (AOP). La Cour juge que le terme n'est pas devenu générique : le nom reste protégé dans l'Union au bénéfice de la seule Grèce.",
+    "ailleurs": [
+      {
+        "pays": "Grèce",
+        "code": "GR",
+        "recit": "La Grèce obtient la confirmation que la feta, enregistrée comme AOP en 2002, est protégée dans l'Union pour elle seule.",
+        "sources": [
+          {
+            "titre": "Court of Justice Press Release (92/05), 25 October 2005 : affaires jointes C-465/02 et C-466/02",
+            "editeur": "Food Law, University of Reading (reprise du communiqué de la Cour)",
+            "url": "https://reading.ac.uk/foodlaw/news/eu-05087.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "EU's Court of Justice gives Greece exclusive right to use feta name",
+            "editeur": "The Daily Record (AP)",
+            "url": "https://thedailyrecord.com/2005/10/25/eus-court-of-justice-gives-greece-exclusive-right-to-use-feta-name/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Danemark",
+        "code": "DK",
+        "recit": "Le Danemark soutenait que « feta » était devenu un nom générique. Après l'arrêt, il a laissé exporter vers des pays hors de l'UE un fromage non conforme sous ce nom. Selon une analyse du cabinet Grant Thornton, la Cour de justice a statué contre lui sur ce point le 14 juillet 2022 (affaire C-159/20).",
+        "sources": [
+          {
+            "titre": "ECJ, 25 octobre 2005, Feta II (C-465/02 et C-466/02)",
+            "editeur": "IPPT",
+            "url": "https://www.ippt.eu/sites/default/files/2005/IPPT20051025_ECJ_Feta_II.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Propriété intellectuelle : feta AOP (alerte juridique, 24 octobre 2022)",
+            "editeur": "Grant Thornton France",
+            "url": "https://www.grantthornton.fr/globalassets/1.-member-firms/france/gtsa/insight/alerte-juridique/2022/2022-10-24_propriete-intellectuelle-feta-aop.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "L'Allemagne soutenait elle aussi que le terme était devenu générique. La Cour a rejeté son recours en même temps que celui du Danemark.",
+        "sources": [
+          {
+            "titre": "Court of Justice Press Release (92/05), 25 October 2005 : affaires jointes C-465/02 et C-466/02",
+            "editeur": "Food Law, University of Reading (reprise du communiqué de la Cour)",
+            "url": "https://reading.ac.uk/foodlaw/news/eu-05087.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "ECJ, 25 octobre 2005, Feta II (C-465/02 et C-466/02)",
+            "editeur": "IPPT",
+            "url": "https://www.ippt.eu/sites/default/files/2005/IPPT20051025_ECJ_Feta_II.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Court of Justice Press Release (92/05), 25 October 2005 : affaires jointes C-465/02 et C-466/02",
+        "editeur": "Food Law, University of Reading (reprise du communiqué de la Cour)",
+        "url": "https://reading.ac.uk/foodlaw/news/eu-05087.htm",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-couscous-unesco-2020",
+    "format": "qcm",
+    "categorie": "gastronomie",
+    "sousCategorie": "Cuisines du monde",
+    "difficulte": 1,
+    "question": "En décembre 2020, l'UNESCO inscrit au patrimoine culturel immatériel les savoirs et pratiques liés au couscous. Lequel de ces pays ne faisait PAS partie de la candidature commune ?",
+    "choix": [
+      "La Mauritanie",
+      "L'Algérie",
+      "La Tunisie",
+      "La Libye"
+    ],
+    "bonneReponse": 3,
+    "explication": "L'élément « Savoirs, savoir-faire et pratiques liés à la production et à la consommation du couscous » a été inscrit en 2020 sur la Liste représentative, lors de la 15e session du Comité intergouvernemental, tenue en ligne. La candidature était portée par quatre pays : l'Algérie, le Maroc, la Mauritanie et la Tunisie. L'UNESCO décrit une pratique qui va de la culture du grain à la mouture, au roulage de la semoule et à la cuisson à la vapeur, liée aux valeurs de solidarité et de partage.",
+    "ailleurs": [
+      {
+        "pays": "Maghreb",
+        "recit": "Les quatre pays ont présenté le dossier ensemble, sans se disputer l'origine du plat. La presse y a vu un rare exemple de coopération entre pays du Maghreb.",
+        "sources": [
+          {
+            "titre": "Le couscous du Maghreb devient patrimoine immatériel de l'Unesco",
+            "editeur": "TelQuel (Maroc)",
+            "url": "https://telquel.ma/2020/12/16/le-couscous-du-maghreb-devient-patrimoine-immateriel-de-lunesco_1705241",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Couscous, Unesco : le Maghreb uni autour d'un patrimoine",
+            "editeur": "Middle East Eye (édition française)",
+            "url": "https://www.middleeasteye.net/fr/actu-et-enquetes/couscous-unesco-maghreb-patrimoine-algerie-tunisie-maroc-mauritanie",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Couscous, un petit grain d'humanité salué par l'Unesco",
+            "editeur": "Le Temps (Suisse)",
+            "url": "https://www.letemps.ch/opinions/couscous-un-petit-grain-dhumanite-salue-lunesco",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Algérie",
+        "code": "DZ",
+        "recit": "Selon Middle East Eye, l'annonce par l'Algérie, en 2016, de son intention de déposer une candidature avait d'abord suscité des frictions avec ses voisins. Le dossier finalement inscrit est commun.",
+        "sources": [
+          {
+            "titre": "Couscous, Unesco : le Maghreb uni autour d'un patrimoine",
+            "editeur": "Middle East Eye (édition française)",
+            "url": "https://www.middleeasteye.net/fr/actu-et-enquetes/couscous-unesco-maghreb-patrimoine-algerie-tunisie-maroc-mauritanie",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Savoirs, savoir-faire et pratiques liés à la production et à la consommation du couscous",
+        "editeur": "UNESCO, patrimoine culturel immatériel",
+        "url": "https://ich.unesco.org/fr/RL/savoirs-savoir-faire-et-pratiques-lies-a-la-production-et-a-la-consommation-du-couscous-01602",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Decision of the Intergovernmental Committee: 15.COM 8.b.14",
+        "editeur": "UNESCO",
+        "url": "https://ich.unesco.org/en/decisions/15.COM/8.b.14",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-moka-origine-nom",
+    "format": "qcm",
+    "categorie": "gastronomie",
+    "sousCategorie": "Vins et boissons",
+    "difficulte": 2,
+    "question": "D'où vient le mot « moka », qui désigne un café ?",
+    "choix": [
+      "D'une ville d'Éthiopie, berceau du caféier",
+      "D'un port du Yémen",
+      "D'un mot turc qui signifie « noir »",
+      "D'une plantation du Brésil"
+    ],
+    "bonneReponse": 1,
+    "explication": "Moka (al-Mukha) est un port du Yémen. Il fut un centre du commerce du café à ses débuts, et son nom est resté attaché à ce café, puis au « caffè mocha » chocolaté. Le café ne poussait pas à Moka même : il venait de l'intérieur du Yémen et d'Éthiopie, puis était expédié depuis le port.",
+    "ailleurs": [
+      {
+        "pays": "Yémen",
+        "code": "YE",
+        "recit": "Le Yémen a fait connaître le café au monde par le port de Moka, qui lui a laissé son nom.",
+        "sources": [
+          {
+            "titre": "How Yemen once introduced the world to mocha coffee",
+            "editeur": "Al Arabiya",
+            "url": "https://english.alarabiya.net/features/2017/08/02/How-Yemen-once-introduced-the-world-to-mocha-coffee-",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Your Mocha Is Named After the Birthplace of the Coffee Trade",
+            "editeur": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/smart-news/your-mocha-named-after-birthplace-coffee-trade-180965016/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Éthiopie",
+        "code": "ET",
+        "recit": "Le caféier arabica est originaire des forêts du sud-ouest de l'Éthiopie. Une partie du café expédié depuis Moka venait d'Éthiopie.",
+        "sources": [
+          {
+            "titre": "Why Coffee Is Sometimes Called Mocha",
+            "editeur": "JSTOR Daily",
+            "url": "https://daily.jstor.org/why-coffee-is-sometimes-called-mocha/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Why biodiversity matters to your daily cup of coffee",
+            "editeur": "Banque mondiale",
+            "url": "https://www.worldbank.org/en/news/feature/2020/06/04/why-biodiversity-matters-to-your-daily-cup-of-coffee",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Your Mocha Is Named After the Birthplace of the Coffee Trade",
+        "editeur": "Smithsonian Magazine",
+        "url": "https://www.smithsonianmag.com/smart-news/your-mocha-named-after-birthplace-coffee-trade-180965016/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Why Coffee Is Sometimes Called Mocha",
+        "editeur": "JSTOR Daily",
+        "url": "https://daily.jstor.org/why-coffee-is-sometimes-called-mocha/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-kimchi-norme-iso",
+    "format": "vrai-faux-selon",
+    "categorie": "gastronomie",
+    "sousCategorie": "Fruits et légumes",
+    "difficulte": 2,
+    "affirmation": "En 2020, la Chine a obtenu une norme internationale ISO pour le kimchi.",
+    "enFrance": "Fin 2020, l'information a circulé sous cette forme dans la presse internationale, à partir d'un article du quotidien d'État chinois Global Times.",
+    "verdict": "faux",
+    "explication": "La norme ISO 24220:2020, publiée en décembre 2020, porte sur le pao cai, des légumes salés et fermentés du Sichuan. Son texte précise : « Ce document ne s'applique pas au kimchi ». La confusion vient en partie de la langue : en chinois, le kimchi est couramment désigné par le même mot que le pao cai (泡菜, pàocài). Le kimchi dispose par ailleurs de sa propre norme internationale, celle du Codex Alimentarius (FAO/OMS), depuis 2001.",
+    "regards": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Le Global Times, quotidien d'État, a présenté la norme comme « une norme internationale pour l'industrie du kimchi, menée par la Chine ». Selon la presse, le journal a ensuite évoqué une erreur de traduction, mais la querelle a continué en ligne.",
+        "sources": [
+          {
+            "titre": "Korea, China feud: 'kimchi' or 'pao cai'? (Reuters)",
+            "editeur": "Inquirer",
+            "url": "https://newsinfo.inquirer.net/?p=1367030",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Kimchi clash: China, South Korea netizens in online showdown",
+            "editeur": "South China Morning Post",
+            "url": "https://www.scmp.com/news/asia/east-asia/article/3112004/kimchi-clash-china-south-korea-netizens-online-showdown-over",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Corée du Sud",
+        "code": "KR",
+        "recit": "Le 29 novembre 2020, le ministère de l'Agriculture déclare que la norme sur le pao cai n'a « aucun rapport » avec le kimchi, et juge inapproprié de ne pas distinguer les deux. Il rappelle que le kimchi a une norme internationale depuis 2001.",
+        "sources": [
+          {
+            "titre": "중국의 파오차이에 관한 국제표준제정과 우리 김치는 전혀 관련이 없습니다 (communiqué du 29 novembre 2020 : la norme internationale chinoise sur le pao cai n'a aucun rapport avec notre kimchi)",
+            "editeur": "Ministère de l'Agriculture, de l'Alimentation et des Affaires rurales (Corée du Sud)",
+            "url": "https://www.mafra.go.kr/bbs/mafra/69/325405/artclView.do",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "South Korea refutes China's claim on industrial standard for kimchi",
+            "editeur": "The Korea Times",
+            "url": "https://www.koreatimes.co.kr/amp/lifestyle/travel-food/20201130/south-korea-refutes-chinas-claim-on-industrial-standard-for-kimchi",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "ISO 24220:2020 Pao cai (légumes salés fermentés) — Spécifications et méthodes d'essai",
+        "editeur": "ISO",
+        "url": "https://www.iso.org/fr/standard/78112.html",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Liste des normes du Codex (dont CXS 223-2001, Kimchi)",
+        "editeur": "Codex Alimentarius, FAO/OMS",
+        "url": "https://www.fao.org/fao-who-codexalimentarius/codex-texts/list-standards/en/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-parmesan-parmigiano",
+    "format": "vrai-faux-selon",
+    "categorie": "gastronomie",
+    "sousCategorie": "Fromages et produits laitiers",
+    "difficulte": 2,
+    "affirmation": "Un fromage vendu sous le nom de « parmesan » est forcément du Parmigiano Reggiano.",
+    "enFrance": "En France, « parmesan » est le nom courant du Parmigiano Reggiano.",
+    "verdict": "nuance",
+    "explication": "Dans l'Union européenne, oui : le Parmigiano Reggiano est une appellation d'origine protégée (AOP), et la Cour de justice a jugé en 2008 que l'usage du mot « parmesan » constitue une évocation de cette AOP. Aux États-Unis, non : une norme fédérale encadre le « Parmesan and reggiano cheese », et des fromages produits sur place sont vendus sous ce nom.",
+    "regards": [
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "Le Consortium du Parmigiano Reggiano combat les fromages « à consonance italienne ». Il dénonce notamment l'usage du nom « parmesan » aux États-Unis, où l'appellation n'est pas protégée.",
+        "sources": [
+          {
+            "titre": "Cheese producers fight against Italian-sounding products",
+            "editeur": "ESM Magazine",
+            "url": "https://esmmagazine.com/fresh-produce/cheese-producers-fight-against-italian-sounding-products-23255",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Why parmesan cheese may cease to exist in America",
+            "editeur": "Fortune",
+            "url": "https://fortune.com/2015/06/04/why-parmesan-cheese-may-cease-to-exist-in-america/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "Des fromagers allemands vendaient du « Parmesan ». Le 26 février 2008 (affaire C-132/05), la Cour juge que ce nom évoque l'AOP italienne, et que l'Allemagne n'a pas démontré qu'il était devenu générique. Elle rejette pourtant le recours de la Commission, faute de preuve que le droit allemand protégeait mal l'appellation.",
+        "sources": [
+          {
+            "titre": "Communiqué de presse n° 11/08 : arrêt de la Cour dans l'affaire C-132/05, Commission contre Allemagne",
+            "editeur": "Cour de justice des Communautés européennes",
+            "url": "https://curia.europa.eu/fr/actu/communiques/cp08/aff/cp080011fr.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Court says nein to German parmesan claims",
+            "editeur": "FoodNavigator-USA",
+            "url": "https://www.foodnavigator-usa.com/Article/2008/02/29/court-says-nein-to-german-parmesan-claims/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "ECJ: parmesan not generic finding",
+            "editeur": "Osborne Clarke, Marketing Law",
+            "url": "https://marketinglaw.osborneclarke.com/retailing/ecj-parmesan-not-generic-finding/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "La réglementation fédérale fixe une norme pour le « Parmesan and reggiano cheese » (21 CFR 133.165). Les producteurs laitiers américains défendent « parmesan » comme un nom commun face aux demandes de l'UE.",
+        "sources": [
+          {
+            "titre": "21 CFR Part 133 — Cheeses and related cheese products (dont § 133.165 Parmesan and reggiano cheese)",
+            "editeur": "eCFR, gouvernement fédéral des États-Unis",
+            "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-133",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Trade battle ferments over European cheeses",
+            "editeur": "PBS NewsHour",
+            "url": "https://www.pbs.org/newshour/world/trade-battle-ferments-european-cheeses",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Why Europe must not own parmesan and feta (article partisan)",
+            "editeur": "U.S. Dairy Export Council",
+            "url": "https://blog.usdec.org/usdairyexporter/why-europe-must-not-own-parmesan-and-feta",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-champagne-appellation",
+    "format": "vrai-faux-selon",
+    "categorie": "gastronomie",
+    "sousCategorie": "Vins et boissons",
+    "difficulte": 1,
+    "affirmation": "Seuls les vins effervescents de la région de Champagne peuvent porter le nom « champagne ».",
+    "enFrance": "Le champagne est présenté en France comme une appellation protégée, réservée à la région.",
+    "verdict": "nuance",
+    "explication": "C'est vrai en France et dans l'Union européenne. Ailleurs, tout dépend du droit local. Aux États-Unis, « champagne » est classé parmi les noms « semi-génériques » : des vins américains peuvent encore le porter si leur étiquette a été approuvée avant le 10 mars 2006. En Russie, une loi de 2021 réserve le mot « шампанское » (champanskoïe, « champagne ») aux vins effervescents russes.",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "L'appellation d'origine contrôlée « Champagne » a été reconnue initialement par un décret du 29 juin 1936. Le Comité Champagne, qui défend l'appellation, a qualifié la loi russe de 2021 de « scandaleuse ».",
+        "sources": [
+          {
+            "titre": "Cahier des charges de l'appellation d'origine contrôlée « Champagne »",
+            "editeur": "INAO",
+            "url": "https://extranet.inao.gouv.fr/fichier/CDCPNOChampagne20240911.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Champagne body criticises 'scandalous' Russia label law",
+            "editeur": "Decanter",
+            "url": "https://www.decanter.com/wine-news/champagne-body-criticises-scandalous-russia-label-law-461437",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Depuis l'accord sur le vin conclu avec l'UE en 2006 et une loi du 20 décembre 2006, aucun nouveau vin non européen ne peut porter ce nom. Les marques dont l'étiquette a été approuvée avant le 10 mars 2006 peuvent continuer, en indiquant la vraie origine du vin (par exemple « New York Champagne »).",
+        "sources": [
+          {
+            "titre": "Industry Circular 2006-01 (noms semi-génériques et clause d'antériorité)",
+            "editeur": "TTB, département du Trésor des États-Unis",
+            "url": "https://www.ttb.gov/public-information/industry-circulars/archives/2006/06-01",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "U.S.–EU Wine Trade Agreement",
+            "editeur": "TTB, département du Trésor des États-Unis",
+            "url": "https://www.ttb.gov/import-export/agreements/us-eu-wine-trade-agreement",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "recit": "Une loi signée le 2 juillet 2021 réserve le mot « шампанское » aux vins effervescents produits en Russie, où il figurait déjà sur des étiquettes à l'époque soviétique. Le champagne français peut garder « Champagne » en caractères latins à l'avant, mais doit porter la mention « vin effervescent » au dos. Les producteurs champenois ont suspendu puis repris leurs livraisons.",
+        "sources": [
+          {
+            "titre": "Champagne, France, Russia: the shampanskoye law",
+            "editeur": "Fortune",
+            "url": "https://fortune.com/2021/07/06/champagne-france-russia-sparkling-wine-shampanskoye/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "New law forces Champagne to be relabelled as 'sparkling wine' in Russia",
+            "editeur": "Decanter",
+            "url": "https://www.decanter.com/wine-news/new-law-forces-champagne-to-be-relabelled-as-sparkling-wine-in-russia-461350",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Amendments to alcohol laws: champagne and cognac in Russia",
+            "editeur": "Gowling WLG",
+            "url": "https://gowlingwlg.com/en-gb/insights-resources/articles/2021/amendments-alcohol-laws-champagne-cognac-russia",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Champagne producers end Russia embargo but still want law change",
+            "editeur": "Decanter",
+            "url": "https://www.decanter.com/wine-news/champagne-producers-russia-embargo-want-law-change-465477",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-pates-marco-polo",
+    "format": "vrai-faux-selon",
+    "categorie": "gastronomie",
+    "sousCategorie": "Cuisines du monde",
+    "difficulte": 1,
+    "affirmation": "Marco Polo a rapporté les pâtes de Chine en Italie.",
+    "enFrance": "L'anecdote est souvent racontée pour expliquer l'arrivée des pâtes en Italie.",
+    "verdict": "faux",
+    "explication": "Marco Polo rentre à Venise vers 1295-1296. Or, dès 1154, le géographe al-Idrisi, au service du roi normand de Sicile Roger II, décrit une production de pâtes sèches en fils, l'itriyya (mot arabe), près de Palerme, destinée à l'exportation. Les historiens Silvano Serventi et Françoise Sabban attribuent la légende de Marco Polo à une revue professionnelle américaine du début du XXe siècle, le Macaroni Journal.",
+    "regards": [
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "Les pâtes sèches à base de blé dur sont produites en Sicile dès le XIIe siècle, probablement introduites par les Arabes. L'historien John Dickie rattache ces pâtes en fils à l'itriyya d'Afrique du Nord.",
+        "sources": [
+          {
+            "titre": "It was all a lie: the scandalous history of pasta",
+            "editeur": "SBS Food (Australie)",
+            "url": "https://www.sbs.com.au/food/article/it-was-all-a-lie-the-scandalous-history-of-pasta/k9btp88b8",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Dig deep into the evolution of good, old Italian pasta",
+            "editeur": "Khaleej Times",
+            "url": "https://www.khaleejtimes.com/lifestyle/food/dig-deep-into-the-evolution-of-good-old-italian-pasta",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Did Marco Polo Really Bring Pasta to Italy from China?",
+            "editeur": "Culinary Lore",
+            "url": "https://culinarylore.com/food-history:marco-polo-and-chinese-pasta/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "La légende serait née dans le Macaroni Journal, revue de l'industrie américaine des pâtes, qui racontait qu'un marin de Marco Polo avait découvert les pâtes en Chine. Ce récit est souvent daté de 1929.",
+        "sources": [
+          {
+            "titre": "Pasta: The Story of a Universal Food (Silvano Serventi et Françoise Sabban), critique",
+            "editeur": "Kirkus Reviews",
+            "url": "https://kirkusreviews.com/book-reviews/silvano-serventi/pasta/print",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Did Marco Polo Really Bring Pasta to Italy from China?",
+            "editeur": "Culinary Lore",
+            "url": "https://culinarylore.com/food-history:marco-polo-and-chinese-pasta/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Pasta: The Story of a Universal Food (Silvano Serventi et Françoise Sabban), critique",
+        "editeur": "Kirkus Reviews",
+        "url": "https://kirkusreviews.com/book-reviews/silvano-serventi/pasta/print",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-kimchi-xinqi",
+    "format": "devine-pays",
+    "categorie": "gastronomie",
+    "sousCategorie": "Cuisines du monde",
+    "difficulte": 3,
+    "consigne": "Quel pays a fixé, en 2021, ce nom chinois officiel pour désigner le kimchi ?",
+    "extrait": "« Xinqi » : « piquant » + « singulier »",
+    "original": "辛奇 (xīnqí)",
+    "choix": [
+      "Chine",
+      "Corée du Sud",
+      "Japon",
+      "Singapour"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le 22 juillet 2021, le ministère sud-coréen de la Culture, des Sports et du Tourisme modifie ses règles de traduction. En chinois, le kimchi doit désormais être appelé 辛奇 (xīnqí), et non plus 泡菜 (pàocài), mot qui désigne aussi les légumes fermentés du Sichuan. La règle s'impose aux administrations et organismes publics ; pour les entreprises privées, ce n'est qu'une recommandation. Le même nom avait été proposé dès 2013, sans s'imposer.",
+    "regards": [
+      {
+        "pays": "Corée du Sud",
+        "code": "KR",
+        "recit": "Le nouveau nom vise à distinguer le kimchi coréen du pao cai chinois, après la querelle de 2020 autour d'une norme ISO.",
+        "sources": [
+          {
+            "titre": "Xinqi: South Korea's new Chinese name for kimchi",
+            "editeur": "CNN",
+            "url": "https://amp.cnn.com/cnn/travel/article/xinqi-kimchi-new-chinese-name-cmd",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Just don't call it 'xinqi' (tribune)",
+            "editeur": "Korea JoongAng Daily",
+            "url": "https://www.koreajoongangdaily.com/2021/07/27/opinion/columns/kimchi/20210727191600304.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Paocai",
+            "editeur": "Wikipédia (en)",
+            "url": "https://www.Wikipedia.org/wiki/Paocai",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Xinqi: South Korea's new Chinese name for kimchi",
+        "editeur": "CNN",
+        "url": "https://amp.cnn.com/cnn/travel/article/xinqi-kimchi-new-chinese-name-cmd",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-nouilles-lajia",
+    "format": "devine-pays",
+    "categorie": "gastronomie",
+    "sousCategorie": "Cuisines du monde",
+    "difficulte": 2,
+    "consigne": "Dans quel pays a-t-on découvert ce plat, présenté en 2005 comme les plus anciennes nouilles connues ?",
+    "extrait": "Un bol de terre cuite retourné, scellé par les sédiments, contenant des nouilles longues et fines faites de millet, vieilles d'environ 4 000 ans.",
+    "choix": [
+      "Japon",
+      "Iran",
+      "Chine",
+      "Italie"
+    ],
+    "bonneReponse": 2,
+    "explication": "Ces nouilles viennent du site néolithique de Lajia, dans le nord-ouest de la Chine. L'équipe de Houyuan Lu les a décrites en 2005 dans la revue Nature et les attribue à deux espèces de millet. Jusque-là, la plus ancienne trace de nouilles en Chine était un texte de l'époque des Han orientaux. L'identification a ensuite été discutée : en 2014, l'équipe de Lu elle-même écrit que la façon dont ces nouilles ont été fabriquées reste controversée.",
+    "regards": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Pour l'équipe de Houyuan Lu, c'est « la plus ancienne preuve matérielle de nouilles jamais trouvée ».",
+        "sources": [
+          {
+            "titre": "Millet noodles in Late Neolithic China (Lu et al., Nature 437, 967-968, 2005)",
+            "editeur": "Nature",
+            "url": "https://www.nature.com/articles/437967a.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "4,000-Year-Old Noodles Found in China",
+            "editeur": "National Geographic",
+            "url": "https://www.nationalgeographic.com/history/article/4-000-year-old-noodles-found-in-china",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Neolithic Noodles Unearthed in China",
+            "editeur": "NPR",
+            "url": "https://www.npr.org/2005/10/13/4957805/neolithic-noodles-unearthed-in-china",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Millet noodles in Late Neolithic China (Lu et al., Nature 437, 967-968, 2005)",
+        "editeur": "Nature",
+        "url": "https://www.nature.com/articles/437967a.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Article de l'équipe de Houyuan Lu sur la fabrication des nouilles de millet (Chinese Science Bulletin, 2014)",
+        "editeur": "Springer",
+        "url": "https://link.springer.com/10.1007/s11434-014-0663-1",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-fritkot-patrimoine",
+    "format": "devine-pays",
+    "categorie": "gastronomie",
+    "sousCategorie": "Fruits et légumes",
+    "difficulte": 1,
+    "consigne": "Dans quel pays la culture de ces baraques à frites est-elle reconnue comme patrimoine culturel immatériel ?",
+    "extrait": "Le « fritkot »",
+    "original": "frietkot (néerlandais) / fritkot (français)",
+    "choix": [
+      "Belgique",
+      "Pays-Bas",
+      "France",
+      "Allemagne"
+    ],
+    "bonneReponse": 0,
+    "explication": "La culture du fritkot a été reconnue patrimoine culturel immatériel par la Communauté flamande en 2014, puis par la Fédération Wallonie-Bruxelles en 2016. La Communauté germanophone et la Région de Bruxelles-Capitale ont suivi au printemps 2017. Il ne s'agit pas d'une inscription à l'UNESCO : en 2022, selon La Libre Belgique, les entités fédérées ne semblaient plus pressées de porter le dossier jusque-là.",
+    "regards": [
+      {
+        "pays": "Belgique",
+        "code": "BE",
+        "recit": "Les inventaires flamand et bruxellois du patrimoine immatériel décrivent la « culture belge du fritkot ».",
+        "sources": [
+          {
+            "titre": "De Belgische frietkotcultuur",
+            "editeur": "Immaterieel Erfgoed (Flandre)",
+            "url": "https://immaterieelerfgoed.be/nl/erfgoederen/de-belgische-frietkotcultuur/pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Fritkot : fiche d'inventaire",
+            "editeur": "Patrimoine.brussels (Région de Bruxelles-Capitale)",
+            "url": "https://patrimoine.brussels/liens/pci/fritkot-fiche-inventaire",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La culture du fritkot sera-t-elle un jour reconnue par l'Unesco ? Pas si sûr",
+            "editeur": "BX1",
+            "url": "https://bx1.be/categories/news/la-culture-du-fritkot-sera-t-elle-un-jour-reconnue-par-lunesco-pas-si-sur/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "La culture du fritkot sera-t-elle un jour reconnue par l'Unesco ? Pas si sûr",
+        "editeur": "BX1",
+        "url": "https://bx1.be/categories/news/la-culture-du-fritkot-sera-t-elle-un-jour-reconnue-par-lunesco-pas-si-sur/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "La culture du fritkot reconnue au patrimoine immatériel de la Belgique",
+        "editeur": "La DH",
+        "url": "https://www.dhnet.be/conso/consommation/2017/07/20/la-culture-du-fritkot-reconnue-au-patrimoine-immateriel-de-la-belgique-DCF3QZ5CK5BTTAS3CDOGQOGJAM/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "La culture du fritkot belge bientôt classée à l'Unesco ? Pas si vite",
+        "editeur": "La Libre Belgique",
+        "url": "https://www.lalibre.be/lifestyle/food/2022/07/17/la-culture-du-fritkot-belge-bientot-classee-a-lunesco-pas-si-vite-HPOENFGEBREP3PVEKA6D57XF4E/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-origine-frites",
+    "format": "qui-dit-quoi",
+    "categorie": "gastronomie",
+    "sousCategorie": "Fruits et légumes",
+    "difficulte": 1,
+    "question": "Où sont nées les frites ?",
+    "regards": [
+      {
+        "pays": "Belgique",
+        "code": "BE",
+        "reponse": "À Namur, à la fin du XVIIe siècle",
+        "recit": "Selon un récit répandu en Belgique, les habitants de la région de Namur auraient frit des pommes de terre à la place des petits poissons de la Meuse, quand le fleuve gelait. Ce récit vient d'un manuscrit de 1781 attribué à Joseph Gérard et diffusé par son descendant, l'historien et journaliste Jo Gérard. Les sources datent la scène de 1680 ou de 1681.",
+        "sources": [
+          {
+            "titre": "Did you know that Belgians consider themselves as the inventors of French fries?",
+            "editeur": "Focus on Belgium (service public fédéral Chancellerie du Premier ministre)",
+            "url": "https://focusonbelgium.be/en/facts/did-you-know-belgians-consider-themselves-inventors-french-fries",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Fry me a river: the sizzling debate on the origin of Belgian fries",
+            "editeur": "The Brussels Times",
+            "url": "https://brusselstimes.com/1140924/fry-me-a-river-the-sizzling-debate-on-the-origin-of-belgian-fries",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "À Paris, au début du XIXe siècle",
+        "recit": "L'historien belge Pierre Leclercq soutient une origine parisienne : des pommes de terre frites en bâtonnets sont vendues à Paris au tout début du XIXe siècle par des marchands de beignets. Selon lui, la frite arrive en Belgique en 1844 avec Frédéric Krieger, un forain formé à Paris. Cette thèse est reprise par la presse française.",
+        "sources": [
+          {
+            "titre": "Fierté nationale : les frites sont-elles réellement belges ? La piste de l'origine française est à considérer sérieusement",
+            "editeur": "Paris Match Belgique",
+            "url": "https://www.parismatch.be/lifestyle/food/2025/03/04/fierte-nationale-les-frites-sont-elles-reellement-belges-la-piste-de-lorigine-francaise-est-a-considerer-serieusement-7EEOVK4TRRC4JDAB5FPNKU5XYQ/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La frite est bien française, et c'est un historien belge qui l'affirme",
+            "editeur": "Sortir à Paris",
+            "url": "https://www.sortiraparis.com/arts-culture/histoire-patrimoine/articles/323227-la-frite-est-bien-francaise-et-c-est-un-historien-belge-qui-l-affirme",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La frite est-elle vraiment un produit belge ?",
+            "editeur": "La Libre Belgique",
+            "url": "https://www.lalibre.be/lifestyle/food/2018/08/01/la-frite-est-elle-vraiment-un-produit-belge-XZYRSNQWGJCYDNDBKMVHGY7YY4/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "indetermine",
+      "texte": "Aucune source ne permet de dater l'invention. Pour Pierre Leclercq, la thèse namuroise n'est pas plausible : la pomme de terre n'aurait été introduite dans la région que vers 1735. Selon Paris Match Belgique, le manuscrit décrit d'ailleurs des rondelles frites dans l'huile, assez loin de la frite actuelle. La thèse parisienne s'appuie sur des ventes attestées au début du XIXe siècle, mais ne prouve pas que la frite y a été inventée. Le musée Alimentarium juge l'origine de la frite mystérieuse.",
+      "sources": [
+        {
+          "titre": "France, Belgium argue over french fry origins",
+          "editeur": "Fox News",
+          "url": "https://www.foxnews.com/food-drink/france-belgium-argue-over-french-fry-origins",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Fierté nationale : les frites sont-elles réellement belges ? La piste de l'origine française est à considérer sérieusement",
+          "editeur": "Paris Match Belgique",
+          "url": "https://www.parismatch.be/lifestyle/food/2025/03/04/fierte-nationale-les-frites-sont-elles-reellement-belges-la-piste-de-lorigine-francaise-est-a-considerer-serieusement-7EEOVK4TRRC4JDAB5FPNKU5XYQ/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "La frite cultive les paradoxes",
+          "editeur": "Alimentarium (Vevey)",
+          "url": "https://alimentarium.org/fr/magazine/societe/la-frite-cultive-les-paradoxes",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-origine-cafe",
+    "format": "qui-dit-quoi",
+    "categorie": "gastronomie",
+    "sousCategorie": "Vins et boissons",
+    "difficulte": 1,
+    "question": "Où est né le café ?",
+    "regards": [
+      {
+        "pays": "Éthiopie",
+        "code": "ET",
+        "reponse": "Dans les forêts du Kaffa",
+        "recit": "Le caféier arabica pousse encore à l'état sauvage dans les forêts d'altitude du sud-ouest de l'Éthiopie. La région du Kaffa est présentée comme le berceau de l'arabica sauvage ; l'UNESCO y a créé une réserve de biosphère en 2010. La légende du berger Kaldi, qui aurait remarqué l'effet des baies sur ses chèvres, n'a été mise par écrit que des siècles plus tard.",
+        "sources": [
+          {
+            "titre": "Why biodiversity matters to your daily cup of coffee",
+            "editeur": "Banque mondiale",
+            "url": "https://www.worldbank.org/en/news/feature/2020/06/04/why-biodiversity-matters-to-your-daily-cup-of-coffee",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Kafa Biosphere Reserve",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Kafa_Biosphere_Reserve",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Who Drank the First Cup of Coffee? Visit Ethiopia to Find Out",
+            "editeur": "National Geographic",
+            "url": "https://www.nationalgeographic.com/travel/article/take-a-trip-to-the-crucible-of-coffee-in-ethiopia-kaffa",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Yémen",
+        "code": "YE",
+        "reponse": "Chez les soufis du Yémen",
+        "recit": "Les plus anciens témoignages fiables de café bu en infusion viennent du Yémen, au XVe siècle : des confréries soufies le buvaient pour veiller pendant leurs dévotions nocturnes. Le Yémen a ensuite fait connaître le café au monde par le port de Moka.",
+        "sources": [
+          {
+            "titre": "History of coffee",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Story of Coffee in the Middle East",
+            "editeur": "Middle East Institute, National University of Singapore",
+            "url": "https://mei.nus.edu.sg/wp-content/uploads/2018/02/The-Story-of-Coffee-in-the-Middle-East2.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "How Yemen once introduced the world to mocha coffee",
+            "editeur": "Al Arabiya",
+            "url": "https://english.alarabiya.net/features/2017/08/02/How-Yemen-once-introduced-the-world-to-mocha-coffee-",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Les deux réponses ne portent pas sur la même chose. La plante est originaire d'Éthiopie, où elle pousse à l'état sauvage. La boisson est attestée d'abord au Yémen, au XVe siècle. Certaines sources évoquent une arrivée plus ancienne de la plante au Yémen, mais aucune preuve de sa consommation en boisson avant le XVe siècle n'est confirmée.",
+      "sources": [
+        {
+          "titre": "History of coffee",
+          "editeur": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/History_of_coffee",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Why biodiversity matters to your daily cup of coffee",
+          "editeur": "Banque mondiale",
+          "url": "https://www.worldbank.org/en/news/feature/2020/06/04/why-biodiversity-matters-to-your-daily-cup-of-coffee",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
   }
 ]

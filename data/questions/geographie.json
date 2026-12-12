@@ -159,5 +159,652 @@
         "verification": "extrait"
       }
     ]
+  },
+  {
+    "id": "qdq-nombre-continents",
+    "format": "qui-dit-quoi",
+    "categorie": "geographie",
+    "sousCategorie": "Relief, fleuves et mers",
+    "difficulte": 2,
+    "question": "Combien y a-t-il de continents, selon les ouvrages de référence de chaque pays ?",
+    "regards": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "7 continents",
+        "recit": "Les ressources éducatives de la National Geographic Society définissent le continent comme l'une des « sept grandes divisions des terres » : Asie, Afrique, Amérique du Nord, Amérique du Sud, Antarctique, Europe et Australie (ou Océanie).",
+        "sources": [
+          {
+            "titre": "Continent (6th grade)",
+            "editeur": "National Geographic Education",
+            "url": "https://education.nationalgeographic.org/resource/Continent/6th-grade",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Continent (4th grade)",
+            "editeur": "National Geographic Education",
+            "url": "https://education.nationalgeographic.org/resource/Continent/4th-grade",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "reponse": "6, dont l'Eurasie",
+        "recit": "L'encyclopédie russe Krougosvet compte six continents (materiki) : Eurasie, Afrique, Amérique du Nord, Amérique du Sud, Australie et Antarctique. L'Europe et l'Asie y forment un seul continent, mais restent deux « parties du monde » (tchasti sveta).",
+        "sources": [
+          {
+            "titre": "Материк",
+            "editeur": "Krougosvet (encyclopédie russe)",
+            "url": "https://www.krugosvet.ru/enc/Earth_sciences/geografiya/MATERIK.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Континент",
+            "editeur": "Société Znanie (Russie)",
+            "url": "https://znanierussia.ru/articles/%D0%9A%D0%BE%D0%BD%D1%82%D0%B8%D0%BD%D0%B5%D0%BD%D1%82",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Сколько материков на Земле?",
+            "editeur": "Mail.ru (V fokouse)",
+            "url": "https://vfokuse.mail.ru/news/66243063-skolko-materikov-na-zemle/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Cuba",
+        "code": "CU",
+        "reponse": "5, dont l'Eurasie et les Amériques",
+        "recit": "L'encyclopédie en ligne cubaine EcuRed écrit : « Actualmente existen cinco continentes: Las Américas, Eurasia, África, Oceanía y Antártida » (il existe aujourd'hui cinq continents).",
+        "sources": [
+          {
+            "titre": "Continentes",
+            "editeur": "EcuRed (Cuba)",
+            "url": "https://www.ecured.cu/Continentes",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "6, dont une seule Amérique",
+        "recit": "Les supports scolaires français de cycle 2 consultés (Kartable, Pass Education) listent six continents : Afrique, Amérique, Antarctique, Asie, Europe et Océanie. L'Amérique y forme un seul continent.",
+        "sources": [
+          {
+            "titre": "Les continents, les océans et les mers",
+            "editeur": "Kartable",
+            "url": "https://kartable.fr/ressources/questionner-le-monde/cours/les-continents-les-oceans-et-les-mers/53334",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Combien y a-t-il de continents ? – Cycle 2",
+            "editeur": "Pass Education",
+            "url": "https://www.pass-education.fr/combien-y-a-t-il-de-continents/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Le nombre de continents est une convention, pas une mesure. Le World Factbook de la CIA, cité par National Geographic, indique qu'on en compte de cinq à sept selon la convention. Les modèles divergent sur deux choix : réunir ou non l'Europe et l'Asie, réunir ou non les deux Amériques. Le Comité international olympique parle, lui, de « cinq continents » réunis par les anneaux, dessinés par Pierre de Coubertin en 1913.",
+      "sources": [
+        {
+          "titre": "¿Cuántos continentes existen en la Tierra?",
+          "editeur": "National Geographic en español",
+          "url": "https://www.nationalgeographicla.com/viajes/2024/08/cuantos-continentes-existen-en-la-tierra",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Olympic rings - Symbol of the Olympic Movement",
+          "editeur": "Comité international olympique",
+          "url": "https://olympics.com/ioc/olympic-rings",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "In 1913, Pierre de Coubertin designed one of the world's most famous symbols",
+          "editeur": "Comité international olympique",
+          "url": "https://olympics.com/ioc/news/in-1913-pierre-de-coubertin-designed-one-of-the-world-s-most-famous-symbols",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-mer-du-japon",
+    "format": "qui-dit-quoi",
+    "categorie": "geographie",
+    "sousCategorie": "Relief, fleuves et mers",
+    "difficulte": 2,
+    "question": "Comment chaque pays nomme-t-il la mer située entre le Japon et la péninsule coréenne ?",
+    "regards": [
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "reponse": "Mer du Japon",
+        "recit": "Pour le ministère japonais des Affaires étrangères, « mer du Japon » (日本海, Nihonkai) est « le seul nom établi internationalement ». Il invoque son adoption progressive sur les cartes de la fin du XVIIIe et du début du XIXe siècle, et la publication « Limites des océans et des mers » de l'Organisation hydrographique internationale (OHI), qui n'emploie que ce nom de 1929 à son édition de 1953.",
+        "sources": [
+          {
+            "titre": "Sea of Japan",
+            "editeur": "Ministère des Affaires étrangères du Japon",
+            "url": "https://www.mofa.go.jp/policy/maritime/japan/index.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Name - Sea of Japan (Japan Sea)",
+            "editeur": "Service hydrographique et océanographique du Japon",
+            "url": "https://www1.kaiho.mlit.go.jp/nihonkai/index_eng.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Corée du Sud",
+        "code": "KR",
+        "reponse": "Mer de l'Est",
+        "recit": "La Corée du Sud la nomme 동해 (Donghae), « mer de l'Est ». Devant le groupe d'experts des Nations unies pour les noms géographiques, elle demande l'emploi conjoint des deux noms (déclaration de 2023) et juge la notion de « seul nom établi internationalement » sans « fondement juridique ni académique » (déclaration de 2025).",
+        "sources": [
+          {
+            "titre": "Statement of the Republic of Korea, item 4(d), 3rd session",
+            "editeur": "Groupe d'experts des Nations unies pour les noms géographiques",
+            "url": "https://unstats.un.org/unsd/ungegn/sessions/3rd_session_2023/documents/item4d_Statement_RepublicOfKorea_final.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "ROK statement, 4th session",
+            "editeur": "Groupe d'experts des Nations unies pour les noms géographiques",
+            "url": "https://mdgs.un.org/unsd/ungegn/sessions/4th_session_2025/documents/ROK_statement_250430_final.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Corée du Nord",
+        "code": "KP",
+        "reponse": "Mer de l'Est de Corée",
+        "recit": "La Corée du Nord emploie 조선동해 (Chosŏn Tonghae), « mer de l'Est de Corée ». En 2012, elle a soumis à la conférence des Nations unies sur la normalisation des noms géographiques un document plaidant pour ce nom.",
+        "sources": [
+          {
+            "titre": "The Standardization of the East Sea of Korea (E/CONF.101/CRP.11)",
+            "editeur": "Nations unies, 10e conférence sur la normalisation des noms géographiques",
+            "url": "https://unstats.un.org/unsd/geoinfo/UNGEGN/docs/10th-uncsgn-docs/crp/E_Conf.101_CRP11_The%20Standardization%20of%20the%20East%20Sea%20of%20Korea.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "KCNA Commentary Slams Japan for Its Bid to Grab Other's Territory (média d'État nord-coréen)",
+            "editeur": "KCNA, reproduit par GlobalSecurity.org",
+            "url": "https://www.globalsecurity.org/wmd/library/news/japan/2011/japan-110509-kcna01.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "debattu",
+      "texte": "Japon et Corées lisent différemment l'histoire des cartes anciennes : Tokyo y voit l'établissement du nom « mer du Japon », Séoul et Pyongyang contestent cette lecture. En novembre 2020, l'OHI a convenu d'une nouvelle norme numérique, S-130, qui désigne les mers par des numéros. Les deux pays en tirent des conclusions opposées : pour le Japon, le nom reste dans la publication imprimée S-23 ; pour la Corée du Sud, S-23 n'est plus une norme en vigueur.",
+      "sources": [
+        {
+          "titre": "IHO to decide on new way of naming seas amid East Sea naming row",
+          "editeur": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/foreignaffairs/20201115/iho-to-decide-on-new-way-of-naming-seas-amid-east-sea-naming-row",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "South Korea's fight against the 'Sea of Japan' pays off",
+          "editeur": "The Diplomat",
+          "url": "https://thediplomat.com/2020/11/south-koreas-fight-against-the-sea-of-japan-pays-off",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Sea of Japan",
+          "editeur": "Ministère des Affaires étrangères du Japon",
+          "url": "https://www.mofa.go.jp/policy/maritime/japan/index.html",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-mer-de-chine-meridionale",
+    "format": "qui-dit-quoi",
+    "categorie": "geographie",
+    "sousCategorie": "Relief, fleuves et mers",
+    "difficulte": 2,
+    "question": "Comment les pays riverains appellent-ils la « mer de Chine méridionale », ou leur partie de cette mer ?",
+    "regards": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "reponse": "Mer du Sud",
+        "recit": "En chinois, cette mer s'appelle 南海 (Nánhǎi), « mer du Sud ». C'est le nom des annonces officielles, comme celle du ministère des Ressources naturelles et du ministère des Affaires civiles qui publie en 2020 des noms normalisés d'îles, de récifs et de reliefs sous-marins.",
+        "sources": [
+          {
+            "titre": "自然资源部 民政部关于公布我国南海部分岛礁和海底地理实体标准名称的公告",
+            "editeur": "Gouvernement chinois (gov.cn)",
+            "url": "https://www.gov.cn/zhengce/zhengceku/2020-04/19/content_5504212.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "首次公开!我国南海部分岛礁标准名称公布",
+            "editeur": "China Daily (chinois)",
+            "url": "https://cn.chinadaily.com.cn/a/202411/10/WS67305f1fa310b59111da29a2.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Vietnam",
+        "code": "VN",
+        "reponse": "Mer de l'Est",
+        "recit": "Au Vietnam, cette mer s'appelle Biển Đông, « mer de l'Est ». Le ministère des Affaires étrangères écrit « East Sea » dans ses communiqués en anglais.",
+        "sources": [
+          {
+            "titre": "Remarks by MOFA Spokesperson Le Thi Thu Hang on recent developments on the East Sea",
+            "editeur": "Ministère des Affaires étrangères du Vietnam",
+            "url": "https://www.mofa.gov.vn/en/tt_baochi/tcbc/ns190716174930",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Viet Nam respects freedom of navigation, overflight in East Sea",
+            "editeur": "Portail du gouvernement vietnamien",
+            "url": "https://en.baochinhphu.vn/viet-nam-respects-freedom-of-navigation-overflight-in-east-sea-111260605094428277.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Philippines",
+        "code": "PH",
+        "reponse": "Mer des Philippines occidentale",
+        "recit": "Par l'ordre administratif n° 29 du 5 septembre 2012, le président Benigno Aquino III nomme « West Philippine Sea » la mer de Luçon et les eaux autour du groupe d'îles Kalayaan et du récif de Scarborough. Les administrations doivent employer ce nom, qui ne couvre qu'une partie de la mer.",
+        "sources": [
+          {
+            "titre": "Administrative Order No. 29: Naming the West Philippine Sea of the Republic of the Philippines",
+            "editeur": "FAOLEX (texte officiel philippin)",
+            "url": "https://faolex.fao.org/docs/pdf/phi152482.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Aquino signs order on West Philippine Sea",
+            "editeur": "The Philippine Star",
+            "url": "https://philstar.com/headlines/2012/09/12/848211/aquino-signs-order-west-philippine-sea",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Aucun de ces noms n'est faux : chacun nomme la mer, ou la partie qui le borde, depuis le point de vue d'un pays riverain. « Mer de Chine méridionale » (South China Sea) est le nom dominant dans les usages internationaux. Ces noms accompagnent des revendications maritimes concurrentes. En 2017, l'Indonésie a ainsi nommé « mer de Natuna du Nord » une partie de sa zone économique exclusive.",
+      "sources": [
+        {
+          "titre": "West Philippine Sea Primer",
+          "editeur": "Université des Philippines",
+          "url": "https://ac.upd.edu.ph/acmedia/images/books-monographs/FINAL_West%20Phil%20Sea%20Primer_UP_15_July_2013.pdf",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Indonesia's new North Natuna Sea: what's in a name?",
+          "editeur": "Lowy Institute",
+          "url": "https://www.lowyinstitute.org/the-interpreter/indonesia-s-new-north-natuna-sea-what-s-name",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dp-mer-de-natuna-du-nord",
+    "format": "devine-pays",
+    "categorie": "geographie",
+    "sousCategorie": "Relief, fleuves et mers",
+    "difficulte": 3,
+    "consigne": "Quel pays a donné ce nom, en 2017, à une partie de la mer de Chine méridionale ?",
+    "extrait": "« Mer de Natuna du Nord »",
+    "original": "Laut Natuna Utara",
+    "choix": [
+      "Malaisie",
+      "Indonésie",
+      "Philippines",
+      "Vietnam"
+    ],
+    "bonneReponse": 1,
+    "explication": "En juillet 2017, l'Indonésie présente une nouvelle carte nationale : la partie nord de sa zone économique exclusive, au large des îles Natuna, y prend ce nom. Selon un responsable du ministère de coordination des Affaires maritimes, le nom reprend celui de blocs d'exploration pétrolière et gazière (North Natuna, South Natuna).",
+    "regards": [
+      {
+        "pays": "Indonésie",
+        "code": "ID",
+        "recit": "La ministre des Affaires maritimes Susi Pudjiastuti a déclaré que la mer de Natuna du Nord relevait du territoire indonésien, et non de la mer de Chine méridionale. L'Indonésie affirme ne pas être partie aux différends territoriaux de cette mer.",
+        "sources": [
+          {
+            "titre": "Indonesia Gives New Name to Sea Region North of Natuna Islands",
+            "editeur": "BenarNews",
+            "url": "https://www.benarnews.org/english/news/indonesian/North-Natuna-Sea-07142017160831.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Indonesia shrugs off China's protest over North Natuna Sea's name",
+            "editeur": "The Jakarta Post",
+            "url": "https://www.thejakartapost.com/news/2017/07/18/indonesia-shrugs-off-chinas-protest-over-north-natuna-seas-name.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Editorial: What's in a name",
+            "editeur": "The Jakarta Post",
+            "url": "https://www.thejakartapost.com/academia/2017/07/18/editorial-whats-in-a-name",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Le porte-parole du ministère chinois des Affaires étrangères a jugé ce changement de nom « totalement dénué de sens ». En septembre 2017, Pékin a demandé à Jakarta d'y renoncer, en invoquant des revendications maritimes qui se chevauchent dans le sud-ouest de la mer.",
+        "sources": [
+          {
+            "titre": "China says Indonesia's so-called change of name makes no sense",
+            "editeur": "Business Standard / ANI",
+            "url": "https://business-standard.com/amp/article/news-ani/south-china-sea-china-says-indonesia-s-so-called-change-of-name-makes-no-sense-117071600116_1.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "China demands Indonesia drop new name for Natuna waters",
+            "editeur": "The Jakarta Post",
+            "url": "https://www.thejakartapost.com/news/2017/09/03/china-demands-indonesia-drop-new-name-for-natuna-waters.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Indonesia renames its portion of the S. China Sea",
+        "editeur": "The Maritime Executive",
+        "url": "https://www.maritime-executive.com/article/indonesia-renames-its-portion-of-the-s-china-sea",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-golfe-persique",
+    "format": "devine-pays",
+    "categorie": "geographie",
+    "sousCategorie": "Relief, fleuves et mers",
+    "difficulte": 1,
+    "consigne": "Quel pays célèbre chaque année cette journée nationale ?",
+    "extrait": "« Journée nationale du golfe Persique », le 10 ordibehesht (29 ou 30 avril)",
+    "original": "روز ملی خلیج فارس (Ruz-e melli-ye Khalij-e Fars)",
+    "choix": [
+      "Arabie saoudite",
+      "Irak",
+      "Iran",
+      "Émirats arabes unis"
+    ],
+    "bonneReponse": 2,
+    "explication": "L'Iran a instauré cette journée en 2005 (date relevée seulement sur Wikipédia). La date rappelle la campagne perse de 1622 qui chassa les Portugais du golfe. L'Iran n'emploie que le nom « golfe Persique » (Khalij-e Fars), alors que les États arabes riverains disent « golfe Arabique » (al-Khalīj al-ʿArabī) ou « le Golfe ».",
+    "regards": [
+      {
+        "pays": "Iran",
+        "code": "IR",
+        "recit": "Les institutions et les ambassades iraniennes célèbrent chaque 30 avril la Journée nationale du golfe Persique et n'emploient que ce nom.",
+        "sources": [
+          {
+            "titre": "Persian Gulf National Day",
+            "editeur": "ncc.gov.ir (Iran)",
+            "url": "https://en.ncc.gov.ir/NCC%20NEWS/Persian-Gulf-National-Day",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Persian Gulf National Day (article de l'ambassade d'Iran au Sri Lanka)",
+            "editeur": "Ministère des Affaires étrangères d'Iran",
+            "url": "https://srilanka.mfa.gov.ir/en/NewsView/787093",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Monde arabe",
+        "recit": "Tous les États du Conseil de coopération du Golfe (Arabie saoudite, Bahreïn, Émirats arabes unis, Koweït, Oman, Qatar) emploient « golfe Arabique ». Ce nom s'est diffusé avec le nationalisme arabe de Nasser, à partir des années 1950-1960 ; les sources divergent sur son origine exacte.",
+        "sources": [
+          {
+            "titre": "Persian or Arabian Gulf? A brief history",
+            "editeur": "Middle East Eye",
+            "url": "https://www.middleeasteye.net/explainers/persian-or-arabian-gulf-brief-history",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Bahr Fars or al-Khalij al-Arabi? Trump wades into a contentious naming dispute over Persian Gulf",
+            "editeur": "Down To Earth",
+            "url": "https://www.downtoearth.org.in/environment/bahr-fars-or-al-khalij-al-arabi-trump-wades-into-a-contentious-naming-dispute-over-persian-gulf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Persian Gulf National Day",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.Wikipedia.com/wiki/Persian_Gulf_National_Day",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Unchanging Waters: Persian Gulf Name Dispute in International Law",
+        "editeur": "EJIL: Talk!",
+        "url": "https://www.ejiltalk.org/unchanging-waters-persian-gulf-name-dispute-in-international-law/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-malvinas-nom",
+    "format": "qcm",
+    "categorie": "geographie",
+    "sousCategorie": "Pays et capitales",
+    "difficulte": 2,
+    "question": "D'où vient « Malvinas », le nom espagnol des îles Malouines ?",
+    "choix": [
+      "De « malva », la mauve, une fleur des îles",
+      "De « malos vientos », les mauvais vents de l'archipel",
+      "Du port de Saint-Malo, d'où venaient les premiers colons",
+      "Du nom d'un vice-roi espagnol de Buenos Aires"
+    ],
+    "bonneReponse": 2,
+    "explication": "En 1764, Louis-Antoine de Bougainville fonde Port-Louis sur l'île orientale, au nom du roi de France, avec des colons venus de Saint-Malo. L'archipel devient les « îles Malouines », du nom des habitants de Saint-Malo ; l'espagnol en a tiré « Malvinas ». Les sources divergent sur les dates exactes du débarquement et de la prise de possession (janvier, février ou avril 1764).",
+    "ailleurs": [
+      {
+        "pays": "Argentine",
+        "code": "AR",
+        "recit": "Le nom officiel en Argentine est « Islas Malvinas ». En 1964, devant les Nations unies, le diplomate argentin José María Ruda rappelait que Bougainville avait fondé Puerto Luis en 1764 au nom du roi de France.",
+        "sources": [
+          {
+            "titre": "Alegato Ruda (1964)",
+            "editeur": "Ministère des Affaires étrangères d'Argentine",
+            "url": "https://www.cancilleria.gob.ar/userfiles/ut/1964_-_alegato_ruda_0.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Malvinas 200 : introducción",
+            "editeur": "Archivo General de la Nación, Argentine",
+            "url": "https://www.argentina.gob.ar/interior/archivo-general/malvinas-200/introduccion",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le nom anglais, « Falkland Islands », remonte au capitaine John Strong : en 1690, à bord du Welfare, il donne au détroit entre les deux îles principales le nom du vicomte Falkland, commanditaire du voyage. Le nom s'est ensuite étendu à l'archipel, territoire britannique d'outre-mer.",
+        "sources": [
+          {
+            "titre": "Our history",
+            "editeur": "Gouvernement des îles Falkland",
+            "url": "https://www.falklands.gov.fk/ourhistory",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "List of Falkland Islands placenames",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/List_of_Falkland_Islands_placenames",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-macedoine-nom",
+    "format": "vrai-faux-selon",
+    "categorie": "geographie",
+    "sousCategorie": "Pays et capitales",
+    "difficulte": 2,
+    "affirmation": "Avant 2019, la Macédoine du Nord s'appelait « république de Macédoine » partout dans le monde.",
+    "enFrance": "L'administration française employait un autre nom : en 2017, la Direction générale du Trésor parlait encore de « l'Ancienne République yougoslave de Macédoine (ARYM) ».",
+    "verdict": "nuance",
+    "explication": "« République de Macédoine » était bien le nom constitutionnel du pays, indépendant en 1991. Mais la Grèce s'y opposait. À l'ONU, il était désigné provisoirement comme « l'ex-République yougoslave de Macédoine », selon les résolutions 817 et 845 du Conseil de sécurité (1993). D'autres États, dont les États-Unis, avaient reconnu le nom constitutionnel. L'accord de Prespa, signé le 17 juin 2018 et entré en vigueur le 12 février 2019, a fixé le nom de « république de Macédoine du Nord ».",
+    "regards": [
+      {
+        "pays": "Grèce",
+        "code": "GR",
+        "recit": "Pour le ministère grec des Affaires étrangères, le nom composé « Macédoine du Nord », avec son qualificatif géographique, distingue le pays de la région grecque de Macédoine. Il s'applique « pour tous les usages et à toutes fins » (erga omnes).",
+        "sources": [
+          {
+            "titre": "The Issue of the Name of North Macedonia",
+            "editeur": "Ministère des Affaires étrangères de Grèce",
+            "url": "https://www.mfa.gr/en/foreign-policy/foreign-policy-issues/the-issue-of-the-name-of-north-macedonia/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Appellation de la Macédoine du Nord",
+            "editeur": "Ministère des Affaires étrangères de Grèce",
+            "url": "https://www.mfa.gr/fr/politique-etrangere/questions-specifiques-de-politique-etrangere/appellation-de-la-macedoine-du-nord/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Macédoine du Nord",
+        "code": "MK",
+        "recit": "L'accord de Prespa, qui règle les différends décrits dans les résolutions 817 et 845, a été enregistré auprès de l'ONU par la Macédoine du Nord le 14 février 2019.",
+        "sources": [
+          {
+            "titre": "Accord final de Prespa (I-55707)",
+            "editeur": "Nations unies, Recueil des traités",
+            "url": "https://treaties.un.org/doc/Publication/UNTS/No%20Volume/55707/Part/I-55707-0800000280544ac1.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Le 4 novembre 2004, le département d'État annonce que les États-Unis reconnaissent le pays sous le nom de « république de Macédoine », et non plus sous l'appellation provisoire de l'ONU. La Grèce proteste.",
+        "sources": [
+          {
+            "titre": "Macedonia",
+            "editeur": "Office of the Historian, département d'État",
+            "url": "https://history.state.gov/countries/macedonia",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "US angers Greece by recognising state's right to call itself Macedonia",
+            "editeur": "The Irish Times",
+            "url": "https://www.irishtimes.com/news/us-angers-greece-by-recognising-state-s-right-to-call-itself-macedonia-1.1165063",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Les documents de l'administration française employaient l'appellation de l'ONU, abrégée en « ARYM ». Le ministère de l'Europe et des Affaires étrangères parle aujourd'hui de « République de Macédoine du Nord ».",
+        "sources": [
+          {
+            "titre": "Présentation Macédoine",
+            "editeur": "Direction générale du Trésor",
+            "url": "https://www.tresor.economie.gouv.fr/Articles/2017/11/27/presentation-macedoine",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "France and the Republic of North Macedonia",
+            "editeur": "Ministère de l'Europe et des Affaires étrangères",
+            "url": "https://www.diplomatie.gouv.fr/en/information-by-country/republic-of-north-macedonia/france-and-the-republic-of-north-macedonia",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "L'ONU salue l'entrée en vigueur de l'accord sur le nom de République de Macédoine du Nord",
+        "editeur": "UNRIC (ONU)",
+        "url": "https://unric.org/fr/lonu-salue-lentree-en-vigueur-de-laccord-sur-le-nom-de-republique-de-macedoine-du-nord/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Statement attributable to the Spokesman for the Secretary-General on the Prespa Agreement",
+        "editeur": "Nations unies",
+        "url": "https://www.un.org/sg/en/content/sg/statement/2019-02-13/statement-attributable-the-spokesman-for-the-secretary-general-prespa-agreement",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
   }
 ]

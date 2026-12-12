@@ -60,5 +60,1010 @@
         ]
       }
     ]
+  },
+  {
+    "id": "vf-basket-naismith",
+    "format": "vrai-faux-selon",
+    "categorie": "sport",
+    "sousCategorie": "Basket / NBA",
+    "difficulte": 1,
+    "affirmation": "Le basket-ball est une invention américaine.",
+    "enFrance": "Le basket est souvent présenté comme un sport né aux États-Unis, comme le baseball ou le football américain.",
+    "verdict": "nuance",
+    "explication": "Le jeu est bien né aux États-Unis : il a été créé en 1891 à l'école de formation de la YMCA de Springfield (Massachusetts), où le premier match est généralement daté du 21 décembre 1891. Mais son inventeur, James Naismith, est un Canadien, né en 1861 près d'Almonte (Ontario). Le Canada le compte parmi ses « personnes d'importance historique nationale ».",
+    "regards": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Springfield se présente comme le « berceau du basket ». Le Springfield College, héritier de l'école de la YMCA, raconte que Naismith y inventa le jeu à l'hiver 1891-1892. Le Naismith Memorial Basketball Hall of Fame, ouvert à Springfield en 1968, porte son nom.",
+        "sources": [
+          {
+            "titre": "Where Basketball Was Invented: The Birthplace of Basketball",
+            "editeur": "Springfield College",
+            "url": "https://www.springfieldcollege.edu/where-basketball-was-invented-the-birthplace-of-basketball",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Basketball Was Born at the YMCA",
+            "editeur": "YMCA of the USA",
+            "url": "https://www.ymca.org/node/24700",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "December 21, 1891",
+            "editeur": "Mass Moments (Mass Humanities)",
+            "url": "https://www.massmoments.org/moment-details.html?mid=365",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Canada",
+        "code": "CA",
+        "recit": "Parcs Canada a désigné Naismith « personne d'importance historique nationale », au titre de la Loi sur les lieux et monuments historiques. L'Encyclopédie canadienne rappelle qu'il est né près d'Almonte et qu'il inventa le jeu comme instructeur à Springfield. Bibliothèque et Archives Canada souligne que plusieurs participants au premier match étaient aussi des étudiants canadiens.",
+        "sources": [
+          {
+            "titre": "Naismith, James, personne d'importance historique nationale",
+            "editeur": "Parcs Canada",
+            "url": "https://pc.gc.ca/apps/dfhd/page_nhs_eng.aspx?id=1173",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "James Naismith",
+            "editeur": "L'Encyclopédie canadienne",
+            "url": "https://thecanadianencyclopedia.ca/fr/article/james-naismith",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "125 years ago today: the invention of basketball and the Canadian participants in the first ever basketball game",
+            "editeur": "Bibliothèque et Archives Canada (blogue)",
+            "url": "https://thediscoverblog.com/2016/12/21/125-years-ago-today-the-invention-of-basketball-and-the-canadian-participants-in-the-first-ever-basketball-game/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "James Naismith (FIBA Hall of Fame)",
+        "editeur": "FIBA",
+        "url": "https://about.fiba.basketball/en/fiba-hall-of-fame/hall-of-famers/james-naismith",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "James Naismith",
+        "editeur": "Lemelson-MIT",
+        "url": "https://lemelson.mit.edu/resources/james-naismith",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-rugby-webb-ellis",
+    "format": "vrai-faux-selon",
+    "categorie": "sport",
+    "sousCategorie": "Rugby",
+    "difficulte": 2,
+    "affirmation": "Le rugby est né en 1823, quand l'élève William Webb Ellis a pris le ballon à la main pendant un match de football.",
+    "enFrance": "On raconte souvent que le rugby est né du geste d'un écolier anglais, William Webb Ellis, à la Rugby School.",
+    "verdict": "nuance",
+    "explication": "Le récit n'est appuyé sur aucune preuve directe. Il apparaît en 1876, plus de cinquante ans après les faits supposés, dans une lettre de Matthew Bloxam au journal de l'école, The Meteor. Il le tenait d'une source anonyme et donnait d'abord l'année 1824, puis 1823 dans une seconde lettre (1880). En 1895, une enquête de l'Old Rugbeian Society ne trouve aucun témoignage de première main, mais retient l'histoire. Un conservateur du musée de World Rugby note que l'histoire a fini par être appelée le « mythe Webb Ellis ».",
+    "regards": [
+      {
+        "pays": "Angleterre",
+        "code": "GB",
+        "recit": "Une plaque de la Rugby School célèbre l'« exploit » de Webb Ellis qui, « avec un beau mépris des règles du football de son temps », prit le ballon dans ses bras et courut avec. Le World Rugby Museum, à Twickenham, a consacré en 2023 une exposition, « Enigma », à cette histoire. Elle se demande si le récit n'est qu'un mythe forgé après le schisme du rugby de 1895.",
+        "sources": [
+          {
+            "titre": "William Webb Ellis: what we know",
+            "editeur": "World Rugby Museum",
+            "url": "https://worldrugbymuseum.com/from-the-vaults/uncategorized/william-webb-ellis-what-we-know",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "New special exhibition at the World Rugby Museum: Enigma, the William Webb Ellis story",
+            "editeur": "World Rugby Museum",
+            "url": "https://worldrugbymuseum.com/news/exhibitions/new-special-exhibition-at-the-world-rugby-museum-enigma-the-william-webb-ellis-story",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Did William Webb Ellis really invent rugby?",
+            "editeur": "All About History",
+            "url": "https://www.historyanswers.co.uk/news/did-william-webb-ellis-really-invent-rugby/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Webb Ellis est mort en 1872 à Menton, où il est enterré au cimetière du Vieux-Château. Sa tombe, retrouvée en 1958 par Ross McWhirter, est entretenue par la Fédération française de rugby selon la presse locale anglaise. Le comité d'organisation de la Coupe du monde France 2023 y a rendu hommage.",
+        "sources": [
+          {
+            "titre": "France 2023 pays tribute to William Webb Ellis in Menton",
+            "editeur": "Rugby World Cup",
+            "url": "https://rugbyworldcup.com/2023/news/589149/france-2023-pays-tribute-to-william-webb-ellis-in-menton",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "From Rugby to the French Riviera: in search of William Webb Ellis",
+            "editeur": "Rugby Advertiser",
+            "url": "https://rugbyadvertiser.co.uk/heritage-and-retro/heritage/from-rugby-to-the-french-riviera-in-search-of-william-webb-ellis-4092960",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Rugby pioneer Webb-Ellis embraced by French resting place",
+            "editeur": "eNCA / AFP",
+            "url": "https://www.enca.com/sport/rugby-pioneer-webb-ellis-embraced-french-resting-place",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-ski-norvege",
+    "format": "vrai-faux-selon",
+    "categorie": "sport",
+    "sousCategorie": "Sports d'hiver",
+    "difficulte": 2,
+    "affirmation": "Le ski est né en Norvège.",
+    "enFrance": "La Norvège est souvent présentée comme le berceau du ski.",
+    "verdict": "nuance",
+    "explication": "La Norvège a beaucoup compté dans la naissance du ski sportif moderne, notamment avec Sondre Norheim, au XIXe siècle, dans le Telemark. Mais le ski comme moyen de déplacement est bien plus ancien et attesté ailleurs. En Suède, le ski de Kalvträsk, trouvé en 1924, est daté d'environ 5 200 ans. La Chine revendique l'Altaï comme « lieu d'origine du ski », sur la foi de peintures rupestres dont l'âge varie selon les sources.",
+    "regards": [
+      {
+        "pays": "Norvège",
+        "code": "NO",
+        "recit": "Le village de Morgedal, dans le Telemark, se présente comme le « berceau du ski » et abrite un musée du ski. L'encyclopédie norvégienne Store norske leksikon consacre un article à Sondre Norheim, né à Morgedal, considéré comme le père du ski de Telemark.",
+        "sources": [
+          {
+            "titre": "Sondre Norheim",
+            "editeur": "Store norske leksikon",
+            "url": "https://snl.no/Sondre_Norheim",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Norwegian Ski Museum Morgedal",
+            "editeur": "Visit Norway",
+            "url": "https://www.visitnorway.com/listings/norwegian-ski-museum-morgedal/27269/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Suède",
+        "code": "SE",
+        "recit": "Le ski de Kalvträsk, découvert à l'automne 1924 dans une tourbière près de Skellefteå, est daté au carbone 14 d'environ 5 200 ans. Les estimations ont varié au fil du temps. La région le présente comme l'un des plus vieux skis du monde.",
+        "sources": [
+          {
+            "titre": "The Kalvträsk ski",
+            "editeur": "Visit Skellefteå",
+            "url": "https://www.visitskelleftea.se/en/295767/The-Kalvtrask-ski",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Ski in Swedish Lapland",
+            "editeur": "Swedish Lapland",
+            "url": "https://swedishlapland.com/stories/ski-in-swedish-lapland",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "En janvier 2015, une « Déclaration d'Altaï », signée selon la presse d'État chinoise par des experts de 18 pays, désigne la région d'Altaï (Xinjiang) comme la plus ancienne région de ski au monde. Elle s'appuie sur des peintures rupestres que les sources chinoises datent de 10 000 à 12 000 ans. Un musée de l'origine du ski y a ouvert en 2025.",
+        "sources": [
+          {
+            "titre": "Article sur la Déclaration d'Altaï (février 2022)",
+            "editeur": "Global Times",
+            "url": "https://globaltimes.cn/page/202202/1250328.shtml",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "From Hunting Grounds To Olympic Slopes",
+            "editeur": "Beijing Review",
+            "url": "https://www.pressreader.com/china/beijing-review/20220217/281981791012516",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article sur l'ouverture du musée de l'origine du ski humain à Altay (janvier 2025)",
+            "editeur": "Global Times",
+            "url": "https://globaltimes.cn/page/202501/1327049.shtml",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-flamme-morgedal",
+    "format": "qcm",
+    "categorie": "sport",
+    "sousCategorie": "Sports d'hiver",
+    "difficulte": 3,
+    "question": "Où a été allumée la flamme des Jeux olympiques d'hiver d'Oslo, en 1952 ?",
+    "choix": [
+      "Sur le site antique d'Olympie, en Grèce",
+      "Au sommet du tremplin de Holmenkollen, à Oslo",
+      "Dans le foyer d'une ferme de Morgedal, en Norvège",
+      "À Chamonix, site des premiers Jeux d'hiver"
+    ],
+    "bonneReponse": 2,
+    "explication": "La flamme a été allumée à Øvrebø, la ferme natale du skieur Sondre Norheim, à Morgedal (Telemark). La Norvège honorait ainsi ce qu'elle présente comme le « berceau du ski ». Le même rituel a été repris pour Squaw Valley en 1960 et pour Lillehammer en 1994. Le CIO qualifie la flamme de 1952 de « symbolique », puisqu'elle n'a pas été allumée à Olympie.",
+    "ailleurs": [
+      {
+        "pays": "Norvège",
+        "code": "NO",
+        "recit": "Morgedal est surnommé le « berceau du ski ». Selon le site consacré à Sondre Norheim, le feu de Morgedal a servi à allumer la flamme officielle lors des cérémonies d'ouverture d'Oslo (1952) et de Squaw Valley (1960).",
+        "sources": [
+          {
+            "titre": "The Olympic Fire from Morgedal",
+            "editeur": "sondrenorheim.com",
+            "url": "https://www.sondrenorheim.com/the-olympic-fire.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Lillehammer Youth Olympics Flame Visits \"Cradle of Skiing\"",
+            "editeur": "Around the Rings",
+            "url": "https://www.infobae.com/aroundtherings/articles/2021/07/12/lillehammer-youth-olympics-flame-visits-cradle-of-skiing",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Morgedal (source secondaire)",
+            "editeur": "Wikipédia",
+            "url": "https://en.wikipedia.org/wiki/Morgedal",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "CIO (instance internationale)",
+        "recit": "Le site du CIO décrit le relais de 1952 comme celui d'une flamme « symbolique » et non « olympique », car elle n'avait pas été allumée à Olympie.",
+        "sources": [
+          {
+            "titre": "Oslo 1952 torch relay (page archivée)",
+            "editeur": "Comité international olympique",
+            "url": "https://webarchive.archive.unhcr.org/20160919083925mp_/https://www.olympic.org/oslo-1952-torch-relay",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-tennis-tenez",
+    "format": "qcm",
+    "categorie": "sport",
+    "sousCategorie": "Tennis",
+    "difficulte": 2,
+    "question": "D'où viendrait le mot « tennis », selon l'explication la plus répandue ?",
+    "choix": [
+      "Du mot anglais « ten » (dix), pour le décompte des points",
+      "Du latin « tenuis » (léger), pour la balle",
+      "De « tenez ! », lancé par le serveur au jeu de paume",
+      "Du nom d'un fabricant londonien de raquettes"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le mot viendrait de l'impératif français « tenez » (anglo-normand « tenetz »), que le serveur aurait lancé à son adversaire au jeu de paume. Cette explication est proposée depuis le début du XVIIe siècle, mais elle reste discutée. Aucune trace de ce cri n'a été trouvée en français, et des étymologistes ont jugé l'origine du mot inconnue. La plus ancienne mention connue est italienne : « tenes », vers 1325.",
+    "ailleurs": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le jeu de paume, pratiqué dès le Moyen Âge, est présenté comme l'ancêtre du tennis. En France, il garde son nom d'origine.",
+        "sources": [
+          {
+            "titre": "Jeu des moines, jeu des rois",
+            "editeur": "Hérodote",
+            "url": "https://www.herodote.net/Jeu_des_moines_jeu_des_rois-synthese-2037.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "History of tennis",
+            "editeur": "Fédération internationale de tennis (ITF)",
+            "url": "https://www.itftennis.com/en/news-and-media/articles/history-of-tennis/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "tennis (étymologie)",
+            "editeur": "Etymonline",
+            "url": "https://www.etymonline.com/fr/word/tennis",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "Dans sa Cronica, le Florentin Donato Velluti (mort en 1370) raconte qu'en 1325, des chevaliers français alliés de Florence y jouaient à la balle, et qu'on commença alors à jouer à « tenes ». C'est la plus ancienne mention connue du mot.",
+        "sources": [
+          {
+            "titre": "Aux origines du tennis : le jeu de raquette dans les œuvres du XVIe siècle",
+            "editeur": "Finestre sull'Arte",
+            "url": "https://www.finestresullarte.info/fr/oeuvres-et-artistes/aux-origines-du-tennis-le-jeu-de-raquette-dans-les-oeuvres-du-xvie-siecle",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "History and origin of the word 'tennis'",
+            "editeur": "Word Histories",
+            "url": "https://wordhistories.net/2016/07/17/tennis/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni et États-Unis",
+        "recit": "Selon la Fédération internationale de tennis, l'ancien jeu y a été rebaptisé : « real tennis » au Royaume-Uni, « court tennis » aux États-Unis, pour le distinguer du tennis sur gazon.",
+        "sources": [
+          {
+            "titre": "History of tennis",
+            "editeur": "Fédération internationale de tennis (ITF)",
+            "url": "https://www.itftennis.com/en/news-and-media/articles/history-of-tennis/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Tennis (étymologie)",
+        "editeur": "Oxford University Press (blog)",
+        "url": "https://blog.oup.com/2011/08/tennis-2/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "tennis",
+        "editeur": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/tennis",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-sphairistike",
+    "format": "devine-pays",
+    "categorie": "sport",
+    "sousCategorie": "Tennis",
+    "difficulte": 2,
+    "consigne": "En 1874, un nouveau jeu de balle sur gazon reçoit ce nom à l'allure grecque. Dans quel pays ?",
+    "extrait": "« Sphairistikè »",
+    "original": "σφαιριστική (sphairistikḗ)",
+    "choix": [
+      "Grèce",
+      "Royaume-Uni",
+      "France",
+      "États-Unis"
+    ],
+    "bonneReponse": 1,
+    "explication": "C'est le nom que le major britannique Walter Clopton Wingfield donne à son jeu, pour lequel il obtient un brevet provisoire le 23 février 1874 et publie des règles. Le nom ne prend pas, mais l'expression « lawn tennis », qu'il emploie aussi, s'impose. Son terrain avait alors une forme de sablier.",
+    "regards": [
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le tournoi de Wimbledon présente Wingfield comme une figure de la naissance du tennis sur gazon. English Heritage lui a consacré une de ses plaques bleues.",
+        "sources": [
+          {
+            "titre": "Wingfield and the birth of lawn tennis",
+            "editeur": "Wimbledon (AELTC)",
+            "url": "https://www.wimbledon.com/amp/en_GB/news/articles/2024-05-15/wingfield_and_the_birth_of_lawn_tennis.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Walter Clopton Wingfield (Blue Plaques)",
+            "editeur": "English Heritage",
+            "url": "https://www.english-heritage.org.uk/visit/blue-plaques/walter-clopton-wingfield/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "L'International Tennis Hall of Fame, à Newport, a intronisé Wingfield et expose le brevet de 1874. Il a célébré en 2024 les 150 ans de ce brevet.",
+        "sources": [
+          {
+            "titre": "Major Walter Clopton Wingfield",
+            "editeur": "International Tennis Hall of Fame",
+            "url": "https://www.tennisfame.com/hall-of-famers/inductees/major-walter-clopton-wingfield",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Celebrating 150 years of tennis (as we know it)",
+            "editeur": "International Tennis Hall of Fame",
+            "url": "https://www.tennisfame.com/celebrating-the-wingfield-patent",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-ping-pong-marque",
+    "format": "qcm",
+    "categorie": "sport",
+    "sousCategorie": "Autres sports et règles",
+    "difficulte": 2,
+    "question": "Pourquoi les fédérations parlent-elles de « tennis de table » plutôt que de « ping-pong » ?",
+    "choix": [
+      "Parce que le mot « ping-pong » désignait un jeu sans filet",
+      "Parce que « Ping-Pong » était une marque déposée",
+      "Parce que le Japon a imposé ce nom en 1926",
+      "Parce que « ping-pong » était le nom d'un jeu de cartes"
+    ],
+    "bonneReponse": 1,
+    "explication": "Au début du XXe siècle, en Angleterre, « Ping-Pong » est déposé comme marque par des fabricants de jeux. Les dates et les noms divergent selon les sources : Hamley Brothers en 1900 pour la Fédération internationale, J. Jaques & Son en 1901 pour d'autres. Les droits américains passent à Parker Brothers, qui les fait respecter dans les années 1920. Les associations adoptent donc le nom « table tennis ». La Fédération internationale est fondée en 1926.",
+    "ailleurs": [
+      {
+        "pays": "Angleterre",
+        "code": "GB",
+        "recit": "En 1901, deux associations rivales y sont fondées, l'une du « Table Tennis », l'autre du « Ping-Pong ». Elles fusionnent en 1903. Le fabricant Jaques de Londres revendique aujourd'hui un rôle dans l'invention du jeu.",
+        "sources": [
+          {
+            "titre": "A history of table tennis",
+            "editeur": "Fédération internationale de tennis de table (ITTF)",
+            "url": "https://ittf.com/history/documents/historyoftabletennis",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Who invented table tennis? The Jaques of London story",
+            "editeur": "Jaques of London",
+            "url": "https://www.jaqueslondon.co.uk/blogs/posts/who-invented-table-tennis-the-jaques-of-london-story",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Parker Brothers acquiert les droits américains de la marque « Ping-Pong » et les fait respecter dans les années 1920. Les associations américaines doivent alors changer de nom.",
+        "sources": [
+          {
+            "titre": "A history of table tennis",
+            "editeur": "Fédération internationale de tennis de table (ITTF)",
+            "url": "https://ittf.com/history/documents/historyoftabletennis",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Table tennis ou ping-pong ? (histoire du nom)",
+            "editeur": "NBC New York",
+            "url": "https://www.nbcnewyork.com/paris-2024-summer-olympics/table-tennis-ping-pong-name-history/5601511/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Table tennis (source secondaire)",
+            "editeur": "Wikipédia",
+            "url": "https://en.wikipedia.org/wiki/Table_tennis",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-echecs-recit-perse",
+    "format": "devine-pays",
+    "categorie": "sport",
+    "sousCategorie": "Autres sports et règles",
+    "difficulte": 3,
+    "consigne": "De quelle tradition vient ce récit sur l'arrivée des échecs ?",
+    "extrait": "Un roi de l'Inde envoie un jeu au roi Khosrow pour éprouver la sagesse de sa cour. Le sage Bozorgmehr en perce le secret, puis invente en retour un autre jeu, qu'il nomme d'après le roi Ardachir.",
+    "original": "Wizārišn ī čatrang ud nihišn ī nēw-ardaxšīr (moyen-perse, en translittération) : « Explication des échecs et invention du nēw-ardaxšīr »",
+    "choix": [
+      "Inde",
+      "Perse (Iran)",
+      "Chine",
+      "Empire byzantin"
+    ],
+    "bonneReponse": 1,
+    "explication": "Ce récit vient d'un court texte en moyen-perse (pehlevi), traditionnellement attribué à Bozorgmehr, vizir du roi sassanide Khosrow Ier (VIe siècle). Le jeu inventé en retour, le nēw-ardaxšīr, est le nard, ancêtre du backgammon. Certaines sources datent le texte du VIe siècle ; d'autres estiment qu'il a été mis par écrit plus tard, probablement au IXe siècle (datation non vérifiée sur l'article de l'Encyclopædia Iranica). Les spécialistes y voient une légende.",
+    "regards": [
+      {
+        "pays": "Iran",
+        "code": "IR",
+        "recit": "L'Encyclopædia Iranica consacre un article à ce texte. La tradition persane y fait donc venir les échecs d'Inde, et attribue au sage Bozorgmehr l'invention du nard.",
+        "sources": [
+          {
+            "titre": "Wizārišn ī čatrang ud nihišn ī nēw-ardaxšīr",
+            "editeur": "Encyclopædia Iranica",
+            "url": "https://www.iranicaonline.org/articles/wizarisn-catrang-nihisn-ardaxir/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Chess",
+            "editeur": "Encyclopædia Iranica",
+            "url": "https://iranicaonline.org/articles/chess",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Inde",
+        "code": "IN",
+        "recit": "En juin 2022, le Premier ministre lance à New Delhi le premier relais de la torche des Olympiades d'échecs. Le gouvernement indien annonce que ce relais partira désormais toujours d'Inde, et rappelle que les échecs ont gagné le monde à partir de l'Inde.",
+        "sources": [
+          {
+            "titre": "PM launches historic torch relay for 44th Chess Olympiad",
+            "editeur": "Press Information Bureau (gouvernement de l'Inde)",
+            "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1835336",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "FIDE introduces torch relay tradition into Chess Olympiads",
+            "editeur": "FIDE",
+            "url": "https://www.fide.com/fide-introduces-torch-relay-tradition-into-chess-olympiads/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "The History of Chess",
+        "editeur": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/article/2793/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-origine-golf",
+    "format": "qui-dit-quoi",
+    "categorie": "sport",
+    "sousCategorie": "Autres sports et règles",
+    "difficulte": 2,
+    "question": "De quel jeu le golf est-il né ?",
+    "regards": [
+      {
+        "pays": "Écosse",
+        "code": "GB",
+        "reponse": "Du golf écossais des links",
+        "recit": "Pour la Bibliothèque nationale d'Écosse, la plus ancienne mention écrite du golf dans le pays est une loi du 6 mars 1457, qui l'interdit. St Andrews se présente comme la « maison du golf » ; son club, fondé en 1754 sous le nom de Society of St Andrews Golfers, est devenu le R&A.",
+        "sources": [
+          {
+            "titre": "Early moments in Scottish golf",
+            "editeur": "National Library of Scotland",
+            "url": "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Royal and Ancient Golf Club",
+            "editeur": "The R&A",
+            "url": "https://www.randa.org/the-royal-and-ancient-golf-club",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pays-Bas",
+        "code": "NL",
+        "reponse": "Du colf néerlandais",
+        "recit": "Un manuscrit en moyen néerlandais de Jacob van Maerlant (1261) mentionne déjà un jeu de balle « mit ener coluen » (avec une crosse). Des historiens jugent que le colf a apporté certains éléments du golf. En revanche, un match de 1297 à Loenen, popularisé par l'historien Steven van Hengel, a été rejeté faute de sources par des historiens néerlandais du golf.",
+        "sources": [
+          {
+            "titre": "The Flemish and the game of golf",
+            "editeur": "University of St Andrews (blog)",
+            "url": "https://flemish.wp.st-andrews.ac.uk/?p=540",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "1297 (analyse de la légende de Loenen)",
+            "editeur": "Golfgeschiedenis.nl",
+            "url": "https://static.golfgeschiedenis.nl/2190/2013--1297.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "reponse": "Du chuiwan chinois",
+        "recit": "En 1991, le professeur Ling Hongling (université normale du Nord-Ouest, Lanzhou) publie un article affirmant que le golf vient du chuiwan (捶丸), un ancien jeu chinois de balle et de crosse. En 2006, des responsables de l'association chinoise de golf l'ont présenté comme « la mère du golf moderne ».",
+        "sources": [
+          {
+            "titre": "China says it is the true home of golf",
+            "editeur": "The Irish Times",
+            "url": "https://www.irishtimes.com/news/china-says-it-is-the-true-home-of-golf-1.1044292",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Chinese chip in with claim to golf",
+            "editeur": "The Scotsman",
+            "url": "https://www.scotsman.com/news/chinese-chip-in-with-claim-to-golf-2465893",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Golf: China's ancient game?",
+            "editeur": "China Daily",
+            "url": "https://regional.chinadaily.com.cn/shandong/sdct/2017-11/06/c_521557.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Des jeux de crosse et de balle sont attestés aux Pays-Bas (colf, dès 1261) et en Chine (chuiwan) avant la première mention écrite du golf en Écosse (1457). Mais c'est en Écosse que s'est fixé le jeu tel qu'on le connaît, et on ne connaît aucun lien prouvé entre le chuiwan et les jeux européens. La transmission du colf vers l'Écosse reste discutée. La réponse dépend de ce qu'on appelle « golf » : le jeu moderne, ou tout jeu où l'on frappe une balle avec une crosse.",
+      "sources": [
+        {
+          "titre": "Chuiwan 捶丸: coincidence or espionage?",
+          "editeur": "Scottish Golf History",
+          "url": "https://www.scottishgolfhistory.org/news/chuiwan/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Obscure origins",
+          "editeur": "University of Chicago Library",
+          "url": "https://lib.uchicago.edu/collex/exhibits/reading-greens-books-golf-arthur-w-schultz-collection/obscure-origins",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "History of golf (source secondaire)",
+          "editeur": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/History_of_golf",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qcm-loi-1457-football-golf",
+    "format": "qcm",
+    "categorie": "sport",
+    "sousCategorie": "Football",
+    "difficulte": 3,
+    "question": "En 1457, le Parlement écossais interdit le football et le golf. Pourquoi ?",
+    "choix": [
+      "Parce que l'Église les jugeait païens",
+      "Pour protéger les récoltes piétinées par les joueurs",
+      "Parce que ces jeux venaient d'Angleterre, pays ennemi",
+      "Parce qu'ils détournaient les hommes du tir à l'arc"
+    ],
+    "bonneReponse": 3,
+    "explication": "La loi de Jacques II, du 6 mars 1457, porte sur les « wapinschaws », les revues d'armes, et veut que les hommes s'exercent au tir à l'arc plutôt qu'au football et au golf, qui doivent être « utterly cryit doune » (totalement proscrits). L'interdiction est répétée en 1471 et en 1491. Les sources divergent sur sa levée : avec le traité de paix perpétuelle de 1502, ou avec le soutien royal de Jacques IV.",
+    "ailleurs": [
+      {
+        "pays": "Écosse",
+        "code": "GB",
+        "recit": "Pour la Bibliothèque nationale d'Écosse, cette loi qui interdit le golf est la plus ancienne mention écrite du jeu dans le pays. Elle sert de date de référence au récit écossais des origines du golf.",
+        "sources": [
+          {
+            "titre": "Early moments in Scottish golf",
+            "editeur": "National Library of Scotland",
+            "url": "https://www.nls.uk/collections/stories/sports-and-recreation/early-moments-in-scottish-golf/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Scottish golf: 10 important dates in the history of the sport",
+            "editeur": "The Scotsman",
+            "url": "https://www.scotsman.com/sport/golf/scottish-golf-10-important-dates-in-the-history-of-the-sport-in-the-country-that-gifted-it-to-the-world-3354196",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Obscure origins",
+        "editeur": "University of Chicago Library",
+        "url": "https://lib.uchicago.edu/collex/exhibits/reading-greens-books-golf-arthur-w-schultz-collection/obscure-origins",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Who invented golf?",
+        "editeur": "History.com",
+        "url": "https://www.history.com/articles/who-invented-golf-origins",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Timeline of golf history 1353-1850 (source secondaire)",
+        "editeur": "Wikipédia",
+        "url": "https://en.wikipedia.org/wiki/Timeline_of_golf_history_(1353%E2%80%931850)",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-renovateur-jeux-olympiques",
+    "format": "qui-dit-quoi",
+    "categorie": "sport",
+    "sousCategorie": "JO et athlétisme",
+    "difficulte": 2,
+    "question": "Qui a fait renaître les Jeux olympiques ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Pierre de Coubertin (1894)",
+        "recit": "Le 23 juin 1894, à la Sorbonne, le congrès réuni par Pierre de Coubertin vote le rétablissement des Jeux olympiques et crée le Comité international olympique. Les premiers Jeux du CIO ont lieu à Athènes en 1896. Le CIO présente Coubertin comme le fondateur des Jeux modernes.",
+        "sources": [
+          {
+            "titre": "Ier Congrès olympique, Paris 1894",
+            "editeur": "Comité international olympique",
+            "url": "https://www.olympics.com/cio/congres-olympique-paris-1894",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Celebrating Pierre de Coubertin: the French genius of sport who founded the modern Olympic Games",
+            "editeur": "Comité international olympique",
+            "url": "https://olympics.com/ioc/news/celebrating-pierre-de-coubertin-the-french-genius-of-sport-who-founded-the-modern-olympic-games",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Coubertin, Pierre de (1863-1937) : le père des Jeux olympiques modernes",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/pierre-de-coubertin/2-le-pere-des-jeux-olympiques-modernes/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Grèce",
+        "code": "GR",
+        "reponse": "Evangelos Zappas (1859)",
+        "recit": "Financés par le mécène grec Evangelos Zappas, des « Olympia » se tiennent à Athènes en 1859, 1870 et 1875, puis en 1888-1889 selon le stade panathénaïque. Celui-ci, restauré grâce au legs de Zappas, accueille l'édition de 1870, puis les Jeux de 1896.",
+        "sources": [
+          {
+            "titre": "The Olympia of Zappas",
+            "editeur": "Foundation of the Hellenic World",
+            "url": "https://www.fhw.gr/olympics/modern/en/greek/g301.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Le stade contemporain (site officiel)",
+            "editeur": "Stade panathénaïque",
+            "url": "https://www.panathenaicstadium.gr/en/sigxrono-stadio-2/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Zappas Olympic Games",
+            "editeur": "Olympedia",
+            "url": "https://www.olympedia.org/definitions/4",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Angleterre",
+        "code": "GB",
+        "reponse": "William Penny Brookes (1850)",
+        "recit": "Le médecin William Penny Brookes crée en 1850 les Wenlock Olympian Games, à Much Wenlock (Shropshire). Coubertin y est reçu en invité d'honneur en octobre 1890. Brookes est nommé délégué d'honneur du congrès de 1894, auquel il ne peut assister. La Wenlock Olympian Society entretient ce récit.",
+        "sources": [
+          {
+            "titre": "The story of the Wenlock Olympian Society and William Penny Brookes",
+            "editeur": "Wenlock Olympian Society",
+            "url": "https://wenlock-olympian-society.org.uk/wp-content/uploads/2025/09/The-Story-of-WOS-and-WPB_2016.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The story of how a small Shropshire town influenced the modern Olympic movement",
+            "editeur": "The Open University (OpenLearn)",
+            "url": "https://www.open.edu/openlearn/health-sports-psychology/sport-fitness/olympics-2021-the-story-how-small-shropshire-town-influenced-the-modern-olympic-movement",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Much Wenlock Olympian Games",
+            "editeur": "Olympedia",
+            "url": "https://www.olympedia.org/definitions/1",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Les trois faits sont attestés. Les jeux de Brookes (dès 1850) sont des jeux locaux d'inspiration olympique. Les Olympia de Zappas (dès 1859) sont des jeux nationaux grecs, sans dimension internationale. Coubertin crée en 1894 un mouvement international et le CIO, qui organise les Jeux depuis 1896. La réponse dépend de ce qu'on appelle « faire renaître » les Jeux.",
+      "sources": [
+        {
+          "titre": "Modern Olympics origins: Much Wenlock",
+          "editeur": "Time",
+          "url": "https://time.com/6992530/modern-olympics-origins-much-wenlock",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Zappas Olympic Games",
+          "editeur": "Olympedia",
+          "url": "https://www.olympedia.org/definitions/4",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "23 juin 1894 : Coubertin restaure les Jeux olympiques",
+          "editeur": "Hérodote",
+          "url": "https://www.herodote.net/23_juin_1894-evenement-18940623.php",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-inventeur-bicyclette",
+    "format": "qui-dit-quoi",
+    "categorie": "sport",
+    "sousCategorie": "Cyclisme",
+    "difficulte": 2,
+    "question": "Qui a inventé la bicyclette ?",
+    "regards": [
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "reponse": "Karl Drais (1817)",
+        "recit": "Le 12 juin 1817, le baron Karl Drais roule sur sa « machine à courir » (Laufmaschine), sans pédales, de Mannheim vers Schwetzingen et retour. Il obtient un privilège du grand-duché de Bade en 1818. L'Allemagne a fêté en 2017 les 200 ans du vélo.",
+        "sources": [
+          {
+            "titre": "Bicentenaire du vélo",
+            "editeur": "deutschland.de",
+            "url": "https://www.deutschland.de/fr/topic/vie-moderne/loisirs-sport/bicentenaire-du-velo",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "200 years ago (brevet du premier vélo)",
+            "editeur": "Office allemand des brevets et des marques (DPMA)",
+            "url": "https://www.dpma.de/english/our_office/publications/news/milestones/200jahrepatentfuerdasur-fahrrad/index.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Baden-Württemberg feiert 200 Jahre Fahrrad",
+            "editeur": "Land de Bade-Wurtemberg",
+            "url": "https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/baden-wuerttemberg-feiert-200-jahre-fahrrad",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Pierre Michaux (années 1860)",
+        "recit": "Selon le récit d'Henry Michaux en 1893, son père Pierre et son frère Ernest auraient ajouté des pédales à une draisienne en 1861, à Paris. Un monument à Pierre et Ernest Michaux, « inventeurs » du vélocipède à pédales, a été élevé à Bar-le-Duc, ville natale de Pierre.",
+        "sources": [
+          {
+            "titre": "The development of the velocipede",
+            "editeur": "Smithsonian Institution",
+            "url": "https://dashboard.si.edu/spotlight/si-bikes/si-bikes-velocipede",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "A Monumental Travesty",
+            "editeur": "Adventure Cycling Association",
+            "url": "https://www.adventurecycling.org/blog/a-monumental-travesty/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Écosse",
+        "code": "GB",
+        "reponse": "Kirkpatrick Macmillan (vers 1839)",
+        "recit": "Les Archives nationales d'Écosse présentent le forgeron Kirkpatrick Macmillan comme l'inventeur du vélocipède à pédales. La forge de Courthill, à Keir Mill, porte une plaque en son honneur. Le récit repose sur une campagne menée dans les années 1890 par un neveu, James Johnston.",
+        "sources": [
+          {
+            "titre": "Kirkpatrick McMillan (1812-1878)",
+            "editeur": "National Records of Scotland",
+            "url": "https://www.nrscotland.gov.uk/research/learning/hall-of-fame/hall-of-fame-a-z/mcmillan-kirkpatrick",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "This legendary tale about the inventor of the bicycle is a myth",
+            "editeur": "BikeRadar",
+            "url": "https://www.bikeradar.com/features/routes-and-rides/inventor-of-the-bicycle",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Kirkpatrick Macmillan (source secondaire)",
+            "editeur": "Wikipédia",
+            "url": "https://en.wikipedia.org/wiki/Kirkpatrick_Macmillan",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "La draisienne de Drais (1817) est bien attestée, mais elle n'a pas de pédales. L'ajout de pédales est attribué aux Michaux vers 1861, sur la foi de souvenirs familiaux de 1893. Les archives ne montrent pas de production avant 1867, et leur ancien employé Pierre Lallement obtient un brevet américain en 1866. La machine de Macmillan ne repose sur aucun document de l'époque : l'historien Alastair Dodds conclut qu'il n'a rien à voir avec l'invention du vélo tel qu'il s'est développé après 1860. La réponse dépend de ce qu'on appelle « bicyclette ».",
+      "sources": [
+        {
+          "titre": "Old myths never die (Alastair Dodds)",
+          "editeur": "Glasgow School of Art (RADAR)",
+          "url": "https://radar.gsa.ac.uk/9368/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "The development of the velocipede",
+          "editeur": "Smithsonian Institution",
+          "url": "https://dashboard.si.edu/spotlight/si-bikes/si-bikes-velocipede",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Pierre Lallement (source secondaire)",
+          "editeur": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/Pierre_Lallement",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
   }
 ]

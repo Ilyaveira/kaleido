@@ -563,5 +563,644 @@
         }
       ]
     }
+  },
+  {
+    "id": "qdq-premier-ordinateur",
+    "format": "qui-dit-quoi",
+    "categorie": "science",
+    "sousCategorie": "Informatique",
+    "difficulte": 1,
+    "question": "Quel fut le premier ordinateur ?",
+    "regards": [
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "reponse": "Le Z3 de Konrad Zuse (1941)",
+        "recit": "Le Z3, mis en marche par Konrad Zuse à Berlin en mai 1941, est présenté par le Deutsches Museum comme le premier calculateur binaire programmable au monde. L'original a été détruit par les bombardements ; le musée de Munich expose une réplique construite en 1961 par l'entreprise de Zuse.",
+        "sources": [
+          {
+            "titre": "Programmed for success: the history of the computer",
+            "editeur": "Deutsches Museum (Google Arts & Culture)",
+            "url": "https://artsandculture.google.com/story/hQUBvBSY16WtIQ",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Making history in the living room (Konrad Zuse)",
+            "editeur": "Office allemand des brevets et des marques (DPMA)",
+            "url": "https://www.dpma.de/en/explore/milestones/computer-pioneers/konrad-zuse",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The first computer came from Germany",
+            "editeur": "deutschland.de",
+            "url": "https://deutschland.de/en/topic/business/innovation-technology/the-first-computer-came-from-germany",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Z3 (computer)",
+            "editeur": "Wikipédia (en)",
+            "url": "https://EN.wikipedia.com/wiki/Z3_(computer)",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "reponse": "Colossus, à Bletchley Park (1944)",
+        "recit": "Colossus, construit pour casser le chiffre allemand Lorenz, fonctionne pour la première fois en décembre 1943 et rejoint Bletchley Park en janvier 1944. Historic England y voit le « premier ordinateur programmable au monde » ; on le décrit souvent comme le premier ordinateur électronique numérique programmable. Il se programmait par commutateurs et fiches, et non par un programme enregistré.",
+        "sources": [
+          {
+            "titre": "Where Was the World's First Programmable Computer Created?",
+            "editeur": "Historic England",
+            "url": "https://historicengland.org.uk/listing/what-is-designation/heritage-highlights/worlds-first-programmable-computer/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "GCHQ celebrates 80 years of Colossus",
+            "editeur": "GCHQ",
+            "url": "https://www.gchq.gov.uk/news/colossus-80",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Colossus computer",
+            "editeur": "Wikipédia (en)",
+            "url": "https://Wikipedia.com/wiki/Colossus_computer",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "L'ENIAC (1946)",
+        "recit": "L'université de Pennsylvanie présente l'ENIAC, construit par J. Presper Eckert et John Mauchly et dévoilé le 14 février 1946, comme le premier ordinateur électronique généraliste. Sa construction avait commencé en juillet 1943.",
+        "sources": [
+          {
+            "titre": "Celebrating Penn Engineering History: ENIAC",
+            "editeur": "Penn Engineering, université de Pennsylvanie",
+            "url": "https://www.seas.upenn.edu/about/history-heritage/eniac/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Penn's ENIAC, world's first electronic computer, turns 80",
+            "editeur": "Penn Today",
+            "url": "https://penntoday.upenn.edu/news/penns-eniac-worlds-first-electronic-computer-turns-80",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Chaque machine est « première » selon un critère différent. Le Z3 est programmable mais électromécanique. Colossus est électronique et programmable, mais spécialisé dans le décryptage. L'ENIAC est électronique et généraliste, mais arrive plus tard. Aucun des trois n'enregistrait son programme en mémoire : l'EDSAC de Cambridge, en 1949, est souvent cité comme le premier à le faire en pratique.",
+      "sources": [
+        {
+          "titre": "Colossus computer",
+          "editeur": "Wikipédia (en)",
+          "url": "https://Wikipedia.com/wiki/Colossus_computer",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "The first computer came from Germany",
+          "editeur": "deutschland.de",
+          "url": "https://deutschland.de/en/topic/business/innovation-technology/the-first-computer-came-from-germany",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Celebrating Penn Engineering History: ENIAC",
+          "editeur": "Penn Engineering, université de Pennsylvanie",
+          "url": "https://www.seas.upenn.edu/about/history-heritage/eniac/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-classification-periodique",
+    "format": "qui-dit-quoi",
+    "categorie": "science",
+    "sousCategorie": "Physique et chimie",
+    "difficulte": 2,
+    "question": "Qui a découvert la classification périodique des éléments ?",
+    "regards": [
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "reponse": "Mendeleïev (1869)",
+        "recit": "En Russie, on parle du « système périodique de Mendeleïev ». Le 17 février 1869 (1er mars dans notre calendrier), Mendeleïev envoie à l'imprimeur son « Essai d'un système des éléments ». La découverte est présentée à la Société russe de chimie en mars 1869.",
+        "sources": [
+          {
+            "titre": "Менделеев Дмитрий Иванович",
+            "editeur": "Grande Encyclopédie russe",
+            "url": "https://bigenc.ru/c/mendeleev-dmitrii-ivanovich-d3d5df",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Notice sur l'envoi à l'imprimeur du manuscrit de Mendeleïev, 17 février (1er mars) 1869",
+            "editeur": "Bibliothèque présidentielle Boris-Eltsine",
+            "url": "https://prlib.ru/en/node/619066",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Таблица на все времена",
+            "editeur": "Histoire.RF (histrf.ru)",
+            "url": "https://histrf.ru/read/articles/tablitsa-na-vsie-vriemiena",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "reponse": "Lothar Meyer (1864-1870)",
+        "recit": "Les sources allemandes font de Lothar Meyer l'un des fondateurs du tableau périodique, avec Mendeleïev. Son manuel de 1864 contient déjà une table de 50 éléments regroupés par familles. Sa table complète, prête en 1868, n'est publiée qu'en 1870.",
+        "sources": [
+          {
+            "titre": "Lothar Meyer",
+            "editeur": "Lernhelfer (Duden), lexique scolaire de chimie",
+            "url": "https://www.lernhelfer.de/schuelerlexikon/chemie/artikel/lothar-meyer",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Lothar Meyer (G. Boeck, Mitteilungen 27, 2023)",
+            "editeur": "Gesellschaft Deutscher Chemiker (GDCh)",
+            "url": "https://Gdch.de/fileadmin/downloads/Netzwerk_und_Strukturen/Fachgruppen/Geschichte_der_Chemie/Mitteilungen_Band_27/2023_27_4_boeck.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Lothar Meyer",
+            "editeur": "Université de Tübingen, institut de chimie organique",
+            "url": "https://www.oc2.chemie.uni-tuebingen.de/history/lothar_meyer/lothar_meyer.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "reponse": "Newlands et sa « loi des octaves » (1865)",
+        "recit": "En 1865, John Newlands publie sa « loi des octaves », mal reçue par la Chemical Society en 1866. En 1998, la Royal Society of Chemistry pose sur sa maison natale une plaque qui le désigne comme « découvreur de la loi périodique ».",
+        "sources": [
+          {
+            "titre": "Table formation",
+            "editeur": "Royal Society of Chemistry",
+            "url": "https://periodic-table.rsc.org/about",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "John R. Newlands",
+            "editeur": "Linda Hall Library",
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/john-r-newlands/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Béguyer de Chancourtois (1862)",
+        "recit": "En 1862, le géologue Alexandre-Émile Béguyer de Chancourtois présente à l'Académie des sciences sa « vis tellurique » : les éléments, rangés par masse atomique sur une hélice. Le schéma n'est pas publié avec le texte, et le travail passe inaperçu. Des publications françaises, comme les Annales des mines, rappellent cette antériorité.",
+        "sources": [
+          {
+            "titre": "Béguyer de Chancourtois (L. Touret)",
+            "editeur": "Annales des Mines (COFRHIGEO)",
+            "url": "https://www.annales.org/edit/archives/cofrhigeo/touret-beguyer.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article de P. Avenas sur la vis tellurique",
+            "editeur": "Comptes Rendus Chimie, Académie des sciences",
+            "url": "https://comptes-rendus.academie-sciences.fr/chimie/item/10.5802/crchim.21.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Béguyer de Chancourtois, Alexandre-Émile",
+            "editeur": "Encyclopedia.com (Complete Dictionary of Scientific Biography)",
+            "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/beguyer-de-chancourtois-alexandre",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Tout dépend du critère. Chancourtois est le premier à montrer une périodicité (1862) ; Newlands et Meyer proposent des classements dans les années 1860. Mendeleïev l'emporte dans la mémoire collective surtout parce qu'il a prédit des éléments inconnus, confirmés ensuite. À l'époque, la Royal Society a récompensé ensemble Mendeleïev et Meyer (médaille Davy 1882), puis Newlands (1887).",
+      "sources": [
+        {
+          "titre": "Meyer and Mendeleev",
+          "editeur": "Science History Institute",
+          "url": "https://www.sciencehistory.org/classroom/chemach/periodic/meyer-mendeleev.html",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "John R. Newlands",
+          "editeur": "Linda Hall Library",
+          "url": "https://www.lindahall.org/about/news/scientist-of-the-day/john-r-newlands/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Béguyer de Chancourtois, Alexandre-Émile",
+          "editeur": "Encyclopedia.com (Complete Dictionary of Scientific Biography)",
+          "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/beguyer-de-chancourtois-alexandre",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vf-galilee-lunette",
+    "format": "vrai-faux-selon",
+    "categorie": "science",
+    "sousCategorie": "Astronomie",
+    "difficulte": 1,
+    "affirmation": "Galilée a inventé la lunette astronomique.",
+    "enFrance": "Galilée est souvent présenté comme l'inventeur de la lunette, qu'il aurait mise au point en 1609.",
+    "verdict": "faux",
+    "explication": "La lunette apparaît aux Pays-Bas : le 2 octobre 1608, l'opticien Hans Lipperhey demande un brevet aux États généraux, qui le refusent. La nouvelle se répand en Europe. Galilée construit ses propres instruments en 1609, les améliore et les tourne vers le ciel. Son apport est d'en avoir fait un instrument d'astronomie et d'avoir publié ses découvertes dans le Sidereus nuncius (Venise, mars 1610). Il n'est même pas le premier à dessiner la Lune à la lunette : l'Anglais Thomas Harriot le fait dès juillet 1609.",
+    "regards": [
+      {
+        "pays": "Pays-Bas",
+        "code": "NL",
+        "recit": "Le 2 octobre 1608, Hans Lipperhey, opticien de Middelburg, demande un brevet pour un instrument « pour voir au loin ». Il ne l'obtient pas, car l'instrument était trop facile à copier. Deux autres Néerlandais, Jacob Metius et Zacharias Janssen, revendiquent aussi l'invention. Les Pays-Bas ont fêté les 400 ans du télescope en 2008.",
+        "sources": [
+          {
+            "titre": "Scientist of the Day - Hans Lipperhey",
+            "editeur": "Linda Hall Library",
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/hans-lipperhey/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Telescoop viert 400ste verjaardag",
+            "editeur": "Astronomie.nl (NOVA, école de recherche astronomique néerlandaise)",
+            "url": "https://www.astronomie.nl/nieuws/telescoop-viert-400ste-verjaardag-404",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The telescope",
+            "editeur": "History of Science Museum, université d'Oxford",
+            "url": "https://www.cabinet.ox.ac.uk/telescope",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "Le Museo Galileo de Florence, qui conserve des lunettes et un objectif de Galilée, raconte qu'il a eu connaissance de l'instrument hollandais en 1609, en a compris le principe, puis l'a perfectionné avant de le pointer vers le ciel à la fin de 1609.",
+        "sources": [
+          {
+            "titre": "Galileo's telescope",
+            "editeur": "Museo Galileo, Florence",
+            "url": "https://catalogue.museogalileo.it/multimedia/Telescope.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Instruments",
+            "editeur": "Museo Galileo, Florence",
+            "url": "https://museogalileo.it/en/galileo/instruments-en.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le 26 juillet 1609, Thomas Harriot dessine la Lune vue à travers une lunette grossissant environ six fois. C'est le plus ancien dessin connu d'un astre observé à la lunette, plus de quatre mois avant ceux de Galilée. Harriot n'a jamais publié ses observations.",
+        "sources": [
+          {
+            "titre": "First telescope sketch",
+            "editeur": "Physics Today (AIP)",
+            "url": "https://physicstoday.aip.org/news/first-telescope-sketch",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The First Map of the Moon",
+            "editeur": "History Today",
+            "url": "https://www.historytoday.com/node/56763",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Non, Galilée n'a pas inventé le principe du télescope",
+        "editeur": "Techno-Science.net",
+        "url": "https://www.techno-science.net/fr/actualites/non-galilee-n-a-pas-invente-le-principe-du-telescope-21447",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Lunettes astronomiques de Galilée",
+        "editeur": "Encyclopædia Universalis",
+        "url": "https://www.universalis.fr/encyclopedie/lunettes-astronomiques-de-galilee/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-jenner-variole",
+    "format": "vrai-faux-selon",
+    "categorie": "science",
+    "sousCategorie": "Corps humain et santé",
+    "difficulte": 2,
+    "affirmation": "La protection contre la variole commence avec Edward Jenner, en 1796.",
+    "enFrance": "Jenner est présenté comme l'inventeur de la vaccination : le mot « vaccin » vient du latin vacca, la vache.",
+    "verdict": "nuance",
+    "explication": "Jenner invente bien la vaccination : le 14 mai 1796, il inocule à un enfant, James Phipps, du pus de vaccine (la variole de la vache), puis vérifie qu'il résiste à la variole. Mais une autre méthode existait depuis des siècles : la variolisation, qui consiste à transmettre volontairement une forme légère de variole humaine. Plus risquée, elle était pratiquée en Chine, dans l'Empire ottoman et en Afrique, et l'Angleterre l'avait adoptée dès les années 1720. Jenner connaissait cette pratique, qui forme l'arrière-plan de ses recherches.",
+    "regards": [
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "En 1796, le médecin Edward Jenner utilise la vaccine pour protéger contre la variole. Il publie en 1798 ; le mot « vaccination » apparaît vers 1800. La variolisation avait été introduite en Angleterre dès 1721.",
+        "sources": [
+          {
+            "titre": "Jenner : vaccination antivariolique",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/encyclopedie/jenner-vaccination-antivariolique/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article de M. Schwartz sur Jenner et Pasteur",
+            "editeur": "Comptes Rendus Biologies, Académie des sciences",
+            "url": "https://comptes-rendus.academie-sciences.fr/biologies/item/10.5802/crbiol.83.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "La variolisation, par exemple en soufflant dans le nez des croûtes séchées, est attestée en Chine au plus tard sous la dynastie Ming, entre 1465 et 1572 selon une étude publiée en 2026 dans Emerging Infectious Diseases, la revue des CDC américains. Des récits chinois plus tardifs la font remonter aux Tang ou aux Song ; ces origines restent discutées. Une équipe de l'université de médecine chinoise du Zhejiang, citée par la presse chinoise, présente la variolisation chinoise comme la source des vaccins contre la variole.",
+        "sources": [
+          {
+            "titre": "Variolation in China (Emerging Infectious Diseases, vol. 32, n° 10, 2026)",
+            "editeur": "CDC (États-Unis)",
+            "url": "https://wwwnc.cdc.gov/eid/article/32/10/26-0729_article",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "人痘术由印度传入中国?国际期刊论文辟谣",
+            "editeur": "Science and Technology Daily (科技日报)",
+            "url": "https://www.stdaily.com/web/gdxw/2026-10/18/content_598371.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article sur l'histoire de la variolisation en Chine",
+            "editeur": "Huanqiu (环球网)",
+            "url": "https://health.huanqiu.com/article/4Np6CUSf6jF",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Milestone: variolation (Nature Milestones in Vaccines, 2020)",
+            "editeur": "Nature",
+            "url": "https://media.nature.com/original/magazine-assets/d42859-020-00006-7/d42859-020-00006-7.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Empire ottoman (Turquie)",
+        "code": "TR",
+        "recit": "Le 1er avril 1717, depuis Andrinople (Edirne), Lady Mary Wortley Montagu, épouse de l'ambassadeur britannique, décrit dans une lettre l'« engrafting » pratiqué par de vieilles femmes. Elle fait inoculer son fils à Constantinople en 1718, puis promeut la méthode en Angleterre.",
+        "sources": [
+          {
+            "titre": "Lady Mary's letters",
+            "editeur": "Royal Society (blog)",
+            "url": "https://royalsociety.org/blog/2024/04/lady-marys-letters",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Lady Mary Wortley Montagu",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Lady_Mary_Wortley_Montagu",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "À Boston, Onésime, un esclave d'Afrique de l'Ouest, explique au pasteur Cotton Mather qu'il a été variolisé enfant en Afrique. Pendant l'épidémie de 1721, le médecin Zabdiel Boylston inocule ainsi son propre fils, puis de nombreux Bostoniens. Le rôle d'Onésime est aujourd'hui mis en avant par des institutions comme la bibliothèque de Harvard.",
+        "sources": [
+          {
+            "titre": "Three Bostonians and the Smallpox Epidemic of 1721",
+            "editeur": "Houghton Library, université Harvard",
+            "url": "https://sites.harvard.edu/houghton-library/2020/06/04/three-bostonians-and-the-smallpox-epidemic-of-1721",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "How African Indigenous knowledge helped shape modern medicine",
+            "editeur": "PBS NOVA",
+            "url": "https://www.pbs.org/wgbh/nova/article/smallpox-epidemic-boston-onesimus-african-indigenous/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-zero-brahmagupta",
+    "format": "qcm",
+    "categorie": "science",
+    "sousCategorie": "Mathématiques",
+    "difficulte": 2,
+    "question": "Quel savant indien donne, en 628, les plus anciennes règles connues pour calculer avec zéro comme avec un nombre ?",
+    "choix": [
+      "Aryabhata",
+      "Bhaskara II",
+      "Brahmagupta",
+      "Al-Khwarizmi"
+    ],
+    "bonneReponse": 2,
+    "explication": "Dans le Brāhmasphuṭasiddhānta (628), Brahmagupta définit zéro comme le résultat d'un nombre soustrait à lui-même. Il donne des règles pour additionner et multiplier zéro, « biens » (nombres positifs) et « dettes » (nombres négatifs). Il se trompe sur la division : il pose 0 ÷ 0 = 0. Le manuscrit de Bakhshali, autre texte indien qui note zéro par un point, a été daté en partie des IIIe-IVe siècles par la Bodleian Library en 2017, mais cette datation est contestée par plusieurs historiens des mathématiques.",
+    "ailleurs": [
+      {
+        "pays": "Mésopotamie",
+        "recit": "Vers 300 av. J.-C., les scribes babyloniens marquent une position vide par un signe à deux clous obliques. Ce signe sert à séparer des chiffres, jamais en fin de nombre : ce n'est pas encore un nombre.",
+        "sources": [
+          {
+            "titre": "Babylonian zero (étude)",
+            "editeur": "Université Rutgers",
+            "url": "https://sites.math.rutgers.edu/~cherlin/History/Papers1999/bhat.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Babylonian cuneiform numerals",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.com/wiki/Babylonian_numerals",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Mésoamérique (Mayas)",
+        "recit": "Les Mayas notent zéro par un glyphe en forme de coquillage dans leur « compte long », un système de dates de position. Aucune date utilisant zéro n'est connue avant le IIIe siècle, mais le système en suppose l'usage. Ce zéro a été inventé indépendamment de l'Inde.",
+        "sources": [
+          {
+            "titre": "Mesoamerican Long Count calendar",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Mesoamerican_Long_Count_calendar",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Non-Power Positional Number Representation Systems, Bijective Numeration, and the Mesoamerican Discovery of Zero",
+            "editeur": "arXiv",
+            "url": "https://arxiv.org/abs/2005.10207v1",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Cambodge",
+        "code": "KH",
+        "recit": "Une stèle khmère trouvée près de Sambor (K-127) porte l'année 605 de l'ère Shaka, soit 683 de notre ère, avec un point pour zéro. Elle est présentée comme le plus ancien zéro daté de ce type parvenu jusqu'à nous ; des inscriptions de Sumatra de la même époque lui disputent ce titre. Retrouvée en 2013 par le mathématicien Amir Aczel, elle a été confiée au Musée national de Phnom Penh.",
+        "sources": [
+          {
+            "titre": "The Origin of the Number Zero",
+            "editeur": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/science-nature/origin-number-zero-180953392/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "How I Rediscovered the Oldest Zero in History (A. Aczel)",
+            "editeur": "Discover Magazine",
+            "url": "https://www.discovermagazine.com/how-i-rediscovered-the-oldest-zero-in-history-26966",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Brahmagupta (biographie)",
+        "editeur": "MacTutor, université de St Andrews",
+        "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Carbon dating finds Bakhshali manuscript contains oldest recorded origins of the symbol 'zero'",
+        "editeur": "Bodleian Libraries, université d'Oxford",
+        "url": "https://www.glam.ox.ac.uk/node/218481",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The Bakhshālī Manuscript: A Response to the Bodleian Library's Radiocarbon Dating (Plofker et al., 2017)",
+        "editeur": "History of Science in South Asia",
+        "url": "https://journals.library.ualberta.ca/hssa/index.php/hssa/article/view/22",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-boussole-sud",
+    "format": "devine-pays",
+    "categorie": "science",
+    "sousCategorie": "Inventions et scientifiques",
+    "difficulte": 1,
+    "consigne": "Dans quel pays appelle-t-on ainsi la boussole ?",
+    "extrait": "« Aiguille qui indique le sud »",
+    "original": "指南针 (zhǐnánzhēn)",
+    "choix": [
+      "Inde",
+      "Chine",
+      "Grèce",
+      "Monde arabe"
+    ],
+    "bonneReponse": 1,
+    "explication": "En chinois, la boussole se dit zhǐnánzhēn, « l'aiguille qui indique le sud ». Son ancêtre, le sinan (司南), était une cuillère en magnétite décrite sous les Han ; certains chercheurs discutent toutefois ce qu'était exactement cet objet. En 1088, Shen Kuo décrit une aiguille aimantée et remarque qu'elle ne pointe pas exactement le sud : c'est la plus ancienne mention connue de la déclinaison magnétique. Le premier usage en mer est attesté par Zhu Yu, dans un livre publié vers 1119. En Europe, la première mention date d'Alexander Neckam, vers 1190.",
+    "regards": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "La boussole figure parmi les « quatre grandes inventions » de la Chine ancienne, avec le papier, l'imprimerie et la poudre. La presse scientifique chinoise retrace son histoire du sinan des Han à la boussole marine des Song.",
+        "sources": [
+          {
+            "titre": "创新文化探源丨在实践中创新的中国指南针技术",
+            "editeur": "Science and Technology Daily (科技日报)",
+            "url": "https://www.stdaily.com/web/gdxw/2026-11/27/content_619934.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "指南针",
+            "editeur": "Zdic (dictionnaire en ligne de chinois)",
+            "url": "https://www.zdic.net/hans/指南针",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "History of the compass",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/History_of_the_compass",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Zhu Yu (author)",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Zhu_Yu_(author)",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
   }
 ]

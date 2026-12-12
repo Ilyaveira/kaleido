@@ -6,7 +6,8 @@ import { fileURLToPath } from "node:url";
 
 const racine = join(dirname(fileURLToPath(import.meta.url)), "..");
 const taxonomie = JSON.parse(readFileSync(join(racine, "data/taxonomie.json"), "utf8"));
-const dossier = join(racine, "data/questions");
+// Dossier des questions : data/questions par défaut, ou celui passé en argument.
+const dossier = process.argv[2] ?? join(racine, "data/questions");
 
 const FORMATS = ["qcm", "vrai-faux-selon", "devine-pays", "qui-dit-quoi"];
 const VERDICTS = ["vrai", "faux", "nuance"];

@@ -94,5 +94,123 @@
         }
       ]
     }
+  },
+  {
+    "id": "dp-tetris-urss",
+    "format": "devine-pays",
+    "categorie": "divertissement",
+    "sousCategorie": "Jeux vidéo",
+    "difficulte": 1,
+    "consigne": "Dans quel pays ce jeu vidéo a-t-il été créé, au milieu des années 1980 ?",
+    "extrait": "Tetris",
+    "choix": [
+      "Japon",
+      "États-Unis",
+      "URSS",
+      "Royaume-Uni"
+    ],
+    "bonneReponse": 2,
+    "explication": "Alexeï Pajitnov, chercheur au centre de calcul Dorodnitsyne de l'Académie des sciences, à Moscou, programme le jeu sur un ordinateur soviétique Elektronika 60. La machine n'a pas de graphismes : les pièces sont dessinées avec des caractères de texte. Les sources datent la première version de 1984 (une source russe donne le 6 juin 1984) ou de 1985. Les droits sont gérés par Elorg, organisme d'État soviétique : c'est avec lui que Nintendo obtient les droits de la version Game Boy, sortie en 1989. Selon plusieurs récits, Pajitnov n'en tire d'abord aucun revenu. Il fonde ensuite la Tetris Company avec Henk Rogers ; la date de 1996 est la plus citée.",
+    "regards": [
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "recit": "La presse russe raconte l'histoire du jeu comme celle d'un « programmeur soviétique » qui a inventé Tetris au centre de calcul de l'Académie des sciences.",
+        "sources": [
+          {
+            "titre": "Как советский программист придумал «Тетрис»",
+            "editeur": "Rambler",
+            "url": "https://weekend.rambler.ru/items/47323425-kak-sovetskiy-programmist-pridumal-tetris",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Tetris E60",
+        "editeur": "The Tetris Company",
+        "url": "https://tetris.com/tetris-e60",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Tetris game cartridge",
+        "editeur": "Computer History Museum",
+        "url": "https://www.computerhistory.org/revolution/computer-games/16/194/811?position=0",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Games law history: the Tetris saga",
+        "editeur": "Game Developer",
+        "url": "https://www.gamedeveloper.com/game-platforms/games-law-history-the-tetris-saga",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-monopoly-lizzie-magie",
+    "format": "qcm",
+    "categorie": "divertissement",
+    "sousCategorie": "Jeux de société et jouets",
+    "difficulte": 2,
+    "question": "Qui a breveté en 1904 le jeu dont est issu le Monopoly ?",
+    "choix": [
+      "Charles Darrow",
+      "George Parker",
+      "Elizabeth « Lizzie » Magie",
+      "Ralph Anspach"
+    ],
+    "bonneReponse": 2,
+    "explication": "Elizabeth Magie obtient le 5 janvier 1904 le brevet américain n° 748 626 pour « The Landlord's Game ». Le jeu doit illustrer les idées de l'économiste Henry George sur les méfaits de la rente foncière. Il circule ensuite en versions faites à la main. Parker Brothers publie le Monopoly de Charles Darrow en 1935, et Darrow obtient son brevet le 31 décembre 1935. La même année, l'éditeur rachète à Magie ses droits pour 500 dollars. Le rôle de Magie n'est connu du grand public qu'à partir de 1973, lors du procès de Ralph Anspach, auteur d'un jeu « Anti-Monopoly ».",
+    "ailleurs": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Darrow a longtemps été présenté comme l'inventeur du jeu. Selon le National Women's History Museum et History.com, Magie n'a jamais été officiellement reconnue par Parker Brothers ni par Hasbro, qui a racheté l'éditeur. La Philadelphia Encyclopedia retrace le parcours du jeu avant Darrow.",
+        "sources": [
+          {
+            "titre": "Monopoly's Lost Female Inventor",
+            "editeur": "National Women's History Museum",
+            "url": "https://www.womenshistory.org/articles/monopolys-lost-female-inventor",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Monopoly game inventor Elizabeth Magie",
+            "editeur": "History.com",
+            "url": "https://www.history.com/news/monopoly-game-inventor-elizabeth-magie",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Monopoly",
+            "editeur": "The Encyclopedia of Greater Philadelphia",
+            "url": "https://philadelphiaencyclopedia.org/essays/monopoly/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "A real-life game of Monopoly",
+        "editeur": "University of Iowa Libraries",
+        "url": "https://blog.lib.uiowa.edu/eng/a-real-life-game-of-monopoly/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The Landlord's Game: Lizzie Magie and Monopoly's Anti-Capitalist Origins (1903)",
+        "editeur": "The Public Domain Review",
+        "url": "https://publicdomainreview.org/collection/the-landlords-game",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
   }
 ]

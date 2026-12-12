@@ -896,5 +896,592 @@
         ]
       }
     ]
+  },
+  {
+    "id": "qcm-dette-independance-haiti",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XIXe siècle",
+    "difficulte": 2,
+    "question": "En 1825, que la France exige-t-elle d'Haïti en échange de la reconnaissance de son indépendance ?",
+    "choix": [
+      "La cession de la presqu'île du Môle Saint-Nicolas",
+      "Une indemnité de 150 millions de francs",
+      "Le rétablissement de l'esclavage dans le sud de l'île",
+      "Un protectorat français de cinquante ans"
+    ],
+    "bonneReponse": 1,
+    "explication": "Par l'ordonnance du 17 avril 1825, Charles X reconnaît l'indépendance proclamée en 1804. En échange, il impose une indemnité de 150 millions de francs et des droits de douane avantageux pour la France. L'émissaire arrive avec une escadre de navires de guerre. La somme est ramenée à 90 millions en 1838. Pour payer, Haïti emprunte auprès de banques françaises : d'où l'expression « double dette ». Les sources divergent sur la fin des paiements : 1878 pour la dernière échéance de l'indemnité selon les données du New York Times, 1888 selon un texte de l'Assemblée nationale et Hérodote, et le milieu du XXe siècle si l'on compte les emprunts.",
+    "ailleurs": [
+      {
+        "pays": "Haïti",
+        "code": "HT",
+        "recit": "La presse haïtienne parle de « rançon de l'indépendance ». Le 7 avril 2003, le président Jean-Bertrand Aristide réclame à la France environ 21,7 milliards de dollars de « restitution ». Pour le bicentenaire, le 17 avril 2025, le Conseil présidentiel de transition commémore l'ordonnance et demande réparation.",
+        "sources": [
+          {
+            "titre": "Aristide: The First Voice Demanding Haiti's Restitution and Reparations",
+            "editeur": "Le Nouvelliste (Haïti)",
+            "url": "https://lenouvelliste.com/en/article/255395/aristide-the-first-voice-demanding-haitis-restitution-and-reparations",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "CPT Marks 200 Years Since Haiti's Independence Ransom",
+            "editeur": "Le Nouvelliste (Haïti)",
+            "url": "https://lenouvelliste.com/en/article/255392/cpt-marks-200-years-since-haitis-independence-ransom",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Dette de l'indépendance : le CPT réclame réparation sous le regard du drapeau de la Caricom",
+            "editeur": "Le Quotidien (Haïti)",
+            "url": "https://lequotidien509.com/dette-de-lindependance-le-cpt-reclame-reparation-sous-le-regard-du-drapeau-de-la-caricom",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le 17 avril 2025, Emmanuel Macron déclare que Charles X a reconnu l'indépendance d'Haïti « tout en lui imposant une lourde charge ». Il annonce une commission mixte d'historiens français et haïtiens, sans répondre directement aux demandes de réparations.",
+        "sources": [
+          {
+            "titre": "Déclaration du président de la République sur la relation entre la France et Haïti",
+            "editeur": "Élysée",
+            "url": "https://www.elysee.fr/emmanuel-macron/2025/04/17/declaration-du-president-de-la-republique-sur-la-relation-entre-la-france-et-haiti",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "France's president says making Haiti pay for its independence was unjust",
+            "editeur": "NBC News / AP",
+            "url": "https://www.nbcnews.com/news/world/frances-president-says-making-haiti-pay-independence-was-unjust-rcna201768",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Haiti's independence debt. The slave as a unit of account (1794-1922)",
+        "editeur": "BnF, France-Amériques",
+        "url": "https://heritage.bnf.fr/france-ameriques/en/haiti-independence-debt-article",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "17 avril 1825",
+        "editeur": "Hérodote",
+        "url": "https://www.herodote.net/17_avril_1825-evenement-18250703.php",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Proposition de résolution sur la « double dette » d'Haïti (n° 1267)",
+        "editeur": "Assemblée nationale",
+        "url": "https://questions.assemblee-nationale.fr/dyn/17/textes/l17b1267_proposition-resolution.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Haiti debt (données de l'enquête « The Ransom »)",
+        "editeur": "The New York Times (GitHub)",
+        "url": "https://github.com/nytimes/haiti-debt",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Haiti's independence debt",
+        "editeur": "NPR, Planet Money",
+        "url": "https://www.npr.org/sections/money/2021/10/05/1042518732/haitis-independence-debt",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-siecle-humiliation",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XIXe siècle",
+    "difficulte": 2,
+    "consigne": "Dans quel pays le chef de l'État décrit-il ainsi, en 2021, la période ouverte par une guerre de 1840 ?",
+    "extrait": "« Le pays a subi une profonde humiliation, le peuple de grandes souffrances, et la civilisation a été plongée dans l'obscurité. »",
+    "original": "国家蒙辱、人民蒙难、文明蒙尘 (guójiā méng rǔ, rénmín méng nàn, wénmíng méng chén)",
+    "choix": [
+      "Égypte",
+      "Mexique",
+      "Inde",
+      "Chine"
+    ],
+    "bonneReponse": 3,
+    "explication": "La phrase est tirée du discours de Xi Jinping pour le centenaire du Parti communiste chinois, le 1er juillet 2021. La guerre visée est la première guerre de l'opium contre le Royaume-Uni (1839-1842), que l'historiographie chinoise date de 1840 et présente comme le début de l'histoire moderne du pays. La période qui suit est appelée le « siècle d'humiliation » (百年国耻, bǎinián guóchǐ). Sa fin est datée de 1945 ou, le plus souvent, de 1949, avec la fondation de la République populaire.",
+    "regards": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Selon le politologue Zheng Wang (2008), la « campagne d'éducation patriotique » lancée après 1989 a fait de cette humiliation nationale un thème central de l'enseignement de l'histoire. L'historien chinois Zheng Dahua présente la guerre de l'opium comme le début de l'histoire moderne de la Chine.",
+        "sources": [
+          {
+            "titre": "National Humiliation, History Education, and the Politics of Historical Memory (Zheng Wang, International Studies Quarterly, 2008)",
+            "editeur": "Copie en ligne (almendron.com)",
+            "url": "https://www.almendron.com/tribuna/wp-content/uploads/2019/05/isq-zheng-wang-12-08.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "郑大华：从中国近代以来的历史走向来理解“百年未有之大变局”",
+            "editeur": "Aisixiang",
+            "url": "https://www.aisixiang.com/data/167737.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Full Text: Speech by Xi Jinping at a ceremony marking the centenary of the CPC",
+        "editeur": "Global Times",
+        "url": "https://www.globaltimes.cn/page/202107/1227574.shtml",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "习近平：在庆祝中国共产党成立100周年大会上的讲话",
+        "editeur": "Guangming Daily (gmw.cn)",
+        "url": "https://m.gmw.cn/baijia/2021-07/01/34965021.html",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "China's Century of Humiliation",
+        "editeur": "Council on Foreign Relations, Education",
+        "url": "https://www.cfr.org/education/learn/reading/china-century-humiliation",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-traite-versailles-diktat",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Institutions et politique internationale",
+    "difficulte": 1,
+    "question": "Sous la république de Weimar, comment le traité de Versailles est-il couramment qualifié en Allemagne, de l'extrême droite jusqu'aux sociaux-démocrates ?",
+    "choix": [
+      "De « paix des braves »",
+      "De « paix blanche »",
+      "De « Diktat » et de « paix de la honte »",
+      "De « traité de réconciliation »"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les conditions de paix sont remises à la délégation allemande en mai 1919 : elle a deux semaines pour présenter des observations écrites, sans négociation orale. Ses observations du 29 mai ne changent pas l'essentiel. Le traité est signé le 28 juin 1919. Le Musée historique allemand (LeMO) explique que le rejet porte surtout sur l'article attribuant la responsabilité de la guerre à l'Allemagne : le traité est dénoncé comme un « Diktat » et une « paix de la honte » (Schandfrieden, ou Schmachfrieden).",
+    "ailleurs": [
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "Le LeMO rappelle que le traité, avec la légende du « coup de poignard dans le dos », a nourri l'agitation contre la république de Weimar. L'Agence fédérale pour l'éducation civique (bpb) analyse « Versailles » comme une arme de propagande contre la république.",
+        "sources": [
+          {
+            "titre": "Versailler Vertrag",
+            "editeur": "LeMO, Deutsches Historisches Museum",
+            "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/aussenpolitik/versailler-vertrag.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Versailles als Propagandawaffe gegen die Weimarer Republik",
+            "editeur": "Bundeszentrale für politische Bildung (APuZ)",
+            "url": "https://www.bpb.de/apuz/288790/versailles-als-propagandawaffe-gegen-die-weimarer-republik",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Schmach und Schande",
+            "editeur": "Bundeszentrale für politische Bildung (APuZ)",
+            "url": "https://www.bpb.de/shop/zeitschriften/apuz/288792/schmach-und-schande/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "La conférence de la paix attribue au Japon les anciens droits allemands au Shandong. Le 4 mai 1919, des étudiants manifestent à Pékin : c'est le début du « mouvement du 4-Mai ». Le 28 juin 1919, la délégation chinoise refuse de signer le traité.",
+        "sources": [
+          {
+            "titre": "May Fourth Movement 1919",
+            "editeur": "The National Archives (Royaume-Uni), Education",
+            "url": "https://www.nationalarchives.gov.uk/education/resources/may-fourth-movement-1919/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article sur le mouvement du 4-Mai",
+            "editeur": "Université de Pékin",
+            "url": "https://english.pku.edu.cn/news_events/news/focus/8388.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Le Sénat rejette le traité le 19 novembre 1919, puis une seconde fois le 19 mars 1920 : les États-Unis ne le ratifient jamais.",
+        "sources": [
+          {
+            "titre": "The Senate Rejects the Treaty of Versailles",
+            "editeur": "Sénat des États-Unis",
+            "url": "https://www.senate.gov/about/powers-procedures/treaties/senate-rejects-treaty-of-versailles.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Senate Rejection of the Treaty of Versailles",
+            "editeur": "Council on Foreign Relations",
+            "url": "https://www.cfr.org/ten-best-ten-worst-us-foreign-policy-decisions/senate-rejection-of-the-treaty-of-versailles",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Observations of the German Delegation on the conditions of peace (May 29)",
+        "editeur": "Office of the Historian, Département d'État (FRUS 1919, vol. VI)",
+        "url": "https://history.state.gov/historicaldocuments/frus1919Parisv06/ch90",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Germans prepare to protest Versailles Treaty terms",
+        "editeur": "History.com",
+        "url": "https://history.com/this-day-in-history/May-13/germans-prepare-to-protest-versailles-treaty-terms",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-hannibal-billet-tunisien",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Antiquité",
+    "difficulte": 2,
+    "question": "Quel personnage de l'Antiquité figure sur le billet tunisien de 5 dinars mis en circulation en 2014 ?",
+    "choix": [
+      "Jugurtha",
+      "Hannibal",
+      "Massinissa",
+      "Septime Sévère"
+    ],
+    "bonneReponse": 1,
+    "explication": "La Banque centrale de Tunisie met en circulation le 17 mars 2014 un billet de 5 dinars (type 2013) qui porte au recto le portrait d'Hannibal et au verso des navires carthaginois. Les billets de 5 dinars précédents (types 1993 et 2008), retirés au 1er janvier 2015, montraient déjà son profil et le port militaire punique. Un nouveau billet de 5 dinars circule depuis avril 2026 : son motif n'a pas été vérifié ici. Le général carthaginois a été vaincu par Scipion l'Africain à Zama, en 202 av. J.-C.",
+    "ailleurs": [
+      {
+        "pays": "Tunisie",
+        "code": "TN",
+        "recit": "Hannibal figure sur les billets de 5 dinars depuis au moins le type 1993, avec des motifs carthaginois (port punique, navires).",
+        "sources": [
+          {
+            "titre": "Tunisie - Finances : émission d'un billet de banque de 5 dinars",
+            "editeur": "WebManagerCenter",
+            "url": "https://www.webmanagercenter.com/2014/03/15/147497/tunisie-finances-emission-d-un-billet-de-banque-de-5-dinars/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Tunis : la BCT annonce le retrait de la circulation des billets de banque de dix et cinq dinars",
+            "editeur": "L'Économiste maghrébin",
+            "url": "https://www.leconomistemaghrebin.com/2014/09/04/tunis-bct-annonce-retrait-circulation-billets-banque-dix-dinars-cinq-dinars/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Tunisie : un nouveau billet de 5 dinars entre en circulation",
+            "editeur": "AllAfrica",
+            "url": "https://fr.allafrica.com/stories/202604110035.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "L'hymne national, Il Canto degli Italiani (paroles de Goffredo Mameli, 1847), chante une Italie qui « s'est coiffée du casque de Scipion » : Scipion l'Africain, le vainqueur d'Hannibal à Zama. Le chant devient hymne provisoire en 1946.",
+        "sources": [
+          {
+            "titre": "Inno nazionale (traduction anglaise)",
+            "editeur": "Présidence de la République italienne (Quirinale)",
+            "url": "https://new.quirinale.it/page/inno_en",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Significato delle parole dell'inno di Mameli",
+            "editeur": "Focus",
+            "url": "https://www.focus.it/cultura/storia/significato-parole-inno-di-mameli",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Autre vaincu de Rome devenu figure nationale : Vercingétorix. En 1865, Napoléon III fait ériger à Alise-Sainte-Reine, identifiée à Alésia, une statue du chef arverne par Aimé Millet. Selon Larousse, il est dès lors célébré comme l'incarnation du patriotisme et de l'unité nationale.",
+        "sources": [
+          {
+            "titre": "La statue de Vercingétorix, par Aimé Millet (1865)",
+            "editeur": "Fondation Napoléon",
+            "url": "https://www.napoleon.org/histoire-des-2-empires/objets/la-statue-de-vercingetorix-daime-millet-1865/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Vercingétorix",
+            "editeur": "Encyclopédie Larousse",
+            "url": "https://www.larousse.fr/encyclopedie/personnage/Vercing%C3%A9torix/148580",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-invincible-armada",
+    "format": "vrai-faux-selon",
+    "categorie": "histoire",
+    "sousCategorie": "Ancien Régime (1500-1789)",
+    "difficulte": 2,
+    "affirmation": "Philippe II avait baptisé sa flotte de 1588 l'« Invincible Armada ».",
+    "enFrance": "En français, la flotte envoyée par Philippe II contre l'Angleterre en 1588 est couramment appelée l'« Invincible Armada », y compris dans les encyclopédies.",
+    "verdict": "faux",
+    "explication": "Le nom espagnol est « Grande y Felicísima Armada », la « grande et très heureuse flotte ». Selon les Royal Museums Greenwich, Philippe II la jugeait invincible, mais ce n'était pas son nom. L'origine du surnom est discutée : Hérodote et le quotidien espagnol El Debate y voient un surnom donné après coup, par ironie ; la revue espagnole Muy Interesante rapporte plusieurs hypothèses, dont une origine italienne. La flotte est défaite au large de Gravelines en août 1588.",
+    "regards": [
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "recit": "Les sources espagnoles retiennent le nom de « Grande y Felicísima Armada ». Le quotidien El Debate (2022) attribue le surnom « Invencible » à l'ironie d'un conseiller d'Élisabeth Ire ; Muy Interesante souligne que l'origine du mot reste discutée.",
+        "sources": [
+          {
+            "titre": "Article sur l'« Armada Invencible » (2022)",
+            "editeur": "El Debate",
+            "url": "https://www.eldebate.com/historia/20220725/invencible-armada-invencible.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article sur l'origine du nom « Armada Invencible »",
+            "editeur": "Muy Interesante",
+            "url": "https://muyinteresante.okdiario.com/?p=571902",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Outre-Manche, on parle simplement de la « Spanish Armada ». Le National Maritime Museum de Greenwich cite aussi le nom espagnol, « la felicissima armada », traduit par « la flotte très heureuse ».",
+        "sources": [
+          {
+            "titre": "Spanish Armada: history, causes and timeline",
+            "editeur": "Royal Museums Greenwich",
+            "url": "https://nmm.ac.uk/stories/topics/spanish-armada-history-causes-timeline",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "L'Encyclopædia Universalis indexe la flotte sous « Armada, l'Invincible ». Le site Hérodote précise que ce nom lui a été donné plus tard, avec une certaine ironie.",
+        "sources": [
+          {
+            "titre": "Armada, l'Invincible",
+            "editeur": "Encyclopædia Universalis",
+            "url": "https://www.universalis.fr/index/l-invincible-armada/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Éphéméride du 8 août 1588 (Invincible Armada)",
+            "editeur": "Hérodote",
+            "url": "https://www.herodote.net/histoire/evenement.php?jour=15880808",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-mur-berlin-nom",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 1,
+    "consigne": "Où appelait-on officiellement ainsi le mur de Berlin ?",
+    "extrait": "« Rempart de protection antifasciste »",
+    "original": "Antifaschistischer Schutzwall",
+    "choix": [
+      "URSS",
+      "RFA (Allemagne de l'Ouest)",
+      "RDA (Allemagne de l'Est)",
+      "Pologne"
+    ],
+    "bonneReponse": 2,
+    "explication": "C'est le nom employé par le parti au pouvoir en RDA (SED) dès la construction du mur, en août 1961 : le mur aurait protégé le pays contre les menées « revanchistes » de l'Ouest. L'Agence fédérale allemande pour l'éducation civique (bpb) rappelle qu'il a surtout mis fin à la fuite massive des habitants vers l'Ouest. Au moins 136 personnes y ont trouvé la mort. À Berlin-Ouest, le maire Willy Brandt parle au contraire, le 16 août 1961, de « Schandmauer », le « mur de la honte ».",
+    "regards": [
+      {
+        "pays": "Allemagne (RDA)",
+        "code": "DE",
+        "recit": "Le SED présente le mur comme une mesure de légitime défense contre le « travail de sape » occidental, et le déclare « rempart de protection antifasciste ».",
+        "sources": [
+          {
+            "titre": "Bau der Berliner Mauer",
+            "editeur": "Bundeszentrale für politische Bildung",
+            "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/166706/bau-der-berliner-mauer/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne (RFA, Berlin-Ouest)",
+        "code": "DE",
+        "recit": "Le 16 août 1961, devant l'hôtel de ville de Schöneberg, Willy Brandt qualifie le mur de « Schandmauer » (mur de la honte). Le terme est employé officiellement par le Sénat de Berlin-Ouest pendant les années 1960.",
+        "sources": [
+          {
+            "titre": "60 Jahre Mauerbau",
+            "editeur": "Berliner Zeitung",
+            "url": "https://www.berliner-zeitung.de/article/173074",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Die Mauer und ihre Bilder",
+            "editeur": "Bundeszentrale für politische Bildung (APuZ)",
+            "url": "https://www.bpb.de/apuz/33194/die-mauer-und-ihre-bilder",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-11-novembre",
+    "format": "qui-dit-quoi",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "question": "Le 11 novembre est férié dans ces trois pays. Qu'y commémore-t-on ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Tous les morts pour la France",
+        "recit": "Le 11 novembre est l'anniversaire de l'armistice de 1918. Depuis la loi du 28 février 2012, c'est aussi la journée d'hommage à tous les morts pour la France, quel que soit le conflit.",
+        "sources": [
+          {
+            "titre": "Projet de loi fixant au 11 novembre la commémoration de tous les morts pour la France",
+            "editeur": "Sénat",
+            "url": "https://www.senat.fr/dossier-legislatif/pjl11-251.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "11 novembre, journée nationale de commémoration",
+            "editeur": "Chemins de mémoire, ministère des Armées",
+            "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/journees-nationales-commemoratives/11-novembre-journee-nationale-commemoration",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pologne",
+        "code": "PL",
+        "reponse": "L'indépendance retrouvée en 1918",
+        "recit": "C'est la fête nationale de l'Indépendance (Narodowe Święto Niepodległości). Instituée par une loi de 1937, supprimée en 1945, elle est rétablie par une loi du 15 février 1989. Elle rappelle le retour d'un État polonais souverain en 1918, après 123 ans sans État propre.",
+        "sources": [
+          {
+            "titre": "Polacy a Święto Niepodległości",
+            "editeur": "Przystanek Historia, Institut de la mémoire nationale (IPN)",
+            "url": "https://przystanekhistoria.pl/pa2/tematy/niepodleglosc/75953,Polacy-a-Swieto-Niepodleglosci.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "123 lata bez własnego państwa i przełomowy listopad 1918 roku",
+            "editeur": "National Geographic Polska",
+            "url": "https://www.national-geographic.pl/historia/123-lata-bez-wlasnego-panstwa-i-przelomowy-listopad-1918-roku-tak-narodzilo-sie-polskie-swieto-niepodleglosci/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "Les anciens combattants de toutes les guerres",
+        "recit": "Appelée d'abord Armistice Day, la fête devient Veterans Day par une loi du 1er juin 1954. Elle honore désormais les anciens combattants de toutes les guerres américaines, et non plus ceux de la seule Première Guerre mondiale.",
+        "sources": [
+          {
+            "titre": "History of Veterans Day",
+            "editeur": "U.S. Department of Veterans Affairs",
+            "url": "https://department.va.gov/veterans-day/history-of-veterans-day/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Here's why Veterans Day was originally called Armistice Day",
+            "editeur": "National Geographic",
+            "url": "https://www.nationalgeographic.com/history/article/veterans-day-was-originally-called-armistice-day-heres-how-it-evolved",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Les trois réponses sont exactes, chacune pour son pays : la date part du même mois de novembre 1918, mais chaque loi lui donne un sens différent (France 2012, Pologne 1937 et 1989, États-Unis 1954). La réponse dépend du pays retenu, pas d'un désaccord sur les faits.",
+      "sources": [
+        {
+          "titre": "11 novembre, journée nationale de commémoration",
+          "editeur": "Chemins de mémoire, ministère des Armées",
+          "url": "https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/journees-nationales-commemoratives/11-novembre-journee-nationale-commemoration",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "History of Veterans Day",
+          "editeur": "U.S. Department of Veterans Affairs",
+          "url": "https://department.va.gov/veterans-day/history-of-veterans-day/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Polacy a Święto Niepodległości",
+          "editeur": "Przystanek Historia, Institut de la mémoire nationale (IPN)",
+          "url": "https://przystanekhistoria.pl/pa2/tematy/niepodleglosc/75953,Polacy-a-Swieto-Niepodleglosci.pdf",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
   }
 ]

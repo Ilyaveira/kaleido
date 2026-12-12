@@ -1202,5 +1202,930 @@
         "verification": "extrait"
       }
     ]
+  },
+  {
+    "id": "qdq-dinde-noms",
+    "format": "qui-dit-quoi",
+    "categorie": "science",
+    "sousCategorie": "Animaux",
+    "difficulte": 1,
+    "question": "D'où vient la dinde, selon le nom qu'on lui donne ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Des Indes",
+        "recit": "« Dinde » est la contraction de « poule d'Inde » ou « coq d'Inde » : l'oiseau, rapporté par les conquistadors lors de la conquête du Mexique, venait de ce qu'on croyait être les Indes. L'Académie française rappelle qu'avant 1492, « poule d'Inde » désignait la pintade, oiseau venu d'Afrique.",
+        "sources": [
+          {
+            "titre": "Dinde (titre descriptif)",
+            "editeur": "Techno-Science.net",
+            "url": "https://www.techno-science.net/fr/definitions/dinde",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Dinde, dans « Dire, ne pas dire » (titre descriptif)",
+            "editeur": "Académie française",
+            "url": "https://dictionnaire-academie.fr/article/DNP1274",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "How the Thanksgiving turkey was named after the country Turkey",
+            "editeur": "The Week",
+            "url": "https://theweek.com/articles/583981/how-thanksgiving-turkey-named-after-country-turkey",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "reponse": "De Turquie",
+        "recit": "En anglais, l'oiseau s'appelle turkey, comme la Turquie. Selon l'explication la plus citée, le nom vient d'une confusion avec la pintade, importée en Angleterre par les marchands du Levant, que les Anglais appelaient « Turkey merchants ». Ironie : en turc, la dinde se dit hindi, « l'indienne ».",
+        "sources": [
+          {
+            "titre": "Article sur l'origine du mot turkey (titre descriptif)",
+            "editeur": "World Wide Words (Michael Quinion)",
+            "url": "https://www.worldwidewords.org/turkey.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Talkin' \"Turkey\": The Linguistic Link Between the Bird and the Country",
+            "editeur": "Scientific American",
+            "url": "https://www.scientificamerican.com/blog/food-matters/talkin-turkey-the-linguistic-link-between-the-bird-and-the-country/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "How the Thanksgiving turkey was named after the country Turkey",
+            "editeur": "The Week",
+            "url": "https://theweek.com/articles/583981/how-thanksgiving-turkey-named-after-country-turkey",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Portugal",
+        "code": "PT",
+        "reponse": "Du Pérou",
+        "recit": "En portugais, la dinde se dit peru. Les explications divergent : pour les uns, « Peru » servait alors à désigner l'Amérique hispanique en général ; pour d'autres, le nom vient directement du pays conquis par les Espagnols.",
+        "sources": [
+          {
+            "titre": "The ridiculously complicated tale behind the origin of the word \"turkey\"",
+            "editeur": "Quartz",
+            "url": "https://qz.com/1135647/the-ridiculously-complicated-tale-behind-the-origin-of-the-word-turkey",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Fowl play: the twisted linguistics of turkey",
+            "editeur": "National Geographic",
+            "url": "https://www.nationalgeographic.com/culture/article/fowl-play-the-twisted-linguistics-of-turkey",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pays-Bas",
+        "code": "NL",
+        "reponse": "De Calicut",
+        "recit": "En néerlandais, la dinde se dit kalkoen, de Calicut-hoen, « poule de Calicut ». Calicut (aujourd'hui Kozhikode, au Kerala) était le grand port des épices de la côte de Malabar, en Inde.",
+        "sources": [
+          {
+            "titre": "The ridiculously complicated tale behind the origin of the word \"turkey\"",
+            "editeur": "Quartz",
+            "url": "https://qz.com/1135647/the-ridiculously-complicated-tale-behind-the-origin-of-the-word-turkey",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article sur l'origine du mot turkey (titre descriptif)",
+            "editeur": "World Wide Words (Michael Quinion)",
+            "url": "https://www.worldwidewords.org/turkey.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Aucun de ces noms ne dit vrai : le dindon (Meleagris gallopavo) est un oiseau d'Amérique du Nord. Les fouilles et l'ADN ancien montrent qu'il était élevé au Mexique et en Mésoamérique bien avant l'arrivée des Européens. Des restes trouvés à El Mirador (Guatemala) remontent à 300 av. J.-C. – 100 apr. J.-C. Des foyers de domestication distincts existaient aussi dans le Sud-Ouest des actuels États-Unis.",
+      "sources": [
+        {
+          "titre": "Earliest Mexican Turkeys (Meleagris gallopavo) in the Maya Region (PLOS ONE, 2012)",
+          "editeur": "PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3414452",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Diversity of management strategies in Mesoamerican turkeys: archaeological, isotopic and genetic evidence (Royal Society Open Science, 2018)",
+          "editeur": "PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5792941",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Earliest use of Mexican turkeys by ancient Maya",
+          "editeur": "Florida Museum of Natural History",
+          "url": "https://www.floridamuseum.ufl.edu/science/earliest-use-of-mexican-turkeys-by-ancient-maya/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vf-kangourou-malentendu",
+    "format": "vrai-faux-selon",
+    "categorie": "science",
+    "sousCategorie": "Animaux",
+    "difficulte": 2,
+    "affirmation": "Le mot « kangourou » vient d'un malentendu : en langue aborigène, il voudrait dire « je ne comprends pas ».",
+    "enFrance": "La légende est reprise par des médias de vulgarisation français, par exemple la rubrique « Bêtes de science » de Futura-Sciences ou une chronique de Slate.fr, qui y voit « probablement » un « je ne sais pas ».",
+    "verdict": "faux",
+    "explication": "Le mot vient du guugu yimithirr, une langue du nord du Queensland : gangurru y désigne une grande espèce de kangourou, gris ou noir. Cook et Banks le notent en 1770, sous les formes « kangooroo » ou « kanguru ». Ils se trompent seulement en croyant que c'est le nom de tous les kangourous. Le linguiste John Haviland a retrouvé le mot lors de ses enquêtes, au début des années 1970. Selon le Macquarie Dictionary, la légende pourrait venir de Phillip Parker King, qui nota en 1820 un tout autre mot, ce qui fit douter du sens de « kangourou ».",
+    "regards": [
+      {
+        "pays": "Australie",
+        "code": "AU",
+        "recit": "Le Centre du dictionnaire national australien (Australian National University) et le Macquarie Dictionary qualifient l'histoire du « je ne comprends pas » de mythe. La Bibliothèque d'État du Queensland présente gangurru comme le premier mot d'une langue aborigène jamais consigné par écrit.",
+        "sources": [
+          {
+            "titre": "Borrowings from Australian Aboriginal languages",
+            "editeur": "Australian National Dictionary Centre (ANU)",
+            "url": "https://slll.cass.anu.edu.au/centres/andc/borrowings-australian-aboriginal-languages",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The origin of kangaroo: getting to the bottom of an Australian furphy",
+            "editeur": "Macquarie Dictionary",
+            "url": "https://www.macquariedictionary.com.au/the-origin-of-kangaroo-getting-to-the-bottom-of-an-australian-furphy/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "2019 International Year of Indigenous Languages: word of the week, week three",
+            "editeur": "State Library of Queensland",
+            "url": "https://www.slq.qld.gov.au/blog/2019-international-year-indigenous-languages-word-week-week-three",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le mot entre dans l'anglais par les récits de l'expédition de James Cook et du naturaliste Joseph Banks, en 1770, dans le nord du Queensland. Ils l'écrivent « kangooroo » ou « kanguru » et le prennent à tort pour le nom de tous les kangourous.",
+        "sources": [
+          {
+            "titre": "Kangaroo (Defining Symbols of Australia)",
+            "editeur": "National Museum of Australia",
+            "url": "https://www.nma.gov.au/exhibitions/defining-symbols-australia/kangaroo",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Kangaroo (Big List)",
+            "editeur": "Wordorigins.org",
+            "url": "https://www.wordorigins.org/big-list-entries/kangaroo",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Bêtes de Science : ces kangourous cherchent à entrer en contact avec nous",
+        "editeur": "Futura-Sciences",
+        "url": "https://www.futura-sciences.com/planete/actualites/animaux-kangourous-cherchent-entrer-contact-nous-84793/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Pourquoi appelle-t-on un hippopotame un hippopotame et un kangourou un kangourou?",
+        "editeur": "Slate.fr",
+        "url": "https://www.slate.fr/story/238885/nom-animal-origine-cool-kangourou-poulpe-orques-diable-tasmanie-orang-outan-hippopotame",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Faits intéressants sur le kangourou (titre descriptif)",
+        "editeur": "Tourism Australia (australia.com)",
+        "url": "https://www.australia.com/fr-fr/things-to-do/wildlife/kangaroo-interesting-facts.html",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-panda-chat-ours",
+    "format": "devine-pays",
+    "categorie": "science",
+    "sousCategorie": "Animaux",
+    "difficulte": 2,
+    "consigne": "Où le panda géant est-il couramment appelé ainsi, au zoo de la capitale comme dans la presse ?",
+    "extrait": "« Grand chat-ours »",
+    "original": "大貓熊 (dà māoxióng)",
+    "choix": [
+      "Chine continentale",
+      "Japon",
+      "Taïwan",
+      "Corée du Sud"
+    ],
+    "bonneReponse": 2,
+    "explication": "En Chine continentale, le panda géant s'appelle 大熊猫 (dà xióngmāo), « grand ours-chat ». À Taïwan, le zoo de Taipei et une grande partie de la presse écrivent 大貓熊 (dà māoxióng), « grand chat-ours », même si l'ordre « ours-chat » s'y emploie aussi. On explique souvent l'inversion par une étiquette d'exposition des années 1940, écrite de droite à gauche mais lue de gauche à droite. Cette explication est contestée : les deux formes coexistent depuis longtemps et leur origine n'est pas tranchée. Le Japon et la Corée du Sud empruntent simplement « panda » (パンダ, 판다).",
+    "regards": [
+      {
+        "pays": "Taïwan",
+        "code": "TW",
+        "recit": "La presse taïwanaise parle des « 大貓熊 » du zoo de Taipei, comme Tuan Tuan, dont la dépouille naturalisée est exposée depuis 2024 dans un pavillon des espèces menacées.",
+        "sources": [
+          {
+            "titre": "台北動物園「瀕危動物故事館」開幕 大貓熊團團也現身",
+            "editeur": "United Daily News (聯合報)",
+            "url": "https://udn.com/news/story/7470/8257405",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article sur les noms 熊貓 et 貓熊 (titre descriptif)",
+            "editeur": "The News Lens (關鍵評論網)",
+            "url": "https://www.thenewslens.com/article/145163",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "L'agence officielle Xinhua emploie la forme 大熊猫, « grand ours-chat », par exemple dans un article sur la manière de choisir les noms des pandas.",
+        "sources": [
+          {
+            "titre": "给大熊猫起名，有哪些讲究",
+            "editeur": "Xinhua (新华网)",
+            "url": "https://www.news.cn/politics/20260927/84cc38c37e8b4f8ca5b0f69a5990c903/c.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-cerisier-yoshino",
+    "format": "qui-dit-quoi",
+    "categorie": "science",
+    "sousCategorie": "Plantes et nature",
+    "difficulte": 3,
+    "question": "D'où vient le Somei-yoshino (Prunus × yedoensis), le célèbre cerisier à fleurs ?",
+    "regards": [
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "reponse": "Du village de Somei, à Edo",
+        "recit": "Selon la tradition reprise par l'arrondissement de Toshima (Tokyo), le cerisier serait né à la fin de l'époque d'Edo ou au début de l'ère Meiji, chez les pépiniéristes du village de Somei, l'actuel Komagome. Le nom « Somei-yoshino » est publié en 1900 par le botaniste Fujino, dans la revue de la Société horticole du Japon. Une stèle marque ce « lieu d'origine » près de la gare de Komagome.",
+        "sources": [
+          {
+            "titre": "豊島区のみどり（資料編）(titre descriptif)",
+            "editeur": "Arrondissement de Toshima, Tokyo",
+            "url": "https://www.city.toshima.lg.jp/documents/3758/toshimamidori-web-fixshiryou-2.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "ソメイヨシノ発祥の地",
+            "editeur": "Tabi-mag",
+            "url": "https://tabi-mag.jp/tk0451/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Corée du Sud",
+        "code": "KR",
+        "reponse": "De l'île de Jeju",
+        "recit": "Des chercheurs ont avancé que le Somei-yoshino descendrait des cerisiers royaux sauvages (왕벚나무) de l'île de Jeju. En 2018, l'Arboretum national coréen a conclu, après analyse du génome, que les deux arbres sont distincts. Des spécialistes de Jeju contestent cette conclusion, et des associations proposent de remplacer les Somei-yoshino plantés en Corée par des cerisiers de Jeju.",
+        "sources": [
+          {
+            "titre": "Prunus ×yedoensis: multiple bidirectional hybridization on Jeju Island (2014) (titre descriptif)",
+            "editeur": "PubMed",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/25366862/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "벚꽃명소 벚나무 '일본산'",
+            "editeur": "YTN",
+            "url": "https://www.ytn.co.kr/_ln/0103_202303271433010520",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "뉴욕타임스가 1개면 털어 쓴 이 나무 교체 움직임 [김민철의 꽃이야기]",
+            "editeur": "Chosun Ilbo, via Daum",
+            "url": "https://v.daum.net/v/20240416000514347",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Une étude coréenne publiée en 2018 dans Genome Biology montre que le cerisier royal sauvage de Jeju est un hybride naturel, nettement distinct du Somei-yoshino. Une étude de 2019 dans Frontiers in Plant Science conclut que le Somei-yoshino est un hybride artificiel unique, issu d'un cerisier Edo-higan cultivé (Prunus spachiana f. ascendens) et du cerisier d'Oshima (Prunus speciosa), une espèce des îles Izu. Les deux arbres ont donc des origines indépendantes. Le lieu exact de création, le village de Somei, relève en revanche de la tradition.",
+      "sources": [
+        {
+          "titre": "Draft genome sequence of wild Prunus yedoensis reveals massive inter-specific hybridization (Genome Biology, 2018)",
+          "editeur": "PubMed Central",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6124018",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Étude sur l'origine du cerisier Somei-yoshino, Frontiers in Plant Science, 2019 (titre descriptif)",
+          "editeur": "Frontiers",
+          "url": "https://www.frontiersin.org/articles/10.3389/fpls.2019.01555/pdf",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Phased genome sequence of an interspecific hybrid flowering cherry, 'Somei-Yoshino' (Cerasus × yedoensis)",
+          "editeur": "PubMed Central",
+          "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6796508/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qcm-tulipe-ottomane",
+    "format": "qcm",
+    "categorie": "science",
+    "sousCategorie": "Plantes et nature",
+    "difficulte": 2,
+    "question": "En 1593, le botaniste Charles de l'Écluse (Clusius) plante à Leyde des tulipes qui lanceront le commerce néerlandais. D'où la tulipe de jardin était-elle arrivée en Europe ?",
+    "choix": [
+      "Du Japon",
+      "Des Amériques",
+      "De l'Empire ottoman",
+      "D'Éthiopie"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les Européens découvrent la tulipe cultivée dans l'Empire ottoman au milieu du XVIe siècle. L'ambassadeur Ogier Ghislain de Busbecq dit l'avoir vue près d'Istanbul, en 1551 ou 1554 selon les sources ; ses lettres ont été rédigées bien plus tard. Le Suisse Conrad Gesner décrit une tulipe vue à Augsbourg en 1559. Clusius publie la première monographie sur la tulipe en 1576, puis emporte ses bulbes à Leyde en 1593, où il dirige le jardin botanique de l'université. Des vols de ses bulbes alimentent le commerce néerlandais. Les tulipes sauvages, elles, viennent d'Asie centrale.",
+    "ailleurs": [
+      {
+        "pays": "Turquie",
+        "code": "TR",
+        "recit": "L'historiographie turque appelle « Lale Devri », l'« ère des tulipes », les années 1718-1730 du règne d'Ahmet III, en référence à la passion de la cour pour cette fleur. L'expression a été forgée au XXe siècle par l'historien Ahmet Refik ; des travaux récents en discutent la pertinence.",
+        "sources": [
+          {
+            "titre": "Tulip Age",
+            "editeur": "EBSCO Research Starters",
+            "url": "https://www.ebsco.com/research-starters/arts-and-entertainment/tulip-age",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Sultan who gave the world the Lale Devri",
+            "editeur": "Hürriyet Daily News",
+            "url": "https://www.hurriyetdailynews.com/amp/the-sultan-who-gave-the-world-the-lale-devri--60234",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Lale Devri'nin Lalesi: Çiçek üzerinden dönem sorgulaması (thèse)",
+            "editeur": "YÖK Açık Bilim",
+            "url": "https://acikbilim.yok.gov.tr/handle/20.500.12812/630392",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Kazakhstan",
+        "code": "KZ",
+        "recit": "Le Kazakhstan se présente comme une patrie de la tulipe. Selon The Astana Times, il abrite près de 40 des 100 à 120 espèces sauvages connues, dont les tulipes de Greig et de Kaufmann. Les chiffres varient selon les inventaires : une étude de 2024 recense 41 taxons.",
+        "sources": [
+          {
+            "titre": "Blooming Beauty: Forgotten Facts About Kazakhstan's Rich Tulip Heritage",
+            "editeur": "The Astana Times",
+            "url": "https://astanatimes.com/2023/04/blooming-beauty-forgotten-facts-about-kazakhstans-rich-tulip-heritage/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "PhytoKeys (décembre 2024), étude sur les tulipes du Kazakhstan (titre descriptif)",
+            "editeur": "DOAJ",
+            "url": "https://doaj.org/article/95d83d9aec8f47cfa27bc34ab78781d6",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pays-Bas",
+        "code": "NL",
+        "recit": "Le jardin botanique de l'université de Leyde (Hortus botanicus), où Clusius s'installe en 1593, est le berceau du commerce néerlandais des bulbes : selon Britannica, des tulipes volées dans son jardin en 1596 et 1598 alimentent ce négoce. Un billet de la British Library pose la question dans son titre : « Tulipes : néerlandaises, turques ou flamandes ? ».",
+        "sources": [
+          {
+            "titre": "Tulips: Dutch, Turkish or Flemish?",
+            "editeur": "British Library",
+            "url": "https://www.bl.uk/stories/blogs/posts/tulips-dutch-turkish-or-flemish",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Étude sur l'histoire et l'origine de la tulipe de jardin, Scientific Reports, 2022 (titre descriptif)",
+            "editeur": "Nature",
+            "url": "https://www.nature.com/articles/s41598-022-13378-9",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Tulip",
+        "editeur": "Encyclopædia Britannica",
+        "url": "https://eb.com/plant/tulip",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-typhons-numeros-japon",
+    "format": "qcm",
+    "categorie": "science",
+    "sousCategorie": "Terre et climat",
+    "difficulte": 2,
+    "question": "Dans ses bulletins nationaux, comment l'Agence météorologique du Japon désigne-t-elle les typhons ?",
+    "choix": [
+      "Par un prénom japonais, alternativement masculin et féminin",
+      "Par un numéro d'ordre dans l'année",
+      "Par le nom d'un empereur",
+      "Par une lettre de l'alphabet grec"
+    ],
+    "bonneReponse": 1,
+    "explication": "Au Japon, l'information nationale désigne les typhons par leur numéro d'ordre dans l'année : « typhon n° 10 » (台風第10号). Les noms internationaux existent bien : depuis 2000, le centre de Tokyo les attribue à partir d'une liste de noms proposés par les 14 membres du Comité des typhons. Mais ils servent surtout à l'information internationale.",
+    "ailleurs": [
+      {
+        "pays": "Philippines",
+        "code": "PH",
+        "recit": "Le service météorologique philippin (PAGASA) donne son propre nom local à chaque cyclone qui entre dans sa zone de surveillance, à partir de quatre listes tournantes de 25 noms. Le super-typhon Haiyan de 2013 y est connu sous le nom de « Yolanda » ; ce nom a ensuite été retiré.",
+        "sources": [
+          {
+            "titre": "Whatchamacallit? DOST-PAGASA unravels its typhoon naming system (titre descriptif)",
+            "editeur": "Département des Sciences et Technologies (DOST), Philippines",
+            "url": "https://dost.gov.ph/knowledge-resources/news/34-2014-news/601-whatchamacallit-dost-pagasa-unravels-its-typhoon-naming-system.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Pagasa replaces names of 3 destructive typhoons",
+            "editeur": "The Philippine Star",
+            "url": "https://www.philstar.com/headlines/2014/03/13/1300281/headlines",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Asie-Pacifique (Comité des typhons)",
+        "recit": "Pour le Pacifique Nord-Ouest, l'Organisation météorologique mondiale confie au centre régional de Tokyo l'attribution des noms, pris dans l'ordre d'une liste fournie par les pays et territoires membres du Comité des typhons, avec un numéro d'identification à 4 chiffres.",
+        "sources": [
+          {
+            "titre": "Western North Pacific and the South China Sea Names",
+            "editeur": "Organisation météorologique mondiale",
+            "url": "https://wmo.int/content/tropical-cyclone-naming/western-north-pacific-and-south-china-sea-names",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "RSMC Tokyo - Typhoon Center",
+            "editeur": "Agence météorologique du Japon",
+            "url": "https://www.jma.go.jp/jma/jma%2Deng/jma%2Dcenter/rsmc%2Dhp%2Dpub%2Deg/tyname.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "台風の番号とアジア名の付け方",
+        "editeur": "Agence météorologique du Japon",
+        "url": "https://www.jma.go.jp/jma/kishou/know/typhoon/1-5.html",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Noms des typhons, Digital Typhoon (titre descriptif)",
+        "editeur": "National Institute of Informatics, Japon",
+        "url": "https://agora.ex.nii.ac.jp/digital-typhoon/help/tcnames.html.en",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-echelle-richter",
+    "format": "vrai-faux-selon",
+    "categorie": "science",
+    "sousCategorie": "Terre et climat",
+    "difficulte": 2,
+    "affirmation": "La force des séismes se mesure sur l'échelle de Richter.",
+    "enFrance": "Les médias français annoncent souvent un séisme « de magnitude X sur l'échelle de Richter ». Futura-Sciences note que l'expression est « souvent utilisée à tort ».",
+    "verdict": "nuance",
+    "explication": "L'échelle de Richter mesure une magnitude « locale » (ML), valable pour les séismes proches et peu profonds ; elle n'est pas adaptée aux très forts séismes. Les sismologues annoncent aujourd'hui la magnitude de moment (Mw), qui ne dépend ni des instruments ni du lieu. La magnitude locale reste utilisée pour les petits séismes. Il ne faut pas non plus confondre magnitude et intensité : la magnitude décrit le séisme lui-même, l'intensité ses effets en un lieu donné (échelles de Mercalli, MSK ou EMS, ou shindo au Japon).",
+    "regards": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "L'Institut d'études géologiques des États-Unis (USGS) qualifie l'échelle de Richter de méthode « dépassée », qu'il n'utilise plus pour les grands séismes enregistrés à distance. Il publie la magnitude de moment.",
+        "sources": [
+          {
+            "titre": "How are earthquakes recorded? How are earthquakes measured? How is the magnitude of an earthquake determined?",
+            "editeur": "USGS",
+            "url": "https://www.usgs.gov/faqs/how-are-earthquakes-recorded-how-are-earthquakes-measured-how-magnitude-earthquake-determined",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Earthquake Magnitude, Energy Release, and Shaking Intensity",
+            "editeur": "USGS",
+            "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Au Japon, l'Agence météorologique publie pour chaque lieu le shindo (震度), l'intensité de la secousse ressentie. L'échelle compte 10 niveaux, de 0 à 7 ; les niveaux 5 et 6 ont été dédoublés (« faible » et « fort ») après le séisme de Kobe en 1995.",
+        "sources": [
+          {
+            "titre": "Tableaux explicatifs de l'échelle d'intensité sismique de la JMA (titre descriptif)",
+            "editeur": "Agence météorologique du Japon",
+            "url": "https://www.jma.go.jp/jma/en/Activities/inttable.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "What is shindo? Japan's unique metric for seismic intensity",
+            "editeur": "The Japan Times",
+            "url": "https://www.japantimes.co.jp/japan-disaster-information/shindo-seismic-intensity",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Canada (Québec)",
+        "code": "CA",
+        "recit": "L'Office québécois de la langue française garde « échelle de Richter » comme terme privilégié dans sa fiche terminologique. Il précise que les magnitudes récentes restent proches des anciennes valeurs pour un séisme moyen.",
+        "sources": [
+          {
+            "titre": "échelle de Richter (Grand dictionnaire terminologique)",
+            "editeur": "Office québécois de la langue française",
+            "url": "https://vitrinelinguistique.oqlf.gouv.qc.ca/fiche-gdt/fiche/8410345/echelle-de-richter",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Pourquoi les spécialistes n'utilisent plus l'échelle de Richter ?",
+        "editeur": "Futura-Sciences",
+        "url": "https://www.futura-sciences.com/planete/actualites/terre-specialistes-nutilisent-plus-echelle-richter-107632/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Échelle de Richter et magnitude : attention à ne pas tout confondre",
+        "editeur": "Futura-Sciences",
+        "url": "https://www.futura-sciences.com/planete/questions-reponses/tremblement-terre-echelle-richter-magnitude-attention-ne-pas-tout-confondre-15712/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Document complémentaire : l'échelle de Richter (cours en ligne)",
+        "editeur": "Université Paris Cité, via FUN MOOC",
+        "url": "https://lms.fun-mooc.fr/asset-v1:u-paris+37031+session01+type@asset+block/doc_supp_C4_echelle_richter.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-venus-etoile-metal",
+    "format": "qcm",
+    "categorie": "science",
+    "sousCategorie": "Astronomie",
+    "difficulte": 2,
+    "question": "En chinois comme en japonais, Vénus s'appelle 金星, « l'astre du métal ». D'où vient ce nom ?",
+    "choix": [
+      "D'une traduction du latin « Venus »",
+      "D'une déesse chinoise de la fortune",
+      "Des cinq éléments de la cosmologie chinoise",
+      "D'un calendrier agricole japonais de l'époque d'Edo"
+    ],
+    "bonneReponse": 2,
+    "explication": "La pensée chinoise associe les cinq planètes visibles à l'œil nu aux cinq éléments (wuxing) : eau, métal, feu, bois et terre. D'où les noms de Mercure (水星, astre de l'eau), Vénus (金星, métal), Mars (火星, feu), Jupiter (木星, bois) et Saturne (土星, terre). Le Shiji de Sima Qian, historien des Han occidentaux, consigne déjà cette correspondance. Vénus, très brillante et blanche, était aussi appelée Taibai (太白), « le grand blanc » ; or le blanc est la couleur du métal dans ce système.",
+    "ailleurs": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "recit": "Les noms anciens des planètes reflètent l'observation : Jupiter, qui revient à la même place du ciel en 12 ans environ, était l'« astre de l'année » (岁星) et servait à compter les années ; Vénus était Taibai (太白), « le grand blanc ».",
+        "sources": [
+          {
+            "titre": "中国古人对行星的认识",
+            "editeur": "Quotidien du Peuple (人民日报), application",
+            "url": "https://www.peopleapp.com/rmharticle/30028886766",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Page de ressources pédagogiques sur les cinq planètes (titre descriptif)",
+            "editeur": "Ressources éducatives, Tainan (Taïwan)",
+            "url": "https://taea.tn.edu.tw/taea_area/item/page/a0000000-0000-0000-0000-000000000003",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Le Japon a repris les noms chinois des cinq planètes antiques. Pour Uranus, Neptune et Pluton, découvertes plus tard, les noms japonais traduisent la fonction du dieu romain : Neptune est 海王星, « l'astre du roi des mers ».",
+        "sources": [
+          {
+            "titre": "Article universitaire sur les noms des planètes (titre descriptif)",
+            "editeur": "Dépôt institutionnel de l'Université d'éducation d'Osaka",
+            "url": "https://osaka-kyoiku.repo.nii.ac.jp/record/2064451/files/tenkyo_15_2_75-86.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article universitaire sur les noms des planètes (titre descriptif)",
+            "editeur": "Dépôt institutionnel, NII (Japon)",
+            "url": "https://dwcla.repo.nii.ac.jp/record/252/files/AN0016561X-20121225-144.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-polonium-pays",
+    "format": "qcm",
+    "categorie": "science",
+    "sousCategorie": "Physique et chimie",
+    "difficulte": 1,
+    "question": "Quel élément chimique porte le nom d'un pays qui, au moment de sa découverte, n'existait pas comme État indépendant ?",
+    "choix": [
+      "Le gallium",
+      "Le germanium",
+      "L'américium",
+      "Le polonium"
+    ],
+    "bonneReponse": 3,
+    "explication": "En 1898, Marie Curie et Pierre Curie nomment le polonium d'après la Pologne, pays natal de Marie Curie. La Pologne était alors partagée entre la Russie, l'Allemagne et l'Autriche-Hongrie, et ce nom devait attirer l'attention sur sa situation. La France (gallium, 1875) et l'Empire allemand (germanium, 1886) existaient bien comme États. Quant à l'américium (1944), il doit son nom au continent américain, et non à un pays, par analogie avec l'europium.",
+    "ailleurs": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Paul-Émile Lecoq de Boisbaudran nomme le gallium en 1875, du latin Gallia, la Gaule. On l'a soupçonné d'avoir glissé son propre nom (gallus signifie « coq » en latin) ; il a démenti dans un article de 1877.",
+        "sources": [
+          {
+            "titre": "Paul Émile Lecoq de Boisbaudran",
+            "editeur": "Linda Hall Library",
+            "url": "https://www.lindahall.org/paul-emile-lecoq-de-boisbaudran/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "31. Gallium - Elementymology & Elements Multidict",
+            "editeur": "Peter van der Krogt",
+            "url": "https://vanderkrogt.net/elements/element.php?sym=Ga",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "Clemens Winkler découvre le germanium en 1886 et le nomme d'après l'Allemagne. Le centre de recherche allemand GSI, à Darmstadt, recense les éléments nommés d'après des villes, des pays et des fleuves.",
+        "sources": [
+          {
+            "titre": "Scientist of the Day - Clemens Winkler",
+            "editeur": "Linda Hall Library",
+            "url": "https://www.lindahall.org/about/news/scientist-of-the-day/clemens-winkler/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Cities, countries, rivers",
+            "editeur": "GSI Helmholtzzentrum für Schwerionenforschung",
+            "url": "https://www.gsi.de/en/researchaccelerators/research_an_overview/new_elements/cities_countries_rivers",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Le nihonium (113), du japonais Nihon, « Japon », a été obtenu par une équipe de l'institut RIKEN. C'est le premier élément découvert dans un pays d'Asie ; son nom est validé par l'Union internationale de chimie pure et appliquée (UICPA) en 2016.",
+        "sources": [
+          {
+            "titre": "IUPAC is naming the four new elements nihonium, moscovium, tennessine, and oganesson",
+            "editeur": "UICPA (IUPAC)",
+            "url": "https://iupac.org/elements.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Japan Proposes 'Nihonium' as Name for Atomic Element 113 (titre descriptif)",
+            "editeur": "Time",
+            "url": "https://time.com/4362339/japan-nihonium-name-atomic-element-113",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Polonium (Big List)",
+        "editeur": "Wordorigins.org",
+        "url": "https://www.wordorigins.org/big-list-entries/polonium",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-tolva-ordinateur",
+    "format": "devine-pays",
+    "categorie": "science",
+    "sousCategorie": "Informatique",
+    "difficulte": 2,
+    "consigne": "Dans quel pays l'ordinateur s'appelle-t-il ainsi ?",
+    "extrait": "« Prophétesse des nombres »",
+    "original": "tölva (de tala, « nombre », et völva, « prophétesse »)",
+    "choix": [
+      "Norvège",
+      "Finlande",
+      "Irlande",
+      "Islande"
+    ],
+    "bonneReponse": 3,
+    "explication": "En islandais, l'ordinateur se dit tölva, mot-valise de tala, « nombre », et völva, la prophétesse des sagas. Quand l'université d'Islande reçoit son premier ordinateur en 1964, la langue n'a pas de mot pour le désigner. Le philologue Sigurður Nordal, spécialiste des sagas, forge tölva, en 1965 selon les sources secondaires. L'islandais préfère créer des mots à partir de racines anciennes plutôt que d'emprunter. On en tire fartölva (ordinateur portable) et tölvupóstur (courriel).",
+    "sources": [
+      {
+        "titre": "Icelandic Has The Best Words For Technology",
+        "editeur": "Gizmodo (dépêche AP)",
+        "url": "https://gizmodo.com/icelandic-has-the-best-words-for-technology-1702697272",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Sigurður Nordal",
+        "editeur": "Wikipédia (en)",
+        "url": "https://Www.Wikipedia.org/wiki/Sigurdur_Nordal",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "tölva",
+        "editeur": "Wiktionary (en)",
+        "url": "https://www.wiktionary.com/wiki/t%C3%B6lva",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-arobase-noms",
+    "format": "qui-dit-quoi",
+    "categorie": "science",
+    "sousCategorie": "Informatique",
+    "difficulte": 1,
+    "question": "À quoi le signe @ fait-il penser, selon le nom qu'on lui donne ?",
+    "regards": [
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "reponse": "Un escargot",
+        "recit": "En italien, le signe s'appelle chiocciola, « escargot ». La presse italienne rappelle que son plus ancien usage documenté vient d'Italie : en 1536, le marchand florentin Francesco Lapi l'emploie pour l'« anfora », une mesure de vin.",
+        "sources": [
+          {
+            "titre": "La storia di @",
+            "editeur": "Il Post",
+            "url": "https://www.ilpost.it/2012/09/01/la-storia-di/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "15 Names for the @ Symbol Around the World",
+            "editeur": "Mental Floss",
+            "url": "https://www.mentalfloss.com/language/13-names-symbol-around-world",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pays-Bas",
+        "code": "NL",
+        "reponse": "Une queue de singe",
+        "recit": "En néerlandais, on dit apenstaartje, « petite queue de singe ». La revue de la langue néerlandaise Onze Taal a consacré un article à la question « @ : apenstaartje ou at ? ».",
+        "sources": [
+          {
+            "titre": "@: apenstaartje of at?",
+            "editeur": "Onze Taal, via DBNL",
+            "url": "https://dbnl.org/tekst/_taa014200101_01/_taa014200101_01_0079.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "République tchèque",
+        "code": "CZ",
+        "reponse": "Un hareng roulé",
+        "recit": "En tchèque, le signe s'appelle zavináč, le rollmops, un filet de hareng mariné roulé sur lui-même. Le mot vient de la forme du plat.",
+        "sources": [
+          {
+            "titre": "Zavináč : comment l'écrire (titre descriptif)",
+            "editeur": "Deník.cz",
+            "url": "https://www.denik.cz/pocitace-a-mobily/zavinac-jak-psat/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "15 Names for the @ Symbol Around the World",
+            "editeur": "Mental Floss",
+            "url": "https://www.mentalfloss.com/language/13-names-symbol-around-world",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Aucun de ces noms n'est plus « vrai » qu'un autre : chacun décrit la forme du signe, et le nom retenu dépend de la langue. Le nom retenu par Unicode est « COMMERCIAL AT ». L'origine du signe reste discutée : l'usage de 1536 est souvent cité comme le plus ancien attesté, mais d'autres auteurs avancent des emplois antérieurs.",
+      "sources": [
+        {
+          "titre": "The indispensable @ (titre descriptif)",
+          "editeur": "Cambridge Dictionary blog (About Words)",
+          "url": "https://dictionaryblog.cambridge.org/2016/03/15/the-indispensable",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "La storia di @",
+          "editeur": "Il Post",
+          "url": "https://www.ilpost.it/2012/09/01/la-storia-di/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Re: COMMERCIAL AT (liste de diffusion Unicode, titre descriptif)",
+          "editeur": "Unicode Consortium",
+          "url": "https://www.unicode.org/mail-arch/unicode-ml/y2001-m07/0396.html",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Histoire de l'apenstaartje, des moines à la boîte mail (titre descriptif)",
+          "editeur": "Neoteo",
+          "url": "https://www.neoteo.com/nl/geschiedenis-van-het-apenstaartje-at-van-monniken-tot-je-mailbox",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
   }
 ]

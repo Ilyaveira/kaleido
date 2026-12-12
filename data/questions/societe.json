@@ -1206,5 +1206,929 @@
         ]
       }
     ]
+  },
+  {
+    "id": "qcm-journee-cravate-croatie",
+    "format": "qcm",
+    "categorie": "societe",
+    "sousCategorie": "Mode et luxe",
+    "difficulte": 1,
+    "question": "Depuis une décision de son Parlement en 2008, la Croatie célèbre chaque 18 octobre la journée d'un accessoire de mode. Lequel ?",
+    "choix": [
+      "Le béret",
+      "La cravate",
+      "Le gilet",
+      "Le chapeau de paille"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le Sabor, le Parlement croate, a proclamé en 2008 le 18 octobre « Dan kravate », la journée de la cravate. La Croatie revendique l'accessoire : au XVIIe siècle, des cavaliers croates au service de la France portaient une bande d'étoffe nouée au cou. Le mot français « cravate » vient lui-même de « Cravate », ancienne forme de « Croate ».",
+    "ailleurs": [
+      {
+        "pays": "Croatie",
+        "code": "HR",
+        "recit": "Le Sabor a déclaré le 18 octobre « journée de la cravate en République de Croatie » en 2008, à l'initiative de l'association Academia Cravatica. Le Parlement célèbre depuis cette journée, par exemple sur la place Saint-Marc à Zagreb.",
+        "sources": [
+          {
+            "titre": "Dan kravate u RH (titre descriptif)",
+            "editeur": "Hrvatski sabor",
+            "url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2019-01-18/075825/DAN_KRAVATE_U_RH.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Cravat Day celebrated on the Saint Mark's Square",
+            "editeur": "Hrvatski sabor",
+            "url": "https://www.sabor.hr/en/press/news/cravat-day-celebrated-saint-marks-square",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Selon le Dictionnaire de l'Académie française (9e édition), « cravate » a d'abord désigné les mercenaires croates, dont Louis XIV fit le régiment Royal-Cravate, puis la bande d'étoffe que ces cavaliers portaient au cou. Hérodote.net situe ces cavaliers au service des rois de France dès Louis XIII : les sources divergent sur ce point.",
+        "sources": [
+          {
+            "titre": "Cravate (titre descriptif)",
+            "editeur": "Dictionnaire de l'Académie française, 9e édition",
+            "url": "https://dictionnaire-academie.fr/article/A9C4833",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Cravate (titre descriptif)",
+            "editeur": "Hérodote.net",
+            "url": "https://www.herodote.net/cravate-mot-238.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "cravat (titre descriptif)",
+        "editeur": "Online Etymology Dictionary",
+        "url": "https://www.etymonline.com/fr/word/cravat",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-panama-equateur",
+    "format": "vrai-faux-selon",
+    "categorie": "societe",
+    "sousCategorie": "Mode et luxe",
+    "difficulte": 2,
+    "affirmation": "Le chapeau panama est originaire du Panama.",
+    "enFrance": "Le Dictionnaire de l'Académie française (9e édition) définit le panama comme un chapeau d'été tressé avec la feuille d'un palmier d'Amérique centrale et exporté depuis la ville de Panama : son nom renvoie au lieu d'expédition, pas au lieu de fabrication.",
+    "verdict": "faux",
+    "explication": "Le « panama » est tressé en Équateur, avec la fibre d'un palmier, la paja toquilla. L'UNESCO a inscrit en 2012 le tissage traditionnel du chapeau de paille toquilla équatorien au patrimoine culturel immatériel. Le nom viendrait des comptoirs de l'isthme de Panama, où on l'achetait, notamment pendant la ruée vers l'or californienne. La photo de Theodore Roosevelt coiffé d'un tel chapeau sur le chantier du canal, en 1906, a contribué à fixer le nom. Le Panama a, lui, son propre chapeau traditionnel : le pinta'o.",
+    "regards": [
+      {
+        "pays": "Équateur",
+        "code": "EC",
+        "recit": "Pour l'Équateur, c'est le « sombrero de paja toquilla ». Son tissage traditionnel est inscrit en décembre 2012 sur la liste représentative du patrimoine culturel immatériel de l'humanité, au nom de l'Équateur.",
+        "sources": [
+          {
+            "titre": "Traditional weaving of the Ecuadorian toquilla straw hat",
+            "editeur": "UNESCO",
+            "url": "https://ich.unesco.org/en/RL/weaving-of-the-ecuadorian-toquilla-straw-hat-00729",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Panama hat Ecuador patrimonio cultural inmaterial (titre descriptif)",
+            "editeur": "El Universo",
+            "url": "https://www.eluniverso.com/2012/12/05/1/1447/panama-hat-ecuador-patrimonio-cultural-inmaterial.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Panama",
+        "code": "PA",
+        "recit": "Le Panama a fait inscrire en 2017 par l'UNESCO les techniques de tissage du sombrero pinta'o, le chapeau traditionnel de la province de Coclé, distinct du « panama » équatorien.",
+        "sources": [
+          {
+            "titre": "Artisanal processes and plant fibers techniques for talcos, crinejas and pintas weaving of the pinta'o hat",
+            "editeur": "UNESCO",
+            "url": "https://ich.unesco.org/en/RL/artisanal-processes-and-plant-fibers-techniques-for-talcos-crinejas-and-pintas-weaving-of-the-pintao-hat-01272",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "UNESCO reconoce al sombrero pintao patrimonio inmaterial de la humanidad (titre descriptif)",
+            "editeur": "Panamá América",
+            "url": "https://www.panamaamerica.com.pa/provincias/unesco-reconoce-al-sombrero-pintao-patrimonio-inmaterial-de-la-humanidad-1090612",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Le Smithsonian Magazine rappelle que Theodore Roosevelt portait un chapeau équatorien lors de sa visite du chantier du canal de Panama en 1906, ce qui lança une mode et fixa le nom. D'autres sources font remonter le nom plus tôt, aux voyageurs de la ruée vers l'or qui l'achetaient sur l'isthme.",
+        "sources": [
+          {
+            "titre": "The Real Panama Hat (titre descriptif)",
+            "editeur": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/travel/the-real-panama-hat-180980525/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Are Panama Hats Really From Panama?",
+            "editeur": "WorldAtlas",
+            "url": "https://worldatlas.com/articles/are-panama-hats-really-from-panama.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Panama (titre descriptif)",
+        "editeur": "Dictionnaire de l'Académie française, 9e édition",
+        "url": "https://www.dictionnaire-academie.fr/article/A9P0258",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-origine-jean",
+    "format": "qui-dit-quoi",
+    "categorie": "societe",
+    "sousCategorie": "Mode et luxe",
+    "difficulte": 2,
+    "question": "D'où vient le jean ? Chaque pays met en avant une origine différente. Laquelle ?",
+    "regards": [
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "reponse": "La toile bleue des Génois",
+        "recit": "Gênes présente ses « Teli della Passione », toiles de lin teintes à l'indigo du XVIe siècle conservées au Musée diocésain, comme les ancêtres du jean. Le portail touristique italien rattache le mot « jeans » à « Gênes », le nom français de la ville.",
+        "sources": [
+          {
+            "titre": "The blue of Genoa (titre descriptif)",
+            "editeur": "Musei di Genova",
+            "url": "https://museidigenova.it/en/blue-genoa",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La storia dei jeans (titre descriptif)",
+            "editeur": "Italia.it (ENIT)",
+            "url": "https://www.italia.it/it/liguria/cosa-fare/la-storia-dei-jeans",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "La serge de Nîmes, d'où « denim »",
+        "recit": "Nîmes revendique la serge de Nîmes, dont le nom aurait donné « denim ». La ville a consacré en 2025 une exposition au jean, « Jean, un vêtement sous toutes ses coutures », et le musée du Vieux Nîmes conserve des échantillons de cette toile.",
+        "sources": [
+          {
+            "titre": "Présentation saison textile des lieux culturels (titre descriptif)",
+            "editeur": "Ville de Nîmes",
+            "url": "https://nimes.fr/fileadmin/mediatheque/nimes/espace-presse/dossier-presse/2025/04-avril/presentation-saison-textile-lieux-culturels.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Nîmes, le berceau du jean Denim",
+            "editeur": "Le Routard",
+            "url": "https://www.routard.com/fr/mag/actu/a/nimes-le-berceau-du-jean-denim",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "Le brevet Strauss et Davis de 1873",
+        "recit": "Le 20 mai 1873, Levi Strauss et le tailleur Jacob Davis obtiennent le brevet américain n° 139 121 pour des pantalons de travail renforcés par des rivets de métal. Le 150e anniversaire du jean a été célébré en 2023.",
+        "sources": [
+          {
+            "titre": "Levi Strauss and Jacob Davis receive patent for blue jeans",
+            "editeur": "History.com",
+            "url": "https://www.history.com/this-day-in-history/may-20/levi-strauss-and-jacob-davis-receive-patent-for-blue-jeans",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Durable and enduring, blue jeans turn 150",
+            "editeur": "NPR",
+            "url": "https://www.npr.org/2023/05/21/1177391804/blue-jeans-were-invented-150-years-ago-this-week",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "La réponse dépend de ce qu'on appelle « jean ». Le mot renverrait à Gênes et « denim » à Nîmes, mais ces filiations sont discutées : la serge de Nîmes semble avoir été tissée en laine et soie, alors que le denim actuel est en coton, et le lien direct entre les toiles génoises du XVIe siècle et le jean relève d'une tradition locale plus que d'une chaîne documentée. Le pantalon riveté breveté en 1873 aux États-Unis est, lui, bien daté.",
+      "sources": [
+        {
+          "titre": "Jeans",
+          "editeur": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Jeans",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Where jeans and denim come from – the clues are in the names",
+          "editeur": "South China Morning Post",
+          "url": "https://amp.scmp.com/magazines/post-magazine/short-reads/article/3260788/where-jeans-and-denim-come-clues-are-names",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-motif-cachemire",
+    "format": "qui-dit-quoi",
+    "categorie": "societe",
+    "sousCategorie": "Mode et luxe",
+    "difficulte": 2,
+    "question": "Le motif en forme de goutte à la pointe recourbée, très présent sur les châles et les foulards, porte des noms différents selon les pays. Lequel dans chaque pays ?",
+    "regards": [
+      {
+        "pays": "Iran",
+        "code": "IR",
+        "reponse": "Boteh, « buisson »",
+        "recit": "En persan, le motif s'appelle boteh (بوته), « buisson ». Les sources le font remonter à l'Iran préislamique ; une hypothèse, présentée comme telle par l'université d'Oxford, y voit la stylisation d'un cyprès.",
+        "sources": [
+          {
+            "titre": "From Buteh To Paisley",
+            "editeur": "Textile Research Centre, Leiden",
+            "url": "https://trc-leiden.nl/trc-digital-exhibition/index.php/from-buteh-to-paisley/item/265-3-history-of-the-paisley-motif",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Case 04: the paisley (titre descriptif)",
+            "editeur": "Université d'Oxford",
+            "url": "https://dev-globalcapitalism.web.ox.ac.uk/sites/default/files/globalcapitalism/documents/media/case_04_-_the_paisley_0.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni (Écosse)",
+        "code": "GB",
+        "reponse": "Paisley, nom d'une ville",
+        "recit": "Au XIXe siècle, les tisserands de Paisley, dans le Renfrewshire, produisent tant de copies de châles du Cachemire que le motif prend le nom de la ville en anglais. Le musée de Paisley possède la plus grande collection de châles paisley au monde. L'université Heriot-Watt rappelle qu'Édimbourg tissait de tels châles plus de 40 ans avant Paisley.",
+        "sources": [
+          {
+            "titre": "Paisley Museum textiles collection (titre descriptif)",
+            "editeur": "OneRen (Renfrewshire)",
+            "url": "https://www.oneren.org/culture/paisley-museum/collections/textiles/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Edinburgh was weaving Paisley shawls 40 years before Paisley, a new exhibition shows",
+            "editeur": "Heriot-Watt University",
+            "url": "https://www.hw.ac.uk/news/2024/edinburgh-was-weaving-paisley-shawls-40-years-before-paisley-a-new-exhibition-shows",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Motif cachemire",
+        "recit": "En français, on parle de motif « cachemire » ou de « palme », en souvenir des châles du Cachemire devenus à la mode sous l'Empire.",
+        "sources": [
+          {
+            "titre": "From Buteh To Paisley",
+            "editeur": "Textile Research Centre, Leiden",
+            "url": "https://trc-leiden.nl/trc-digital-exhibition/index.php/from-buteh-to-paisley/item/264-2-but-what-is-paisley",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Exposition universelle (fiche tissu, titre descriptif)",
+            "editeur": "Pierre Frey",
+            "url": "https://pierrefrey.com/fr/tissus/B7611002-exposition-universelle/pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Azerbaïdjan",
+        "code": "AZ",
+        "reponse": "Buta, motif des tapis",
+        "recit": "En Azerbaïdjan, la buta orne tapis, textiles et bâtiments. Le musée national du tapis de Bakou conserve par exemple des tapis « Shabalid-Buta ».",
+        "sources": [
+          {
+            "titre": "Shabalid-Buta carpet",
+            "editeur": "Musée national du tapis d'Azerbaïdjan",
+            "url": "https://azcarpetmuseum.az/en/single/1022",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Buta (ornament)",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Buta_(ornament)",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Tous ces noms désignent le même motif ; chacun est l'usage courant de sa langue. Les sources s'accordent sur une origine persane, puis une diffusion par les châles du Cachemire. La ville écossaise de Paisley n'a pas inventé le motif : elle l'a reproduit à grande échelle au XIXe siècle, au point de lui donner son nom en anglais. L'origine exacte de la forme reste discutée.",
+      "sources": [
+        {
+          "titre": "Case 04: the paisley (titre descriptif)",
+          "editeur": "Université d'Oxford",
+          "url": "https://dev-globalcapitalism.web.ox.ac.uk/sites/default/files/globalcapitalism/documents/media/case_04_-_the_paisley_0.pdf",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Paisley (design)",
+          "editeur": "Wikipédia (en)",
+          "url": "https://en.wikipedia.org/wiki/Paisley_(design)",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vf-notaire-notary-public",
+    "format": "vrai-faux-selon",
+    "categorie": "societe",
+    "sousCategorie": "Métiers",
+    "difficulte": 2,
+    "affirmation": "Un notary public américain est, comme un notaire français, un juriste de formation.",
+    "enFrance": "En France, le notaire est un officier public nommé par le garde des Sceaux. Il faut un master de droit, puis un diplôme de notariat : environ sept ans d'études après le bac.",
+    "verdict": "faux",
+    "explication": "Aux États-Unis, le notary public est un agent commissionné par l'État, le plus souvent par le secrétaire d'État. Son rôle principal est de vérifier l'identité des signataires. Dans la majorité des États, aucune formation n'est exigée, selon une prise de position de la National Notary Association. Il n'a pas le droit de donner des conseils juridiques, sauf s'il est aussi avocat. La confusion avec le « notario público » d'Amérique latine, qui est un juriste, est si fréquente que des États comme la Pennsylvanie mettent en garde contre les fraudes qu'elle permet.",
+    "regards": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Selon une prise de position de la National Notary Association, dans la majorité des États, les notaires ne reçoivent aucune formation ; l'association précise aussi qu'un notaire ne peut ni rédiger d'actes juridiques ni conseiller s'il n'est pas aussi avocat. La Pennsylvanie avertit : un notary n'est pas un avocat, contrairement au notario público de nombreux pays hispanophones.",
+        "sources": [
+          {
+            "titre": "Mandatory education (prise de position, titre descriptif)",
+            "editeur": "National Notary Association",
+            "url": "https://www.nationalnotary.org/file%20library/nna/knowledge%20center/outside%20pdfs/mandatory_education.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Case For Education (titre descriptif)",
+            "editeur": "National Notary Association",
+            "url": "https://www.nationalnotary.org/bulletin/bulletin_articles/a_notarys_point_of_view.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Notaries vs Notario Público - Know the Difference",
+            "editeur": "Pennsylvania Department of State",
+            "url": "https://www.pa.gov/agencies/dos/programs/notaries/notario-fraud",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Avoid unauthorized practice of law (titre descriptif)",
+            "editeur": "National Notary Association",
+            "url": "https://www.nationalnotary.org/knowledge-center/tips-tutorials/avoid-unauthorized-practice-of-law",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le notaire est un officier public et ministériel, investi de l'autorité publique, qui agit pour le compte de l'État. Depuis 2023, la formation passe par le diplôme d'études supérieures du notariat (DESN), préparé en deux ans en alternance après un master de droit.",
+        "sources": [
+          {
+            "titre": "Devenir notaire",
+            "editeur": "Conseil supérieur du notariat (notaires.fr)",
+            "url": "https://www.notaires.fr/fr/metier/devenir-notaire",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Notaire (fiche métier)",
+            "editeur": "Onisep",
+            "url": "https://www.onisep.fr/ressources/univers-metier/metiers/notaire",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Quel est le rôle d'un notaire ? (titre descriptif)",
+            "editeur": "Vie-publique.fr",
+            "url": "https://www.vie-publique.fr/fiches/38275-quel-est-le-role-dun-notaire",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-titre-ingenieur",
+    "format": "qui-dit-quoi",
+    "categorie": "societe",
+    "sousCategorie": "Métiers",
+    "difficulte": 3,
+    "question": "Qui a le droit de se dire « ingénieur » ? La loi répond différemment selon les pays. Que prévoit-elle dans chacun ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Seul « ingénieur diplômé » est protégé",
+        "recit": "La profession d'ingénieur n'est pas réglementée, rappelle l'Onisep : on peut exercer des fonctions d'ingénieur sans diplôme. Seul le titre d'« ingénieur diplômé » est protégé, depuis la loi du 10 juillet 1934 qui a créé la Commission des titres d'ingénieur (CTI).",
+        "sources": [
+          {
+            "titre": "Le titre d'ingénieur (titre descriptif)",
+            "editeur": "Onisep",
+            "url": "https://www.onisep.fr/orientation/l-enseignement-superieur/quelle-reconnaissance-pour-les-diplomes-du-superieur/le-titre-d-ingenieur",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Question écrite sur le titre d'ingénieur (titre descriptif)",
+            "editeur": "Assemblée nationale",
+            "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE11247.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Québec",
+        "code": "CA",
+        "reponse": "Réservé aux membres d'un ordre",
+        "recit": "Au Québec, le titre « ingénieur » (et les abréviations « ing. » et « Eng. ») est réservé aux membres de l'Ordre des ingénieurs du Québec. Son usurpation est une infraction pénale, et l'Ordre publie les décisions rendues.",
+        "sources": [
+          {
+            "titre": "Loi sur les ingénieurs",
+            "editeur": "Ingénieurs Canada (texte de la loi québécoise)",
+            "url": "https://engineerscanada.ca/sites/default/files/Quebec/Loi-sur-les-ingeniuers.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Illegal practice and improper use of the title « engineer »",
+            "editeur": "Ordre des ingénieurs du Québec",
+            "url": "https://www.oiq.qc.ca/en/general-public/protection-of-the-public/decisions-and-rulings/penal-decisions/page/2",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "reponse": "Réservé aux diplômés du supérieur",
+        "recit": "La dénomination « Ingenieur » est protégée par des lois sur les ingénieurs (Ingenieurgesetze) propres à chacun des 16 Länder. En Bade-Wurtemberg, la loi exige un cursus d'au moins trois ans dans l'enseignement supérieur, à dominante scientifique ou technique.",
+        "sources": [
+          {
+            "titre": "Ingenieurgesetze: Wann ist ein Ingenieur ein Ingenieur? (titre descriptif)",
+            "editeur": "ingenieur.de (VDI Verlag)",
+            "url": "https://www.ingenieur.de/karriere/arbeitsrecht/ingenieurgesetze-wann-ist-ein-ingenieur-ein-ingenieur/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Führen der Berufsbezeichnung Ingenieurin oder Ingenieur - Berufsanerkennung beantragen",
+            "editeur": "Ville de Karlsruhe (service-bw)",
+            "url": "https://web1.karlsruhe.de/service/Buergerdienste/leistung.php?id=6001989",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Ingenieurgesetz Baden-Württemberg (titre descriptif)",
+            "editeur": "umwelt-online",
+            "url": "https://umwelt-online.de/recht/bau/laender/bw/ingg.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Les trois régimes sont attestés par les textes de chaque pays ; la réponse dépend de ce que la loi protège. La France protège un diplôme, le Québec réserve le titre aux membres d'un ordre professionnel, l'Allemagne réserve la dénomination aux diplômés d'études supérieures scientifiques ou techniques.",
+      "sources": [
+        {
+          "titre": "Le titre d'ingénieur (titre descriptif)",
+          "editeur": "Onisep",
+          "url": "https://www.onisep.fr/orientation/l-enseignement-superieur/quelle-reconnaissance-pour-les-diplomes-du-superieur/le-titre-d-ingenieur",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Monitoring Illegal Practice",
+          "editeur": "Ordre des ingénieurs du Québec",
+          "url": "https://www.oiq.qc.ca/en/general-public/protection-of-the-public/reporting-illegal-practice-of-engineering/",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dp-dabbawala",
+    "format": "devine-pays",
+    "categorie": "societe",
+    "sousCategorie": "Métiers",
+    "difficulte": 1,
+    "consigne": "Dans quel pays exercent les livreurs qui portent ce nom ? Chaque jour, ils apportent au bureau les gamelles de repas préparées chez les clients ou au restaurant, puis les rapportent.",
+    "extrait": "« Dabbawala »",
+    "choix": [
+      "Pakistan",
+      "Bangladesh",
+      "Inde",
+      "Sri Lanka"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les dabbawalas de Mumbai livrent chaque jour des repas chauds aux employés de bureau, avec un système peu technologique qui s'appuie en partie sur les trains. Selon leur propre récit, le service a commencé en 1890. Leur organisation est étudiée par les écoles de commerce, en Inde comme à Harvard ou au MIT. La MIT Sloan Management Review évoque plus de 170 000 repas livrés par jour, avec un taux d'erreur très faible.",
+    "regards": [
+      {
+        "pays": "Inde",
+        "code": "IN",
+        "recit": "La revue de l'Indian Institute of Management de Bangalore a consacré dès 2001 un article à ce « système de livraison de repas efficace ». L'organisation des dabbawalas est fédérée par le Nutan Mumbai Tiffin Box Suppliers Charity Trust, étudié par l'anthropologue Sara Roncaglia.",
+        "sources": [
+          {
+            "titre": "An Efficient Real-world Food Delivery System",
+            "editeur": "IIMB Management Review",
+            "url": "https://www.iimb.ac.in/imr/previous-issues/Efficient-Real-dec-2001.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Nutan Mumbai Tiffin Box Suppliers Charity Trust: The Shaping of Dabbawala Relations",
+            "editeur": "Open Book Publishers",
+            "url": "https://books.openbookpublishers.com/10.11647/obp.0031/12_Chapter3.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Les écoles de commerce américaines présentent les dabbawalas comme un modèle de logistique sobre. Un dabbawala cité par Wharton fait remonter le métier à 1890, avec « un client et une gamelle ».",
+        "sources": [
+          {
+            "titre": "India's Dabbawalas: Low-Tech Role Models for Business",
+            "editeur": "MIT Sloan Management Review",
+            "url": "https://sloanreview.mit.edu/article/indias-dabbawalas-low-tech-role-models-for-business/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "A Student Draws Inspiration from the Dabbawalas of Mumbai",
+            "editeur": "Wharton Global Youth",
+            "url": "https://globalyouth.wharton.upenn.edu/articles/a-student-draws-inspiration-from-the-dabbawalas-of-mumbai/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "What Harvard learned studying India's lunch box delivery system (titre descriptif)",
+            "editeur": "The World (PRX)",
+            "url": "https://theworld.org/stories/2014/04/16/what-harvard-learned-studying-indias-lunch-box-delivery-system-0",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-homme-sage-femme",
+    "format": "vrai-faux-selon",
+    "categorie": "societe",
+    "sousCategorie": "Métiers",
+    "difficulte": 2,
+    "affirmation": "En France, un homme qui exerce le métier de sage-femme porte officiellement le titre de « maïeuticien ».",
+    "enFrance": "Le mot « maïeuticien » circule comme masculin de « sage-femme » : l'Académie française l'avait proposé lors de l'ouverture du métier aux hommes, et une réponse ministérielle le cite encore.",
+    "verdict": "faux",
+    "explication": "La loi du 19 mai 1982 a ouvert la profession aux hommes, sous l'impulsion d'une directive européenne sur l'égalité professionnelle. Le Conseil d'État a écarté les nouvelles dénominations proposées, dont « maïeuticien ». Le titre légal reste donc « sage-femme » pour les deux sexes ; « maïeuticien » n'est qu'un terme d'usage.",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Selon les réponses ministérielles publiées par l'Assemblée nationale, les hommes, comme les femmes, portent le titre de « sage-femme » ; « maïeuticien » est proposé mais n'a pas de valeur légale.",
+        "sources": [
+          {
+            "titre": "Question écrite sur la dénomination des hommes sages-femmes (titre descriptif)",
+            "editeur": "Assemblée nationale (12e législature)",
+            "url": "https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE760.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Question écrite sur la profession de sage-femme (titre descriptif)",
+            "editeur": "Assemblée nationale (14e législature)",
+            "url": "https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE29006.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le Sex Discrimination Act de 1975 étend aux hommes, à partir du 1er janvier 1976, les dispositions du Midwives Act de 1951, avec une période de transition limitée à quelques centres de formation. En mars 1983, le gouvernement annonce la levée des restrictions à partir du 1er septembre 1983, tout en garantissant aux femmes le droit de choisir une sage-femme.",
+        "sources": [
+          {
+            "titre": "Male Midwives, HC Deb 16 March 1983",
+            "editeur": "Hansard (Parlement britannique)",
+            "url": "https://api.parliament.uk/historic-hansard/written_answers/1983/mar/16/male-midwives",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Male Midwives, HC Deb 21 April 1978",
+            "editeur": "Hansard (Parlement britannique)",
+            "url": "https://api.parliament.uk/historic-hansard/written-answers/1978/apr/21/male-midwives",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-nom-epoux-japon",
+    "format": "qcm",
+    "categorie": "societe",
+    "sousCategorie": "Prénoms",
+    "difficulte": 2,
+    "question": "Au Japon, que prévoit l'article 750 du Code civil pour le nom de famille des époux ?",
+    "choix": [
+      "Chacun garde obligatoirement son nom",
+      "L'épouse prend obligatoirement le nom du mari",
+      "Les époux accolent leurs deux noms",
+      "Ils prennent un nom commun : celui du mari ou de la femme"
+    ],
+    "bonneReponse": 3,
+    "explication": "Au moment du mariage, les époux choisissent un nom commun, celui de l'un ou de l'autre. Le ministère de la Justice précise que le droit actuel n'admet pas de « système optionnel de noms séparés ». La Cour suprême a jugé cette règle conforme à la Constitution en 2015, puis de nouveau en 2021, tout en renvoyant la question au Parlement. Des projets de réforme ont été préparés depuis 1996 sans aboutir ; selon Fortune, aucun n'avait été adopté en septembre 2026.",
+    "ailleurs": [
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Le ministère de la Justice appelle la réforme débattue « système optionnel de noms séparés pour les époux » (選択的夫婦別氏制度) ; on parle couramment de fūfu bessei (夫婦別姓), « noms séparés des époux ». Des projets de loi préparés en 1996 et 2010 n'ont pas été soumis au Parlement.",
+        "sources": [
+          {
+            "titre": "選択的夫婦別氏制度について (titre descriptif)",
+            "editeur": "Ministère de la Justice du Japon",
+            "url": "https://www.moj.go.jp/MINJI/minji36.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Judgments of the Supreme Court (2015, Grand Bench)",
+            "editeur": "Cour suprême du Japon",
+            "url": "https://www.courts.go.jp/app/hanrei_en/detail?id=1435",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Top court surname ruling (titre descriptif)",
+            "editeur": "The Japan Times",
+            "url": "https://www.japantimes.co.jp/news/2021/06/23/national/crime-legal/top-court-surname-ruling/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Québec",
+        "code": "CA",
+        "recit": "À l'inverse, l'article 393 du Code civil du Québec dispose que « chacun des époux conserve, en mariage, son nom ». La règle, en vigueur depuis 1981, visait à mettre fin à l'usage de l'épouse qui prend le nom du mari.",
+        "sources": [
+          {
+            "titre": "Nom des époux",
+            "editeur": "Gouvernement du Québec",
+            "url": "https://www.quebec.ca/famille-et-soutien-aux-personnes/mariage-union/mariage/nom-epoux",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Règlement relatif au mariage (CCQ, r. 3.1)",
+            "editeur": "LégisQuébec",
+            "url": "https://www.legisquebec.gouv.qc.ca/en/document/cr/ccq,%20r.%203.1",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Article sur l'entrée en vigueur du droit de la famille (1981) (titre descriptif)",
+            "editeur": "Revue générale de droit (Érudit)",
+            "url": "https://erudit.org/en/revue/rgd/1982/v13/n1/1059390ar.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Solidarité et famille, Québec (titre descriptif)",
+            "editeur": "Association Henri Capitant",
+            "url": "https://www.henricapitant.org/wp-content/uploads/2022/04/Solidarite-et-Famille-Quebec.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le mariage ne change pas le nom de famille. Chaque époux peut seulement porter le nom de l'autre, ou les deux accolés, à titre de nom d'usage.",
+        "sources": [
+          {
+            "titre": "Nom d'usage : utilisation du nom de sa femme ou de son mari",
+            "editeur": "Service-public.fr",
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1091",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Différence entre nom de famille et nom d'usage (titre descriptif)",
+            "editeur": "Justice.fr",
+            "url": "https://www.justice.fr/fiche/difference-entre-nom-famille-nom-usage",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Japan's married couples same surname law (titre descriptif)",
+        "editeur": "Fortune",
+        "url": "https://fortune.com/2026/09/03/japan-married-couples-same-surname-law-matchmakers-pair-singles-with-matching-last-names-article-750-birth-rate-decline/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Japan Govt Unable to Introduce Maiden Name Bill for Now",
+        "editeur": "Jiji Press via Adnkronos",
+        "url": "https://english.adnkronos.com/2026/05/13/japan-govt-unable-to-introduce-maiden-name-bill-for-now/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-ordre-apellidos-espagne",
+    "format": "qcm",
+    "categorie": "societe",
+    "sousCategorie": "Prénoms",
+    "difficulte": 3,
+    "question": "En Espagne, l'enfant porte deux noms de famille. Depuis le 30 juin 2017, si les parents ne s'accordent pas sur leur ordre, que se passe-t-il ?",
+    "choix": [
+      "Le nom du père passe d'office en premier",
+      "Les deux noms sont classés par ordre alphabétique",
+      "L'officier de l'état civil décide selon l'intérêt de l'enfant",
+      "Le nom de la mère passe d'office en premier"
+    ],
+    "bonneReponse": 2,
+    "explication": "La loi 20/2011 sur l'état civil (article 49), entrée en vigueur sur ce point le 30 juin 2017, a supprimé la priorité automatique du nom paternel. En cas de désaccord, l'officier de l'état civil demande aux parents de choisir sous trois jours. À défaut, il fixe l'ordre en fonction de l'intérêt supérieur de l'enfant. La solution a été critiquée par une partie de la doctrine et saluée par d'autres auteurs comme la fin d'une discrimination.",
+    "ailleurs": [
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "recit": "Avant cette réforme, à défaut de choix des parents, le premier nom de l'enfant était celui du père. Le Tribunal suprême avait déjà fait prévaloir l'intérêt de l'enfant dans des affaires antérieures.",
+        "sources": [
+          {
+            "titre": "Ley 20/2011, de 21 de julio, del Registro Civil (texte consolidé)",
+            "editeur": "BOE",
+            "url": "https://boe.es/buscar/pdf/2011/BOE-A-2011-12628-consolidado.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "El Congreso ratifica que será el funcionario del Registro el que decida el orden de apellidos en caso de desacuerdo (titre descriptif)",
+            "editeur": "El Derecho",
+            "url": "https://elderecho.com/el-congreso-ratifica-que-sera-el-funcionario-del-registro-el-que-decida-el-orden-de-apellidos-en-caso-de-desacuerdo",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "El TS ordena que, por interés del menor, el primer apellido de un niño sea el de la madre y no el del padre (titre descriptif)",
+            "editeur": "Noticias Jurídicas",
+            "url": "https://noticias.juridicas.com/actualidad/noticias/9197-el-ts-ordena-que-por-interes-del-menor-el-primer-apellido-de-un-nino-sea-el-de-la-madre-y-no-el-del-padre-/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "En France, les parents choisissent le nom du père, celui de la mère ou les deux accolés. Si l'un d'eux signale son désaccord à l'officier d'état civil, l'enfant reçoit les deux noms accolés dans l'ordre alphabétique.",
+        "sources": [
+          {
+            "titre": "Choix du nom de famille d'un enfant par son père et sa mère",
+            "editeur": "Service-public.fr",
+            "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10506",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Choix du nom de famille de l'enfant par le père et la mère (titre descriptif)",
+            "editeur": "Justice.fr",
+            "url": "https://www.justice.fr/fiche/choix-nom-famille-enfantpar-pere-mere",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-liste-prenoms-portugal",
+    "format": "devine-pays",
+    "categorie": "societe",
+    "sousCategorie": "Prénoms",
+    "difficulte": 2,
+    "consigne": "Dans quel pays l'état civil tient-il cette liste officielle, établie à partir des demandes d'avis sur de nouveaux prénoms ?",
+    "extrait": "« Vocabulaire admis et non admis comme prénoms »",
+    "original": "Vocábulos admitidos e não admitidos como nomes próprios",
+    "choix": [
+      "Brésil",
+      "Portugal",
+      "Espagne",
+      "Italie"
+    ],
+    "bonneReponse": 1,
+    "explication": "Au Portugal, l'Institut des registres et du notariat (IRN) publie une liste de vocables admis et non admis comme prénoms, issue des décisions rendues sur les demandes. Le Code de l'état civil (article 103) exige notamment des prénoms portugais, ou adaptés graphiquement et phonétiquement à la langue portugaise. Au Brésil, autre pays lusophone, la règle est différente : l'officier d'état civil refuse seulement les prénoms qui exposeraient l'enfant au ridicule.",
+    "regards": [
+      {
+        "pays": "Portugal",
+        "code": "PT",
+        "recit": "Le portail officiel gov.pt signale l'existence de la liste, « qui résulte des décisions rendues sur les consultations formulées ». Un arrêt rappelle que l'article 103 du Code de l'état civil exige des prénoms de l'onomastique nationale ou adaptés au portugais.",
+        "sources": [
+          {
+            "titre": "Pedir a atribuição de nome no nascimento",
+            "editeur": "gov.pt",
+            "url": "https://www.gov.pt/servicos/pedir-a-atribuicao-de-nome-no-nascimento",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Decreto-Lei n.º 131/95 (Código do Registo Civil) (titre descriptif)",
+            "editeur": "Diário da República",
+            "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1995-521238",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Planeamento Linguístico e Norma Onomástica em Portugal",
+            "editeur": "Fondation Anna Lindh",
+            "url": "https://annalindhfoundation.org/sites/default/files/2024-03/Planeamento%20Lingui%CC%81stico%20e%20Norma%20Onoma%CC%81stica%20em%20Portugal.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Brésil",
+        "code": "BR",
+        "recit": "L'article 55 de la loi 6.015/1973 sur les registres publics interdit à l'officier d'enregistrer des prénoms « susceptibles d'exposer au ridicule » leur porteur. Depuis la loi 14.382/2022, si les parents contestent le refus, l'officier soumet le cas au juge.",
+        "sources": [
+          {
+            "titre": "Lei 6.015/1973, art. 55 (titre descriptif)",
+            "editeur": "LegJur",
+            "url": "https://www.legjur.com/legislacao/art/lei_00060151973-55",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Cartórios podem negar o registro de nomes no Brasil? (titre descriptif)",
+            "editeur": "Migalhas",
+            "url": "https://www.migalhas.com.br/depeso/381695/cartorios-podem-negar-o-registro-de-nomes-no-brasil",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
   }
 ]

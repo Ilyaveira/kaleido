@@ -1442,5 +1442,951 @@
         "verification": "extrait"
       }
     ]
+  },
+  {
+    "id": "qcm-obelisque-aksoum",
+    "format": "qcm",
+    "categorie": "geographie",
+    "sousCategorie": "Monuments et sites",
+    "difficulte": 2,
+    "question": "En 2005, l'Italie rend à l'Éthiopie un monument emporté à Rome en 1937, sous Mussolini. Lequel ?",
+    "choix": [
+      "Une église rupestre de Lalibela",
+      "L'obélisque (stèle) d'Aksoum",
+      "Le château de Fasilidas à Gondar",
+      "La statue équestre de Ménélik II"
+    ],
+    "bonneReponse": 1,
+    "explication": "La stèle, haute de 24 mètres et lourde d'environ 150 tonnes selon l'UNESCO, avait été transportée à Rome en 1937 par les troupes de Mussolini. Deux accords italo-éthiopiens, en 1956 et 1997, prévoyaient déjà son retour. En avril 2005, après une médiation de l'UNESCO, l'Italie la renvoie en trois blocs, par avion, et finance l'opération. La stèle est remontée à Aksoum sous la conduite de l'UNESCO : le dernier bloc est remis en place le 31 juillet 2008.",
+    "ailleurs": [
+      {
+        "pays": "Éthiopie",
+        "code": "ET",
+        "recit": "Le retour est fêté comme une réparation. À l'arrivée de l'avion à Aksoum, en avril 2005, le ministre de la Culture Teshome Toga parle d'un « moment historique pour tous les Éthiopiens ». Le patriarche de l'Église orthodoxe éthiopienne, Abune Paulos, déclare : « Justice a été rendue ». Des milliers d'habitants d'Aksoum défilent pour escorter les blocs.",
+        "sources": [
+          {
+            "titre": "Ethiopia gets back first bit of obelisk",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2005/4/19/ethiopia-gets-back-first-bit-of-obelisk",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Thousands of Ethiopians march in Axum to escort the ancient Obelisk",
+            "editeur": "Voice of America",
+            "url": "https://www.voanews.com/a/a-13-2005-04-25-voa60-66380557/547668.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "recit": "L'Italie s'était engagée à rendre la stèle par des accords bilatéraux de 1956 et de 1997. Une dépêche de l'agence AGI, publiée en 2026 dans l'espace du ministère italien des Affaires étrangères, rappelle que la restitution de 2005 s'est achevée par la remise en place de l'obélisque en 2008.",
+        "sources": [
+          {
+            "titre": "Rome, restitution à l'Éthiopie (titre descriptif)",
+            "editeur": "AGI pour le ministère italien des Affaires étrangères",
+            "url": "https://www.agi.it/maeci/fr/news/2026-06-05/rome-restitution-ethiopie-37399794/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Retour de l'obélisque d'Axoum (actualité n° 116)",
+        "editeur": "UNESCO, Centre du patrimoine mondial",
+        "url": "https://whc.unesco.org/fr/actualites/116/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "UNESCO news 116 (Axum obelisk)",
+        "editeur": "UNESCO, World Heritage Centre",
+        "url": "https://whc.unesco.org/en/news/116",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Réinstallation de l'obélisque d'Axoum (actualité n° 458)",
+        "editeur": "UNESCO, Centre du patrimoine mondial",
+        "url": "https://whc.unesco.org/fr/actualites/458/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-statue-liberte-egypte",
+    "format": "vrai-faux-selon",
+    "categorie": "geographie",
+    "sousCategorie": "Monuments et sites",
+    "difficulte": 2,
+    "affirmation": "La statue de la Liberté a d'abord été imaginée pour l'Égypte.",
+    "enFrance": "Dans sa notice d'œuvre consacrée à la « Liberté » de Bartholdi, le musée d'Orsay présente la statue comme un « cadeau du peuple français au peuple américain pour le centième anniversaire de l'Indépendance des États-Unis en 1876 ».",
+    "verdict": "nuance",
+    "explication": "En 1869, Bartholdi propose au khédive Ismaïl un phare colossal pour l'entrée du canal de Suez, à Port-Saïd : une paysanne égyptienne (fellah) portant une torche, « L'Égypte (ou le Progrès) apportant la lumière à l'Asie ». Le khédive refuse, notamment pour son coût. Quelques années plus tard, Bartholdi conçoit la statue de New York, inaugurée le 28 octobre 1886. Des historiens voient une parenté entre les esquisses des deux projets. Mais ce sont deux projets distincts, et d'autres modèles sont cités, comme la déesse romaine Libertas. Dire que la statue « était égyptienne » va donc trop loin.",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le musée d'Orsay présente l'œuvre comme un cadeau du peuple français pour le centenaire de l'indépendance américaine (1876). L'idée est attribuée au juriste Édouard Laboulaye. La statue n'est finalement inaugurée qu'en 1886.",
+        "sources": [
+          {
+            "titre": "Liberté (notice d'œuvre)",
+            "editeur": "Musée d'Orsay",
+            "url": "https://www.musee-orsay.fr/fr/oeuvres/liberte-4813",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "28 octobre 1886",
+            "editeur": "Hérodote.net",
+            "url": "https://www.herodote.net/28_octobre_1886-evenement-18861028.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Le National Park Service, qui gère le monument, raconte dans sa biographie de Bartholdi que le sculpteur avait présenté au khédive une figurine de phare colossal représentant une paysanne égyptienne, « Egypt (or Progress) Carrying the Light to Asia », et que le khédive l'avait rejetée.",
+        "sources": [
+          {
+            "titre": "Frédéric-Auguste Bartholdi",
+            "editeur": "National Park Service",
+            "url": "https://www.nps.gov/stli/learn/historyculture/fr%C3%A9d%C3%A9ric-auguste-bartholdi.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Statue of Liberty was originally a Muslim woman (titre descriptif)",
+            "editeur": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/smart-news/statue-liberty-was-originally-muslim-woman-180957377/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Égypte",
+        "code": "EG",
+        "recit": "La presse égyptienne présente volontiers la statue comme une « paysanne égyptienne » destinée à Port-Saïd. Le quotidien El Watan rapporte que le gouvernement du Premier ministre Moustafa Madbouli a indiqué que l'Égypte avait renoncé au projet faute de moyens pour financer une statue aussi grande.",
+        "sources": [
+          {
+            "titre": "الحكومة: مصر رفضت تمثال الحرية قبل تصنيعه لأمريكا بسبب تكلفته",
+            "editeur": "El Watan News (Égypte)",
+            "url": "https://www.elwatannews.com/news/details/4038275",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "تمثال الحرية.. من مصر إلى أمريكا.. ابنة الأقصر تهدى العالم",
+            "editeur": "Youm7 (Égypte)",
+            "url": "https://www.youm7.com/3719504",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Statue of Liberty inspired by Arab woman (titre descriptif)",
+        "editeur": "The Times of Israel (dépêche PTI)",
+        "url": "https://www.timesofisrael.com/statue-of-liberty-inspired-by-arab-woman/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The Statue of Liberty’s Egyptian origins",
+        "editeur": "Engelsberg Ideas",
+        "url": "https://engelsbergideas.com/notebook/the-statue-of-libertys-egyptian-origins/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-toblerone-cervin",
+    "format": "qcm",
+    "categorie": "geographie",
+    "sousCategorie": "Entreprises et marques (hors mode)",
+    "difficulte": 2,
+    "question": "En 2023, pourquoi le Cervin disparaît-il de l'emballage du Toblerone ?",
+    "choix": [
+      "La commune de Zermatt réclamait des droits sur l'image du sommet",
+      "Une partie de la production part en Slovaquie, et la loi suisse réserve les symboles nationaux aux produits suisses",
+      "L'Italie contestait l'image d'un sommet situé sur la frontière",
+      "La marque voulait un logo lisible sur les écrans de téléphone"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le propriétaire américain de la marque, Mondelez, annonce en 2023 qu'une partie de la production quittera Berne pour Bratislava, en Slovaquie. Or la législation suisse dite « Swissness », en vigueur depuis 2017, interdit les symboles nationaux sur des produits qui ne sont pas majoritairement fabriqués en Suisse. Le Cervin est donc remplacé par une montagne stylisée, et la mention « of Switzerland » est modifiée. L'ours caché dans le logo, lui, reste.",
+    "ailleurs": [
+      {
+        "pays": "Suisse",
+        "code": "CH",
+        "recit": "Swissinfo, le service international de la SSR, explique que la loi « Swissness » de 2017 exige, pour un aliment « suisse », 80 % de matières premières suisses (100 % pour le lait). Le Cervin et la mention « made in Switzerland » disparaissent donc des barres fabriquées hors de Suisse.",
+        "sources": [
+          {
+            "titre": "Matterhorn to disappear from Toblerone chocolate bars",
+            "editeur": "Swissinfo (SSR)",
+            "url": "https://www.swissinfo.ch/eng/business/matterhorn-to-disappear-from-toblerone-chocolate-bars/48330818",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Pour Mondelez, groupe américain qui possède la marque, il s'agit d'adapter l'emballage. La presse américaine rapporte que la production continue aussi à Berne, notamment pour les barres de 100 grammes.",
+        "sources": [
+          {
+            "titre": "Toblerone to ditch Matterhorn logo over \"Swissness\" law",
+            "editeur": "CBS News",
+            "url": "https://www.cbsnews.com/news/toblerone-to-ditch-matterhorn-logo-over-swissness-law",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Toblerone chocolate maker drops iconic Matterhorn design due to rules on 'Swissness'",
+            "editeur": "CBC",
+            "url": "https://www.cbc.ca/lite/story/1.6769737",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-danone-nee-en-france",
+    "format": "vrai-faux-selon",
+    "categorie": "geographie",
+    "sousCategorie": "Entreprises et marques (hors mode)",
+    "difficulte": 1,
+    "affirmation": "La marque Danone est née en France.",
+    "enFrance": "Danone se présente comme un groupe français : il rappelle avoir été en 2020 la première entreprise française à adopter le statut de « société à mission ».",
+    "verdict": "faux",
+    "explication": "Danone est née à Barcelone en 1919. Isaac Carasso, arrivé en 1916 de Salonique (Thessalonique), y fabrique un yaourt vendu d'abord en pharmacie. Il donne à l'entreprise le nom de son fils Daniel : « Danon » était son surnom en catalan. C'est ensuite Daniel Carasso qui développe la marque en France, à partir d'une boutique parisienne (la date varie selon les sources).",
+    "regards": [
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "recit": "Danone Espagne raconte que c'est à Barcelone qu'Isaac Carasso, après avoir travaillé avec l'Institut Pasteur pour obtenir des ferments, élabore le premier yaourt Danone et fonde l'entreprise en 1919. La presse espagnole ajoute que le Collège des médecins de Barcelone recommandait ce produit, alors vendu en pharmacie.",
+        "sources": [
+          {
+            "titre": "Nuestra historia",
+            "editeur": "Danone España",
+            "url": "https://www.danone.com/es/es/grupo/sobre-nosotros/nuestra-historia.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La desconocida historia de Danone: la empresa que sobrevivió a seis guerras y logró llevar el yogur a los supermercados",
+            "editeur": "Directo al Paladar",
+            "url": "https://www.directoalpaladar.com/consumidores/desconocida-historia-danone-empresa-que-sobrevivio-a-seis-guerras-logro-llevar-yogur-a-supermercados",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le site français du groupe date de 1919 le premier produit Danone, un yaourt créé par Isaac Carasso et baptisé en l'honneur de son fils Daniel. Le groupe a pris le nom de sa marque phare en 1994.",
+        "sources": [
+          {
+            "titre": "Un siècle d'innovation",
+            "editeur": "Danone (site français)",
+            "url": "https://www.danone.com/fr/groupe/histoire.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Qui sommes-nous ?",
+            "editeur": "Danone (site français)",
+            "url": "https://www.danone.com/fr/groupe/qui-sommes-nous.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "From simple beginnings: Isaac Carasso and the first Danone yogurt (titre descriptif)",
+        "editeur": "Danone",
+        "url": "https://danone.com/stories/articles-list/fromsimplebeginningsisaaccarassoandthefirstdanoneyogurt.html",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Isaac Carasso",
+        "editeur": "Wikipédia (en anglais)",
+        "url": "https://en.wikipedia.org/wiki/Isaac_Carasso",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-haagen-dazs",
+    "format": "devine-pays",
+    "categorie": "geographie",
+    "sousCategorie": "Entreprises et marques (hors mode)",
+    "difficulte": 1,
+    "consigne": "Dans quel pays cette marque de glaces a-t-elle été fondée ?",
+    "extrait": "« Häagen-Dazs »",
+    "choix": [
+      "Danemark",
+      "Suède",
+      "Pays-Bas",
+      "États-Unis"
+    ],
+    "bonneReponse": 3,
+    "explication": "La marque est fondée en 1960 dans le Bronx, à New York, par Reuben et Rose Mattus. Le nom est inventé : il ne veut rien dire en danois ni dans aucune autre langue, et le « ä » comme le groupe « zs » n'existent pas en danois. Reuben Mattus voulait avant tout « un nom qui sonne étranger » ; il disait aussi rendre hommage à l'attitude du Danemark envers les Juifs pendant la Seconde Guerre mondiale.",
+    "sources": [
+      {
+        "titre": "Häagen-Dazs Ice Cream Is From the Bronx—So What’s With the Name?",
+        "editeur": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/articles/haagen-dazs-fake-foreign-branding",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Häagen-Dazs Sounds Fancy, But What Does It Really Mean?",
+        "editeur": "Mental Floss",
+        "url": "https://www.mentalfloss.com/article/74859/haagen-dazs-sounds-fancy-what-does-it-really-mean",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The Jewish history of America’s most famous ice creams",
+        "editeur": "The Times of Israel",
+        "url": "https://www.timesofisrael.com/the-jewish-history-of-americas-most-famous-ice-creams/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-glaces-logo-coeur",
+    "format": "qui-dit-quoi",
+    "categorie": "geographie",
+    "sousCategorie": "Entreprises et marques (hors mode)",
+    "difficulte": 2,
+    "question": "Sous quel nom chaque pays connaît-il les glaces au logo en forme de cœur (ex-Unilever) ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Miko",
+        "recit": "En France, les glaces au logo en cœur sont vendues sous la marque Miko, présentée sur ses emballages comme « la marque iconique et historique de glaces ».",
+        "sources": [
+          {
+            "titre": "Le marketing de Magnum décrypté : 35 ans de glamour et d’innovation",
+            "editeur": "IntoTheMinds (blog)",
+            "url": "https://www.intotheminds.com/blog/marketing-magnum/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Miko, bâtonnets glacés chocolat et cookies (fiche produit, titre descriptif)",
+            "editeur": "Auchan",
+            "url": "https://www.auchan.fr/miko-batonnets-glaces-chocolat-et-cookies/pr-C1865994",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "reponse": "Wall's",
+        "recit": "Au Royaume-Uni, c'est Wall's, marque qui a fêté ses 100 ans de glaces en 2022. Unilever indique que le cœur porte aussi le nom Wall's dans la plupart des pays d'Asie.",
+        "sources": [
+          {
+            "titre": "Behind the brand: Wall's ice cream, serving happiness for 100 years",
+            "editeur": "Unilever UK",
+            "url": "https://www.unilever.co.uk/news/2022/behind-the-brand-walls-ice-cream-serving-happiness-for-100-years/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Italie",
+        "code": "IT",
+        "reponse": "Algida",
+        "recit": "En Italie, le même logo est vendu sous la marque Algida, selon Unilever.",
+        "sources": [
+          {
+            "titre": "Behind the brand: Wall's ice cream, serving happiness for 100 years",
+            "editeur": "Unilever",
+            "url": "https://www.unilever.com/news/news-search/2022/behind-the-brand-walls-ice-cream-serving-happiness-for-100-years/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "reponse": "Langnese",
+        "recit": "En Allemagne, le cœur porte le nom Langnese ; aux Pays-Bas, c'est Ola, et au Brésil, Kibon.",
+        "sources": [
+          {
+            "titre": "Wall's (page de marque)",
+            "editeur": "Unilever",
+            "url": "https://unilever.com/brands/ice-cream/walls",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Behind the brand: Wall's ice cream, serving happiness for 100 years",
+            "editeur": "Unilever",
+            "url": "https://www.unilever.com/news/news-search/2022/behind-the-brand-walls-ice-cream-serving-happiness-for-100-years/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Il s'agit d'une seule et même entreprise. Unilever a conservé des noms locaux, mais les a réunis sous un logo commun en forme de cœur (le « Heartbrand »). Selon Unilever, ce logo permet de partager la notoriété entre tous les pays. Les glaces ont depuis été séparées d'Unilever : The Magnum Ice Cream Company, lancée en 2025, a gardé le cœur de Wall's au centre de son propre logo.",
+      "sources": [
+        {
+          "titre": "The same but different: how Unilever’s branding lives from the heart",
+          "editeur": "CITMA (Royaume-Uni)",
+          "url": "https://citma.org.uk/resources/the-same-but-different-how-unilevers-branding-lives-from-the-heart.html",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Introducing The Magnum Ice Cream Company",
+          "editeur": "The Magnum Ice Cream Company",
+          "url": "https://corporate.magnumicecream.com/en/news/latest-news/introducing-the-magnum-ice-cream-company.html",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-noms-bratislava",
+    "format": "qui-dit-quoi",
+    "categorie": "geographie",
+    "sousCategorie": "Villes du monde",
+    "difficulte": 2,
+    "question": "Comment s'appelait Bratislava dans chaque langue avant 1919 ?",
+    "regards": [
+      {
+        "pays": "Slovaquie",
+        "code": "SK",
+        "reponse": "Prešporok",
+        "recit": "En slovaque, la ville s'appelait Prešporok (ou Požúň au XIXe siècle). Le nom Bratislava s'impose en 1919, après la création de la Tchécoslovaquie. Selon la presse slovaque, les trois noms, Pozsony, Pressburg et Bratislava, ont encore coexisté jusqu'en 1933.",
+        "sources": [
+          {
+            "titre": "Bratislava (informations sur la commune)",
+            "editeur": "Slovensko.sk, portail de l'administration slovaque",
+            "url": "https://www.slovensko.sk/sk/lokality/_a9a73232-f853-4d69-9b13-189650e28842",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Názov hlavného mesta - Bratislava - oslavuje 100 rokov. Viete ako vznikol?",
+            "editeur": "Noviny.sk",
+            "url": "https://www.noviny.sk/zaujimavosti/426126-nazov-hlavneho-mesta-bratislava-oslavuje-100-rokov-viete-ako-vznikol",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Hongrie",
+        "code": "HU",
+        "reponse": "Pozsony",
+        "recit": "En hongrois, c'est Pozsony. Après la conquête ottomane de Székesfehérvár, la ville devient en 1536 la capitale du royaume de Hongrie, puis sa ville du sacre : de 1563 à 1830, les rois de Hongrie y sont couronnés dans la cathédrale Saint-Martin (le nombre de sacres varie selon les sources).",
+        "sources": [
+          {
+            "titre": "History of Bratislava",
+            "editeur": "Wikipédia (en anglais)",
+            "url": "https://www.Wikipedia.org/wiki/History_of_Bratislava",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Pozsony, ville du couronnement (titre descriptif)",
+            "editeur": "Bibliothèque nationale Széchényi (Hongrie)",
+            "url": "https://oszk.hu/printpdf/5759",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Korunovácia / Krönung / Koronázás (dépliant en allemand et hongrois)",
+            "editeur": "Visit Bratislava",
+            "url": "https://www.visitbratislava.com/wp-content/uploads/2017/06/Korunovacia_6xDL_DE-HU_okt2023.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Autriche",
+        "code": "AT",
+        "reponse": "Pressburg",
+        "recit": "En allemand, la ville se nommait Pressburg (ou Preßburg). En 2019, le quotidien autrichien Tiroler Tageszeitung titrait : « Il y a cent ans, Preßburg devenait Bratislava ».",
+        "sources": [
+          {
+            "titre": "Vor hundert Jahren wurde „Preßburg“ zu „Bratislava“",
+            "editeur": "Tiroler Tageszeitung",
+            "url": "https://www.tt.com/artikel/15477385/vor-hundert-jahren-wurde-pressburg-zu-bratislava",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Les trois noms sont bien attestés : la ville était longtemps trilingue, et son nom latin était Posonium. Le nom Bratislava est fixé en mars 1919 par les autorités tchécoslovaques ; la date exacte varie selon les sources (le 6 mars selon la chronologie du linguiste Milan Majtán). Des formes intermédiaires ont circulé, comme « Bratislav » ou « Wilsonovo mesto » (ville de Wilson).",
+      "sources": [
+        {
+          "titre": "Making of a Slovak City: The Czechoslovak Renaming of Pressburg/Pozsony/Prešporok, 1918–19",
+          "editeur": "Austrian History Yearbook (Cambridge University Press)",
+          "url": "https://www.cambridge.org/core/journals/austrian-history-yearbook/article/abs/making-of-a-slovak-city-the-czechoslovak-renaming-of-pressburgpozsonypresporok-191819/950D27008494E5A76C93A8B6BDC739B3",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "A Reflection on the Name of the capital city of Slovakia",
+          "editeur": "Université de Nagoya (OCW)",
+          "url": "https://ocw.nagoya-u.jp/files/675/A%20Reflection%20on%20the%20Name%20of%20the%20capital%20city%20of%20Slovakia",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qcm-noursoultan-astana",
+    "format": "qcm",
+    "categorie": "geographie",
+    "sousCategorie": "Villes du monde",
+    "difficulte": 2,
+    "question": "Quelle capitale s'est appelée Noursoultan de 2019 à 2022 ?",
+    "choix": [
+      "Bichkek (Kirghizistan)",
+      "Tachkent (Ouzbékistan)",
+      "Astana (Kazakhstan)",
+      "Douchanbé (Tadjikistan)"
+    ],
+    "bonneReponse": 2,
+    "explication": "En mars 2019, après la démission du président Noursoultan Nazarbaïev, le Parlement kazakh renomme la capitale en son honneur. En septembre 2022, une loi constitutionnelle signée le 17 septembre lui rend son nom d'Astana, qui signifie « la capitale » en kazakh. La ville a souvent changé de nom : Akmolinsk, Tselinograd (à partir de 1961 ou 1962 selon les sources), Akmola, puis Astana en 1998, peu après le transfert de la capitale depuis Almaty (décembre 1997).",
+    "ailleurs": [
+      {
+        "pays": "Kazakhstan",
+        "code": "KZ",
+        "recit": "Le choix du nom suit la vie politique. Le 23 mars 2019, le Parlement vote à l'unanimité le nom de Noursoultan, en hommage à l'ancien président. Le 2 septembre 2022, des députés du groupe « Nouveau Kazakhstan » proposent de revenir à « Astana » ; le président Kassym-Jomart Tokaïev soutient la proposition.",
+        "sources": [
+          {
+            "titre": "Kazakhstan renames capital to honour ex-leader",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/amp/news/2019/3/23/kazakhstan-renames-capital-to-honour-ex-leader",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Kazakhstan approves proposal to restore capital’s old name Astana",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2022/9/13/kazakhstan-considers-reinstating-capitals-old-name-astana",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Kazakh capital renamed back to Astana",
+            "editeur": "Interfax",
+            "url": "https://interfax.com/newsroom/top-stories/83178/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Kazakhstan: Capital reverts to Astana, ending brief stint as Nur-Sultan",
+        "editeur": "bne IntelliNews",
+        "url": "https://www.intellinews.com/kazakhstan-capital-reverts-to-astana-ending-brief-stint-as-nur-sultan-256423/",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Kazakh president supports bid to change capital's name back to Astana",
+        "editeur": "Meduza",
+        "url": "https://meduza.io/en/news/2022/09/13/kazakh-president-supports-bid-to-change-capital-s-name-back-to-astana",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-caractere-futsu",
+    "format": "devine-pays",
+    "categorie": "geographie",
+    "sousCategorie": "France",
+    "difficulte": 2,
+    "consigne": "Au Japon, ce caractère, qui signifie aussi « Bouddha », sert d'abréviation pour un pays. Lequel ?",
+    "extrait": "« 仏 »",
+    "original": "仏 (butsu, « Bouddha » ; futsu, dans le sens du pays)",
+    "choix": [
+      "Inde",
+      "France",
+      "Népal",
+      "Thaïlande"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le nom japonais de la France, Furansu, s'écrivait autrefois en caractères choisis pour leur son : 仏蘭西. Le premier, 仏, sert depuis d'abréviation, lu « futsu » dans ce sens. On le retrouve dans 日仏 (Nichi-Futsu, « franco-japonais »), employé par exemple par le ministère japonais des Affaires étrangères pour les « sommets franco-japonais » (日仏首脳会談), ou dans 仏語, « la langue française ».",
+    "regards": [
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Le ministère japonais des Affaires étrangères emploie couramment 日仏 pour désigner les relations franco-japonaises (日仏首脳会談, sommet franco-japonais). Les dictionnaires donnent pour 仏 deux sens : « Bouddha » (lecture butsu) et « France » (lecture futsu).",
+        "sources": [
+          {
+            "titre": "フランス共和国 (page pays)",
+            "editeur": "Ministère japonais des Affaires étrangères",
+            "url": "https://www.mofa.go.jp/mofaj/area/france/index.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "仏 (kanji)",
+            "editeur": "Jisho.org (dictionnaire japonais-anglais)",
+            "url": "https://jisho.org/search/%E4%BB%8F%23kanji",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "日仏",
+            "editeur": "Wiktionary (en anglais)",
+            "url": "https://en.wiktionary.com/wiki/%E6%97%A5%E4%BB%8F",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "フランス (entrée de dictionnaire, graphie 仏蘭西)",
+        "editeur": "Wiktionary (en anglais)",
+        "url": "https://en.wiktionary.com/wiki/%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-rijsel",
+    "format": "devine-pays",
+    "categorie": "geographie",
+    "sousCategorie": "France",
+    "difficulte": 2,
+    "consigne": "Dans quel pays se trouve la ville que les néerlandophones appellent ainsi ?",
+    "extrait": "« Rijsel »",
+    "choix": [
+      "Belgique",
+      "Pays-Bas",
+      "Luxembourg",
+      "France"
+    ],
+    "bonneReponse": 3,
+    "explication": "Rijsel est le nom néerlandais de Lille, ancienne ville de Flandre. D'autres villes du nord de la France ont un nom néerlandais encore utilisé, surtout en Flandre belge : Duinkerke (Dunkerque), Atrecht (Arras) ou Kamerijk (Cambrai).",
+    "regards": [
+      {
+        "pays": "Pays-Bas et Flandre belge",
+        "recit": "La Taalunie, l'organisme commun aux Pays-Bas et à la Flandre pour la langue néerlandaise, tient par sa commission des noms géographiques une liste de référence des exonymes. Des articles de Naamkunde signalent que Duinkerke, Atrecht, Rijsel et Kamerijk sont les noms néerlandais du nord de la France les plus employés, les trois derniers à côté des noms français.",
+        "sources": [
+          {
+            "titre": "Dutch exonyms",
+            "editeur": "Nederlandse Taalunie",
+            "url": "https://namen.taalunie.org/dutch-exonyms",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Naamkunde, jaargang 17 (article, titre descriptif)",
+            "editeur": "DBNL",
+            "url": "https://www.dbnl.org/tekst/_naa002198501_01/_naa002198501_01_0006.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Naamkunde, jaargang 8 (article, titre descriptif)",
+            "editeur": "DBNL",
+            "url": "https://dbnl.org/tekst/_naa002197601_01/_naa002197601_01_0014.php",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-tromelin",
+    "format": "qui-dit-quoi",
+    "categorie": "geographie",
+    "sousCategorie": "France",
+    "difficulte": 3,
+    "question": "À qui appartient l'île Tromelin, dans l'océan Indien, selon chaque État ?",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "reponse": "Un district des TAAF",
+        "recit": "Pour la France, l'île est française. La loi du 21 février 2007 la mentionne explicitement comme partie du territoire national et la rattache aux Terres australes et antarctiques françaises (TAAF), dans le district des îles Éparses. Devant la Commission des thons de l'océan Indien, la France réaffirme sa « souveraineté pleine et entière » et rejette les déclarations mauriciennes.",
+        "sources": [
+          {
+            "titre": "Déclarations de la France (Commission des thons de l'océan Indien)",
+            "editeur": "CTOI",
+            "url": "https://iotc.org/sites/default/files/documents/2020/12/DECLARATIONS_DE_LA_FRANCE_SI_SOLLICITATION.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Terres australes et antarctiques françaises et île Clipperton",
+            "editeur": "Université de Perpignan (site de droit constitutionnel)",
+            "url": "https://mjp.univ-perp.fr/france/taaf.htm",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Rapport de l'Assemblée nationale (XIVe législature) sur Tromelin (titre descriptif)",
+            "editeur": "Assemblée nationale",
+            "url": "https://www.assemblee-nationale.fr/14/pdf/rapports/r0830.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Maurice",
+        "code": "MU",
+        "reponse": "Une dépendance cédée en 1814",
+        "recit": "Pour Maurice, Tromelin fait partie de son territoire. L'argument : par le traité de Paris du 30 mai 1814, la France a cédé au Royaume-Uni l'île de France (Maurice) « et ses dépendances », dont Tromelin. Maurice revendique l'île depuis 1976 selon plusieurs sources (dès 1959 selon d'autres), et réaffirme devant la Commission des thons de l'océan Indien sa souveraineté sur l'île et ses eaux.",
+        "sources": [
+          {
+            "titre": "Déclaration de la République de Maurice (Commission des thons de l'océan Indien)",
+            "editeur": "CTOI",
+            "url": "https://iotc.org/sites/default/files/documents/2023/12/Republique_de_MauriceF.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Chagos and Tromelin: Mauritius adamant to recover excised territories (titre descriptif)",
+            "editeur": "Defimedia / News on Sunday (Maurice)",
+            "url": "https://defimedia.info/chagos-and-tromelin-mauritius-adamant-recover-excised-territories",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "debattu",
+      "texte": "Le différend porte sur la lecture d'un même texte. Le traité de Paris de 1814 ne nomme pas Tromelin : Maurice y voit une dépendance de l'île de France, la France juge cette lecture fragile. Aucun tribunal n'a tranché. Le 7 juin 2010, les deux États ont signé un accord-cadre de cogestion de l'île, qui laisse de côté la question de la souveraineté. Le projet de loi autorisant son approbation a ensuite été retiré de l'ordre du jour de l'Assemblée nationale.",
+      "sources": [
+        {
+          "titre": "Tromelin : l’accord de cogestion de l’îlot retiré de l’ordre du jour de l’Assemblée",
+          "editeur": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/tromelin-l-accord-de-cogestion-de-l-ilot-retire-de-l-ordre-du-jour-de-l-assemblee",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "L'accord-cadre de cogestion de Tromelin (P. Chaumette)",
+          "editeur": "Centre de droit maritime et océanique, université de Nantes",
+          "url": "https://cdmo.univ-nantes.fr/medias/fichier/accordcadre_de_cogestion_de_tromelin_chaumette_1488801081947.pdf",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Rapport législatif sur l'accord de cogestion de Tromelin (titre descriptif)",
+          "editeur": "Sénat",
+          "url": "https://www.senat.fr/rap/l12-143/l12-1431.pdf",
+          "consulte": "2026-12-12",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qcm-saint-pierre-couloir",
+    "format": "qcm",
+    "categorie": "geographie",
+    "sousCategorie": "France",
+    "difficulte": 3,
+    "question": "En 1992, un tribunal arbitral fixe les espaces maritimes de Saint-Pierre-et-Miquelon face au Canada. Quelle forme ont-ils ?",
+    "choix": [
+      "Un cercle complet de 200 milles nautiques autour de l'archipel",
+      "Une zone commune gérée à parts égales avec le Canada",
+      "Une zone autour des îles, prolongée vers le sud par un long couloir étroit",
+      "Rien au-delà des 12 milles des eaux territoriales"
+    ],
+    "bonneReponse": 2,
+    "explication": "La sentence du 10 juin 1992, rendue à trois voix contre deux, accorde à la France une zone autour des îles et un couloir vers le sud, long d'environ 200 milles et large d'environ 10,5 milles selon plusieurs sources. Ce tracé a été comparé à un trou de serrure, à un champignon ou à une baguette. La France obtient environ 18 % de ce qu'elle demandait. Les deux arbitres nommés par la France et par le Canada ont voté contre.",
+    "ailleurs": [
+      {
+        "pays": "Canada",
+        "code": "CA",
+        "recit": "Pour Ottawa, l'affaire est close. En mars 2009, le gouvernement canadien « déplore » la décision française de rouvrir la question du plateau continental : la frontière maritime a été « réglée de façon définitive » par la sentence de 1992, et le Canada ne reconnaît à la France aucun plateau continental au-delà de la zone alors fixée.",
+        "sources": [
+          {
+            "titre": "Le ministre Cannon déplore la décision de la France de rouvrir la question du plateau continental",
+            "editeur": "Gouvernement du Canada",
+            "url": "https://www.canada.ca/fr/nouvelles/archive/2009/03/ministre-cannon-deplore-decision-france-rouvrir-question-plateau-continental.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "La France conteste l'enclavement. Elle transmet en 2009 à l'ONU des informations préliminaires, puis dépose le 16 avril 2014 une demande d'extension du plateau continental de Saint-Pierre-et-Miquelon au-delà de 200 milles. Le résumé de cette demande constate l'existence d'un différend maritime avec le Canada.",
+        "sources": [
+          {
+            "titre": "Résumé de la demande partielle de la France (Saint-Pierre-et-Miquelon), avril 2014",
+            "editeur": "ONU, Commission des limites du plateau continental",
+            "url": "https://static.un.org/depts/los/clcs_new/submissions_files/fra72_14/SPM_Resume_FR_Avril2014.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Informations préliminaires de la France (Saint-Pierre-et-Miquelon), 2009",
+            "editeur": "ONU, Commission des limites du plateau continental",
+            "url": "https://static.un.org/depts/los/clcs_new/submissions_files/preliminary/fra2009infos_preliminaires_saint_pierre_m.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "La France, une puissance maritime (parole d'expert)",
+            "editeur": "Vie publique",
+            "url": "https://www.vie-publique.fr/parole-dexpert/281092-la-france-une-puissance-maritime",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Sentence arbitrale du 10 juin 1992 (Recueil des sentences arbitrales, vol. XXI)",
+        "editeur": "Nations unies",
+        "url": "https://legal.Un.org/riaa/cases/vol_XXI/265-341.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "The France-Canada Maritime Boundary Dispute",
+        "editeur": "Heritage Newfoundland and Labrador",
+        "url": "https://www.heritage.nf.ca/articles/exploration/france-canada-boundary.php",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Canada–France Maritime Boundary Case",
+        "editeur": "Wikipédia (en anglais)",
+        "url": "https://en.wikipedia.org/wiki/Canada%E2%80%93France_Maritime_Boundary_Case",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "vf-frontiere-france-bresil",
+    "format": "vrai-faux-selon",
+    "categorie": "geographie",
+    "sousCategorie": "France",
+    "difficulte": 2,
+    "affirmation": "La plus longue frontière terrestre de la France est celle qu'elle partage avec le Brésil.",
+    "enFrance": "Une conférence de l'Association des professeurs d'histoire et de géographie (APHG) sur les frontières de la France d'outre-mer (2023) place la frontière franco-brésilienne (730 km) devant la frontière franco-espagnole (623 km).",
+    "verdict": "vrai",
+    "explication": "La frontière entre la Guyane et l'État brésilien de l'Amapá mesure environ 730 km (730,4 km selon certaines sources). Elle suit l'Oyapock de son embouchure à sa source, puis la ligne de partage des eaux du bassin amazonien jusqu'au Suriname. C'est plus que la frontière avec l'Espagne (623 km selon l'APHG).",
+    "regards": [
+      {
+        "pays": "Brésil",
+        "code": "BR",
+        "recit": "Les médias brésiliens présentent volontiers ce fait comme une curiosité. Oiapoque, dans l'Amapá, y est décrite comme la seule ville brésilienne à avoir une frontière terrestre directe avec la France, donc avec l'Europe. Le site Politize, citant le ministère brésilien des Affaires étrangères, évoque une frontière d'un peu plus de 730 km.",
+        "sources": [
+          {
+            "titre": "A maior fronteira da França é com o Brasil (e você provavelmente reprovaria na escola por não saber disso)",
+            "editeur": "Xataka Brasil",
+            "url": "https://www.xataka.com.br/diversos/a-maior-fronteira-da-franca-e-com-brasil-e-voce-provavelmente-reprovaria-na-escola-nao-saber-disso",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Oiapoque: a única cidade brasileira que faz fronteira terrestre direta com a Europa",
+            "editeur": "Gazeta SP",
+            "url": "https://www.gazetasp.com.br/turismo/oiapoque-a-cidade-brasileira-que-faz-fronteira-direta-com-a-europa/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Fronteiras do Brasil: são apenas linhas no mapa?",
+            "editeur": "Politize",
+            "url": "https://www.politize.com.br/fronteiras-do-brasil-sao-apenas-linhas-no-mapa/",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le Sénat a consacré un rapport (session 2022-2023) à la présence française sur le plateau des Guyanes. Il y décrit une coopération transfrontalière franco-brésilienne « déjà intense » mais à renforcer.",
+        "sources": [
+          {
+            "titre": "II. Une coopération transfrontalière franco-brésilienne déjà intense mais qui doit être encore renforcée",
+            "editeur": "Sénat",
+            "url": "https://www.senat.fr/rap/r22-846/r22-84621.html",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Conférence sur les frontières de la France d'outre-mer (titre descriptif)",
+            "editeur": "APHG",
+            "url": "https://www.aphg.fr/IMG/pdf/conf_aphg_frontie_res_fom_28.9_23.pdf",
+            "consulte": "2026-12-12",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Guyane française - Brésil : frontière d'un territoire longtemps contesté, une difficile coopération",
+        "editeur": "CNES Géoimage",
+        "url": "https://cnes.fr/geoimage/guyane-francaise-bresil-frontiere-dun-territoire-longtemps-conteste-une-difficile-cooperation",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      },
+      {
+        "titre": "Article de la revue Mercator sur la frontière franco-brésilienne (titre descriptif)",
+        "editeur": "Redalyc",
+        "url": "https://www.redalyc.org/journal/2736/273660584003/273660584003.pdf",
+        "consulte": "2026-12-12",
+        "verification": "extrait"
+      }
+    ]
   }
 ]

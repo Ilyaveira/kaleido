@@ -1,7 +1,7 @@
 // Service worker de Kaléido : rend l'app installable et jouable hors ligne.
 // Pages : réseau d'abord (pour recevoir les nouvelles questions), cache en secours.
 // Fichiers statiques (noms versionnés par Vite) : cache d'abord.
-const CACHE = "kaleido-v1";
+const CACHE = "kaleido-v2";
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(["./", "./manifest.webmanifest", "./icon-192.png"])));

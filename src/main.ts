@@ -1,7 +1,7 @@
 import "./style.css";
 import { categorieParId, categories, LIBELLES_FORMAT, questions } from "./data";
 import { drapeau, h } from "./dom";
-import { bilan, enregistrer, suivi, toutEffacer } from "./memoire";
+import { bilan, enregistrer, journal, suivi, toutEffacer } from "./memoire";
 import { melanger, tirer } from "./tirage";
 import type {
   Format,
@@ -16,28 +16,35 @@ import type {
 } from "./types";
 
 const app = document.querySelector<HTMLDivElement>("#app")!;
-const TAILLE_PARTIE = 10;
 
 const filtres = {
   formats: new Set<Format>(Object.keys(LIBELLES_FORMAT) as Format[]),
   categories: new Set<string>(categories.map((c) => c.id)),
 };
 
-interface Partie {
-  questions: Question[];
-  index: number;
-  resultats: boolean[];
+/** Une session de jeu sans longueur fixe : on s'arrête quand on veut. */
+interface Session {
+  mode: "libre" | "erreurs";
+  pool: Question[];
+  vuesSession: Set<string>;
+  resultats: { q: Question; juste: boolean }[];
 }
 
-function afficher(...contenu: Node[]): void {
+function afficher(...contenu: (Node | string)[]): void {
   app.replaceChildren(...contenu);
   window.scrollTo({ top: 0 });
 }
+
+const garder = <T,>(n: T | null | false | undefined): n is T => n !== null && n !== false && n !== undefined;
 
 // ───────────────────────── Accueil ─────────────────────────
 
 function poolFiltre(): Question[] {
   return questions.filter((q) => filtres.formats.has(q.format) && filtres.categories.has(q.categorie));
+}
+
+function aRevoir(): Question[] {
+  return questions.filter((q) => suivi(q.id)?.derniereJuste === false);
 }
 
 function puce(libelle: string, actif: boolean, basculer: () => void, desactive = false): HTMLButtonElement {
@@ -53,17 +60,12 @@ function basculer<T>(ens: Set<T>, val: T): void {
     if (ens.size > 1) ens.delete(val);
   } else ens.add(val);
   vueAccueil();
-
-// Rend l'app installable (écran d'accueil) et jouable hors ligne.
-if ("serviceWorker" in navigator && import.meta.env.PROD) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
-}
 }
 
 function vueAccueil(): void {
   const pool = poolFiltre();
   const b = bilan(questions.map((q) => q.id));
-  const aRevoir = questions.filter((q) => suivi(q.id)?.derniereJuste === false);
+  const erreurs = aRevoir();
 
   afficher(
     h(
@@ -105,11 +107,13 @@ function vueAccueil(): void {
       { class: "actions" },
       h(
         "button",
-        { class: "principal", disabled: pool.length === 0, onclick: () => demarrer(tirer(pool, TAILLE_PARTIE)) },
-        pool.length ? `Lancer une partie (${Math.min(TAILLE_PARTIE, pool.length)} questions)` : "Aucune question pour ces filtres",
+        { class: "principal", disabled: pool.length === 0, onclick: () => demarrer("libre", pool) },
+        pool.length ? "Jouer" : "Aucune question pour ces filtres",
       ),
-      aRevoir.length > 0 &&
-        h("button", { class: "secondaire", onclick: () => demarrer(melanger(aRevoir).slice(0, TAILLE_PARTIE)) }, `Revoir mes erreurs (${aRevoir.length})`),
+      h("p", { class: "aide" }, "Les questions s'enchaînent ; arrête-toi quand tu veux, chaque réponse est enregistrée."),
+      erreurs.length > 0 &&
+        h("button", { class: "secondaire", onclick: () => demarrer("erreurs", erreurs) }, `Revoir mes erreurs (${erreurs.length})`),
+      b.vues > 0 && h("button", { class: "secondaire", onclick: () => vueHistorique("toutes") }, `Mon historique (${b.vues})`),
     ),
     h(
       "footer",
@@ -121,14 +125,9 @@ function vueAccueil(): void {
           {
             class: "lien",
             onclick: () => {
-              if (confirm("Effacer toute ta progression ?")) {
+              if (confirm("Effacer toute ta progression et ton historique ?")) {
                 toutEffacer();
                 vueAccueil();
-
-// Rend l'app installable (écran d'accueil) et jouable hors ligne.
-if ("serviceWorker" in navigator && import.meta.env.PROD) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
-}
               }
             },
           },
@@ -138,31 +137,55 @@ if ("serviceWorker" in navigator && import.meta.env.PROD) {
   );
 }
 
-// ───────────────────────── Partie ─────────────────────────
+// ───────────────────────── Session de jeu ─────────────────────────
 
-function demarrer(liste: Question[]): void {
-  vueQuestion({ questions: liste, index: 0, resultats: [] });
+function demarrer(mode: Session["mode"], pool: Question[]): void {
+  const s: Session = { mode, pool, vuesSession: new Set(), resultats: [] };
+  const q = prochaine(s);
+  if (q) vueQuestion(s, q);
 }
 
-function vueQuestion(p: Partie): void {
-  const q = p.questions[p.index];
+/**
+ * Question suivante : priorité à celles pas encore vues dans la session.
+ * En mode « erreurs », la session s'arrête quand toutes ont été revues.
+ * En mode libre, une fois le pool épuisé, on recommence un tour (sauf la question qu'on vient de voir).
+ */
+function prochaine(s: Session): Question | null {
+  let candidates = s.pool.filter((q) => !s.vuesSession.has(q.id));
+  if (candidates.length === 0) {
+    if (s.mode === "erreurs") return null;
+    const derniere = s.resultats.at(-1)?.q.id;
+    s.vuesSession.clear();
+    candidates = s.pool.filter((q) => q.id !== derniere);
+    if (candidates.length === 0) candidates = s.pool;
+  }
+  return tirer(candidates, 1)[0] ?? null;
+}
+
+function vueQuestion(s: Session, q: Question): void {
+  s.vuesSession.add(q.id);
   const cat = categorieParId.get(q.categorie);
   const zoneReponse = h("div", { class: "zone-reponse" });
   const zoneRetour = h("div", { class: "zone-retour" });
+  const justes = s.resultats.filter((r) => r.juste).length;
 
   const conclure = (juste: boolean, detail: Node[]) => {
     enregistrer(q.id, juste);
-    p.resultats.push(juste);
-    const dernier = p.index === p.questions.length - 1;
+    s.resultats.push({ q, juste });
+    const suivante = prochaine(s);
     zoneRetour.replaceChildren(
       h("div", { class: `verdict ${juste ? "juste" : "faux"}` }, juste ? "Bonne réponse" : "Pas tout à fait"),
       ...detail,
       h(
-        "button",
-        { class: "principal", onclick: () => (dernier ? vueFin(p) : vueQuestion({ ...p, index: p.index + 1 })) },
-        dernier ? "Voir le bilan" : "Question suivante",
+        "div",
+        { class: "actions" },
+        suivante
+          ? h("button", { class: "principal", onclick: () => vueQuestion(s, suivante) }, "Question suivante")
+          : h("p", { class: "aide" }, "Tu as revu toutes tes erreurs."),
+        h("button", { class: suivante ? "secondaire" : "principal", onclick: () => vueBilanSession(s) }, suivante ? "Arrêter là" : "Voir le bilan"),
       ),
     );
+    compteur.textContent = `${s.resultats.filter((r) => r.juste).length} / ${s.resultats.length} justes`;
     zoneRetour.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
@@ -179,13 +202,15 @@ function vueQuestion(p: Partie): void {
     }
   })();
 
+  const compteur = h("span", { class: "compteur" }, s.resultats.length ? `${justes} / ${s.resultats.length} justes` : "");
+
   afficher(
     h(
       "div",
       { class: "progression" },
-      h("button", { class: "lien", onclick: () => confirm("Abandonner la partie ?") && vueAccueil() }, "✕"),
-      h("div", { class: "barre" }, h("div", { style: `width:${(100 * p.index) / p.questions.length}%` })),
-      h("span", {}, `${p.index + 1}/${p.questions.length}`),
+      h("button", { class: "arreter", onclick: () => (s.resultats.length ? vueBilanSession(s) : vueAccueil()) }, "✕ Arrêter"),
+      h("span", {}, `${s.mode === "erreurs" ? "Révision · " : ""}Question ${s.resultats.length + 1}`),
+      compteur,
     ),
     h(
       "article",
@@ -214,32 +239,24 @@ function poserChoix(q: QuestionQcm | QuestionDevinePays, enonce: string, zone: H
             if (ordre[k] === q.bonneReponse) b.classList.add("bonne");
             else if (ordre[k] === i) b.classList.add("mauvaise");
           });
-          const regards = q.format === "qcm" ? q.ailleurs : q.regards;
-          conclure(i === q.bonneReponse, [
-            h("p", { class: "explication" }, q.explication),
-            regards?.length ? blocRegards(q.format === "qcm" ? "Et ailleurs ?" : "Les regards", regards) : null,
-            blocSources(q.sources),
-          ].filter((n): n is HTMLElement => n !== null));
+          conclure(i === q.bonneReponse, fiche(q, false));
         },
       },
       q.choix[i],
     ),
   );
   zone.replaceChildren(h("div", { class: "liste-choix" }, boutons));
-  const elements: Node[] = [h("h2", { class: "enonce" }, enonce)];
-  if (q.format === "devine-pays") {
-    elements.push(h("blockquote", { class: "extrait" }, q.extrait, q.original ? h("span", { class: "original" }, q.original) : null));
-  }
-  return elements;
+  return [h("h2", { class: "enonce" }, enonce), q.format === "devine-pays" && blocExtrait(q)].filter(garder);
 }
 
+const VERDICTS: [QuestionVraiFaux["verdict"], string][] = [
+  ["vrai", "Vrai"],
+  ["faux", "Faux"],
+  ["nuance", "C'est plus nuancé"],
+];
+
 function poserVraiFaux(q: QuestionVraiFaux, zone: HTMLElement, conclure: Conclure): Node[] {
-  const options: [QuestionVraiFaux["verdict"], string][] = [
-    ["vrai", "Vrai"],
-    ["faux", "Faux"],
-    ["nuance", "C'est plus nuancé"],
-  ];
-  const boutons = options.map(([val, libelle]) =>
+  const boutons = VERDICTS.map(([val, libelle]) =>
     h(
       "button",
       {
@@ -247,21 +264,16 @@ function poserVraiFaux(q: QuestionVraiFaux, zone: HTMLElement, conclure: Conclur
         onclick: () => {
           boutons.forEach((b, k) => {
             b.disabled = true;
-            if (options[k][0] === q.verdict) b.classList.add("bonne");
-            else if (options[k][0] === val) b.classList.add("mauvaise");
+            if (VERDICTS[k][0] === q.verdict) b.classList.add("bonne");
+            else if (VERDICTS[k][0] === val) b.classList.add("mauvaise");
           });
-          conclure(val === q.verdict, [
-            h("div", { class: "encadre" }, h("h3", {}, "🇫🇷 Ce qu'on entend en France"), h("p", {}, q.enFrance)),
-            h("p", { class: "explication" }, q.explication),
-            blocRegards("Les regards", q.regards),
-            blocSources(q.sources),
-          ].filter((n): n is HTMLElement => n !== null));
+          conclure(val === q.verdict, fiche(q, false));
         },
       },
       libelle,
     ),
   );
-  zone.replaceChildren(h("div", { class: "liste-choix trois" }, boutons));
+  zone.replaceChildren(h("div", { class: "liste-choix" }, boutons));
   return [h("p", { class: "sur-titre" }, "Vrai ou faux ?"), h("h2", { class: "enonce" }, `« ${q.affirmation} »`)];
 }
 
@@ -289,15 +301,14 @@ function poserQuiDitQuoi(q: QuestionQuiDitQuoi, zone: HTMLElement, conclure: Con
           s.disabled = true;
           const ok = s.value === r.reponse;
           if (ok) bons++;
-          s.closest(".association")!.classList.add(ok ? "bonne" : "mauvaise");
-          if (!ok) s.closest(".association")!.append(h("span", { class: "correction" }, `→ ${r.reponse}`));
+          const ligne = s.closest(".association")!;
+          ligne.classList.add(ok ? "bonne" : "mauvaise");
+          if (!ok) ligne.append(h("span", { class: "correction" }, `→ ${r.reponse}`));
         });
         conclure(bons === lignes.length, [
           h("p", { class: "explication" }, `${bons} association(s) juste(s) sur ${lignes.length}.`),
-          blocPreuves(q.preuves),
-          blocRegards("Les récits", q.regards),
-          blocSources(q.sources),
-        ].filter((n): n is HTMLElement => n !== null));
+          ...fiche(q, false),
+        ]);
       },
     },
     "Valider",
@@ -313,7 +324,45 @@ function poserQuiDitQuoi(q: QuestionQuiDitQuoi, zone: HTMLElement, conclure: Con
   return [h("p", { class: "sur-titre" }, "Associe chaque pays à la réponse qu'il retient"), h("h2", { class: "enonce" }, q.question)];
 }
 
-// ───────────────────────── Blocs de réponse ─────────────────────────
+// ───────────────────────── Fiche réponse (jeu et historique) ─────────────────────────
+
+/**
+ * Tout ce qu'on apprend d'une question : réponse, explication, regards, preuves, sources.
+ * `avecReponse` : afficher la bonne réponse en clair (utile dans l'historique, inutile juste après avoir joué).
+ */
+function fiche(q: Question, avecReponse: boolean): Node[] {
+  const reponse = (texte: string) => avecReponse && h("p", { class: "bonne-reponse" }, h("strong", {}, "Réponse : "), texte);
+  switch (q.format) {
+    case "qcm":
+      return [
+        reponse(q.choix[q.bonneReponse]),
+        h("p", { class: "explication" }, q.explication),
+        blocRegards("Et ailleurs ?", q.ailleurs),
+        blocSources(q.sources),
+      ].filter(garder);
+    case "devine-pays":
+      return [
+        reponse(q.choix[q.bonneReponse]),
+        h("p", { class: "explication" }, q.explication),
+        q.regards?.length ? blocRegards("Les regards", q.regards) : null,
+        blocSources(q.sources),
+      ].filter(garder);
+    case "vrai-faux-selon":
+      return [
+        reponse(VERDICTS.find(([v]) => v === q.verdict)![1]),
+        h("div", { class: "encadre" }, h("h3", {}, "🇫🇷 Ce qu'on entend en France"), h("p", {}, q.enFrance)),
+        h("p", { class: "explication" }, q.explication),
+        blocRegards("Les regards", q.regards),
+        blocSources(q.sources),
+      ].filter(garder);
+    case "qui-dit-quoi":
+      return [blocPreuves(q.preuves), blocRegards("Les récits", q.regards), blocSources(q.sources)].filter(garder);
+  }
+}
+
+function blocExtrait(q: QuestionDevinePays): HTMLElement {
+  return h("blockquote", { class: "extrait" }, q.extrait, q.original ? h("span", { class: "original" }, q.original) : null);
+}
 
 const STATUTS: Record<StatutPreuves, { libelle: string; aide: string }> = {
   etabli: { libelle: "Établi", aide: "Les preuves convergent vers une réponse." },
@@ -334,7 +383,7 @@ function blocPreuves(p: QuestionQuiDitQuoi["preuves"]): HTMLElement {
   );
 }
 
-function blocRegards(titre: string, regards: Regard[]): HTMLElement {
+function blocRegards(titre: string, regards: (Regard & { reponse?: string })[]): HTMLElement {
   return h(
     "section",
     { class: "regards" },
@@ -343,7 +392,7 @@ function blocRegards(titre: string, regards: Regard[]): HTMLElement {
       h(
         "div",
         { class: "regard" },
-        h("h4", {}, `${drapeau(r.code)} ${r.pays}`),
+        h("h4", {}, `${drapeau(r.code)} ${r.pays}`, r.reponse ? h("span", { class: "reponse-pays" }, ` → ${r.reponse}`) : null),
         h("p", {}, r.recit),
         listeSources(r.sources),
       ),
@@ -373,31 +422,149 @@ function blocSources(sources?: Source[]): HTMLElement | null {
   return h("section", { class: "pour-aller-plus-loin" }, h("h3", {}, "Pour aller plus loin"), listeSources(sources));
 }
 
-// ───────────────────────── Fin ─────────────────────────
+// ───────────────────────── Bilan de session ─────────────────────────
 
-function vueFin(p: Partie): void {
-  const score = p.resultats.filter(Boolean).length;
+function vueBilanSession(s: Session): void {
+  const score = s.resultats.filter((r) => r.juste).length;
+  const n = s.resultats.length;
   afficher(
     h(
       "section",
       { class: "carte fin" },
-      h("h1", {}, `${score} / ${p.questions.length}`),
-      h("p", {}, score === p.questions.length ? "Sans faute !" : "Les questions ratées reviendront plus souvent."),
+      h("p", { class: "sur-titre" }, "Cette session"),
+      h("h1", {}, `${score} / ${n}`),
+      h("p", {}, n && score === n ? "Sans faute !" : "Les questions ratées reviendront plus souvent."),
       h(
         "ol",
         { class: "recap" },
-        p.questions.map((q, i) =>
-          h("li", { class: p.resultats[i] ? "juste" : "faux" }, `${p.resultats[i] ? "✓" : "✗"} ${intitule(q)}`),
-        ),
+        s.resultats.map((r) => h("li", { class: r.juste ? "juste" : "faux" }, `${r.juste ? "✓" : "✗"} ${intitule(r.q)}`)),
       ),
     ),
     h(
       "div",
       { class: "actions" },
-      h("button", { class: "principal", onclick: () => demarrer(tirer(poolFiltre(), TAILLE_PARTIE)) }, "Rejouer"),
+      h("button", { class: "principal", onclick: () => demarrer("libre", poolFiltre()) }, "Rejouer"),
+      h("button", { class: "secondaire", onclick: () => vueHistorique("toutes") }, "Mon historique"),
       h("button", { class: "secondaire", onclick: vueAccueil }, "Accueil"),
     ),
   );
+}
+
+// ───────────────────────── Historique ─────────────────────────
+
+type FiltreHistorique = "toutes" | "reussies" | "a-revoir";
+
+function dateCourte(iso: string): string {
+  return iso ? new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" }) : "date inconnue";
+}
+
+function vueHistorique(filtre: FiltreHistorique): void {
+  const vues = questions
+    .map((q) => ({ q, s: suivi(q.id) }))
+    .filter((x): x is { q: Question; s: NonNullable<typeof x.s> } => x.s !== undefined)
+    .sort((a, b) => b.s.date.localeCompare(a.s.date));
+  const visibles = vues.filter(({ s }) => (filtre === "toutes" ? true : filtre === "reussies" ? s.derniereJuste : !s.derniereJuste));
+  const nbReponses = vues.reduce((acc, { s }) => acc + s.vues, 0);
+  const nbJustes = vues.reduce((acc, { s }) => acc + s.justes, 0);
+  const premiere = journal()[0]?.date;
+
+  const parTheme = categories
+    .map((c) => {
+      const ids = questions.filter((q) => q.categorie === c.id).map((q) => q.id);
+      return { c, total: ids.length, ...bilan(ids) };
+    })
+    .filter((t) => t.vues > 0);
+
+  afficher(
+    h(
+      "div",
+      { class: "progression" },
+      h("button", { class: "arreter", onclick: vueAccueil }, "← Accueil"),
+      h("span", {}, "Mon historique"),
+      h("span", {}),
+    ),
+    h(
+      "section",
+      { class: "carte bilan" },
+      h("div", {}, h("strong", {}, `${vues.length}/${questions.length}`), h("span", {}, "questions vues")),
+      h("div", {}, h("strong", {}, String(nbReponses)), h("span", {}, "réponses données")),
+      h("div", {}, h("strong", {}, nbReponses ? `${Math.round((100 * nbJustes) / nbReponses)} %` : "–"), h("span", {}, "réussite globale")),
+    ),
+    premiere ? h("p", { class: "aide" }, `Journal tenu depuis le ${dateCourte(premiere)}.`) : "",
+    h(
+      "section",
+      { class: "carte" },
+      h("h2", {}, "Par thème (dernière réponse à chaque question)"),
+      h(
+        "div",
+        { class: "themes" },
+        parTheme.map((t) =>
+          h(
+            "div",
+            { class: "theme" },
+            h("span", {}, `${t.c.emoji} ${t.c.nom}`),
+            h("div", { class: "jauge", title: `${t.justes} réussies, ${t.aRevoir} à revoir, ${t.total - t.vues} jamais vues` },
+              h("div", { class: "j-juste", style: `width:${(100 * t.justes) / t.total}%` }),
+              h("div", { class: "j-faux", style: `width:${(100 * t.aRevoir) / t.total}%` }),
+            ),
+            h("span", { class: "chiffres" }, `${t.justes} ✓ · ${t.aRevoir} ✗ · ${t.total - t.vues} jamais vues`),
+          ),
+        ),
+      ),
+    ),
+    h(
+      "div",
+      { class: "puces" },
+      ([
+        ["toutes", `Toutes (${vues.length})`],
+        ["reussies", `Réussies (${vues.filter(({ s }) => s.derniereJuste).length})`],
+        ["a-revoir", `À revoir (${vues.filter(({ s }) => !s.derniereJuste).length})`],
+      ] as [FiltreHistorique, string][]).map(([f, libelle]) => puce(libelle, f === filtre, () => vueHistorique(f))),
+    ),
+    h(
+      "div",
+      { class: "historique" },
+      visibles.length === 0 && h("p", { class: "aide" }, "Aucune question dans cette liste."),
+      visibles.map(({ q, s }) => {
+        const contenu = h("div", { class: "fiche" });
+        const details = h(
+          "details",
+          { class: `entree ${s.derniereJuste ? "juste" : "faux"}` },
+          h(
+            "summary",
+            {},
+            h("span", { class: "marque" }, s.derniereJuste ? "✓" : "✗"),
+            h(
+              "span",
+              { class: "titre-entree" },
+              intitule(q),
+              h(
+                "small",
+                {},
+                `${categorieParId.get(q.categorie)?.emoji ?? ""} ${LIBELLES_FORMAT[q.format]} · ${s.justes}/${s.vues} juste${s.justes > 1 ? "s" : ""} · ${dateCourte(s.date)}`,
+              ),
+            ),
+          ),
+          contenu,
+        );
+        // La fiche n'est construite qu'à l'ouverture, pour garder la liste légère.
+        details.addEventListener("toggle", () => {
+          if (details.open && !contenu.hasChildNodes()) {
+            contenu.append(
+              ...[q.format === "devine-pays" && blocExtrait(q), ...fiche(q, true)].filter(garder),
+              h("button", { class: "secondaire", onclick: () => rejouerUne(q) }, "Rejouer cette question"),
+            );
+          }
+        });
+        return details;
+      }),
+    ),
+  );
+}
+
+function rejouerUne(q: Question): void {
+  const s: Session = { mode: "libre", pool: poolFiltre(), vuesSession: new Set(), resultats: [] };
+  vueQuestion(s, q);
 }
 
 function intitule(q: Question): string {
@@ -406,9 +573,9 @@ function intitule(q: Question): string {
     case "qui-dit-quoi":
       return q.question;
     case "vrai-faux-selon":
-      return q.affirmation;
+      return `« ${q.affirmation} »`;
     case "devine-pays":
-      return q.extrait;
+      return `${q.consigne} ${q.extrait}`;
   }
 }
 

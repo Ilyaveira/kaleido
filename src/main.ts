@@ -53,6 +53,11 @@ function basculer<T>(ens: Set<T>, val: T): void {
     if (ens.size > 1) ens.delete(val);
   } else ens.add(val);
   vueAccueil();
+
+// Rend l'app installable (écran d'accueil) et jouable hors ligne.
+if ("serviceWorker" in navigator && import.meta.env.PROD) {
+  navigator.serviceWorker.register("./sw.js").catch(() => {});
+}
 }
 
 function vueAccueil(): void {
@@ -119,6 +124,11 @@ function vueAccueil(): void {
               if (confirm("Effacer toute ta progression ?")) {
                 toutEffacer();
                 vueAccueil();
+
+// Rend l'app installable (écran d'accueil) et jouable hors ligne.
+if ("serviceWorker" in navigator && import.meta.env.PROD) {
+  navigator.serviceWorker.register("./sw.js").catch(() => {});
+}
               }
             },
           },
@@ -403,3 +413,8 @@ function intitule(q: Question): string {
 }
 
 vueAccueil();
+
+// Rend l'app installable (écran d'accueil) et jouable hors ligne.
+if ("serviceWorker" in navigator && import.meta.env.PROD) {
+  navigator.serviceWorker.register("./sw.js").catch(() => {});
+}

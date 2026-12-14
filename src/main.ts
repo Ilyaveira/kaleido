@@ -228,6 +228,8 @@ type Conclure = (juste: boolean, detail: Node[]) => void;
 /** QCM et Devine le pays : un choix parmi plusieurs, ordre mélangé à chaque affichage. */
 function poserChoix(q: QuestionQcm | QuestionDevinePays, enonce: string, zone: HTMLElement, conclure: Conclure): Node[] {
   const ordre = melanger(q.choix.map((_, i) => i));
+  // Le texte d'origine trahirait la langue, donc le pays : on ne le dévoile qu'après la réponse.
+  const extrait = q.format === "devine-pays" ? blocExtrait(q, false) : null;
   const boutons = ordre.map((i) =>
     h(
       "button",
@@ -239,6 +241,7 @@ function poserChoix(q: QuestionQcm | QuestionDevinePays, enonce: string, zone: H
             if (ordre[k] === q.bonneReponse) b.classList.add("bonne");
             else if (ordre[k] === i) b.classList.add("mauvaise");
           });
+          if (extrait && q.format === "devine-pays") extrait.replaceWith(blocExtrait(q, true));
           conclure(i === q.bonneReponse, fiche(q, false));
         },
       },
@@ -246,7 +249,7 @@ function poserChoix(q: QuestionQcm | QuestionDevinePays, enonce: string, zone: H
     ),
   );
   zone.replaceChildren(h("div", { class: "liste-choix" }, boutons));
-  return [h("h2", { class: "enonce" }, enonce), q.format === "devine-pays" && blocExtrait(q)].filter(garder);
+  return [h("h2", { class: "enonce" }, enonce), extrait].filter(garder);
 }
 
 const VERDICTS: [QuestionVraiFaux["verdict"], string][] = [
@@ -360,8 +363,9 @@ function fiche(q: Question, avecReponse: boolean): Node[] {
   }
 }
 
-function blocExtrait(q: QuestionDevinePays): HTMLElement {
-  return h("blockquote", { class: "extrait" }, q.extrait, q.original ? h("span", { class: "original" }, q.original) : null);
+function blocExtrait(q: QuestionDevinePays, avecOriginal: boolean): HTMLElement {
+  const original = avecOriginal && q.original ? h("span", { class: "original" }, q.original) : null;
+  return h("blockquote", { class: "extrait" }, q.extrait, original);
 }
 
 const STATUTS: Record<StatutPreuves, { libelle: string; aide: string }> = {
@@ -551,7 +555,7 @@ function vueHistorique(filtre: FiltreHistorique): void {
         details.addEventListener("toggle", () => {
           if (details.open && !contenu.hasChildNodes()) {
             contenu.append(
-              ...[q.format === "devine-pays" && blocExtrait(q), ...fiche(q, true)].filter(garder),
+              ...[q.format === "devine-pays" && blocExtrait(q, true), ...fiche(q, true)].filter(garder),
               h("button", { class: "secondaire", onclick: () => rejouerUne(q) }, "Rejouer cette question"),
             );
           }

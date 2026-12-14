@@ -102,16 +102,16 @@
     "sousCategorie": "Littérature étrangère",
     "difficulte": 3,
     "consigne": "Ce recueil perdu, cité au Xe siècle par l'historien al-Masʿûdî, est considéré comme l'ancêtre des Mille et Une Nuits. De quelle aire culturelle vient-il ?",
-    "extrait": "Hazār afsān, « Mille contes »",
+    "extrait": "« Mille contes »",
     "original": "هزار افسان (Hazār afsān)",
     "choix": [
       "Chine",
-      "Éthiopie",
+      "Monde arabe",
       "Perse",
       "Arménie"
     ],
     "bonneReponse": 2,
-    "explication": "Al-Masʿûdî (mort en 956) est le plus ancien témoin d'un recueil de ce titre : il le cite parmi des contes traduits du persan, du sanskrit et du grec. Selon l'orientaliste Ulrich Marzolph, le récit-cadre des Nuits provient de cet ouvrage en moyen-persan (pehlevi), qui reprenait lui-même en partie des éléments indiens. L'origine persane a été débattue : au XIXe siècle, Joseph von Hammer la défendait, Silvestre de Sacy la rejetait.",
+    "explication": "Les Nuits que l'on connaît sont en arabe, mais leur ancêtre ne l'est pas. Al-Masʿûdî (mort en 956) est le plus ancien témoin d'un recueil de ce titre : il le cite parmi des contes traduits du persan, du sanskrit et du grec. Selon l'orientaliste Ulrich Marzolph, le récit-cadre des Nuits provient de cet ouvrage en moyen-persan (pehlevi), qui reprenait lui-même en partie des éléments indiens. L'origine persane a été débattue : au XIXe siècle, Joseph von Hammer la défendait, Silvestre de Sacy la rejetait.",
     "sources": [
       {
         "titre": "Alf layla wa layla",
@@ -653,7 +653,7 @@
     "sousCategorie": "Mythologies",
     "difficulte": 2,
     "consigne": "De quelle tradition vient ce récit du déluge ?",
-    "extrait": "Un petit poisson demande protection à Manu et lui promet de le sauver d'un déluge à venir. Manu le garde dans un pot, où il grandit, puis construit un bateau, comme le poisson le lui a dit. Le déluge arrive au moment annoncé.",
+    "extrait": "Un petit poisson demande protection à un homme et lui promet de le sauver d'un déluge à venir. L'homme le garde dans un pot, où il grandit, puis construit un bateau, comme le poisson le lui a dit. Le déluge arrive au moment annoncé.",
     "original": "मनु (Manu) · मत्स्य (Matsya, « poisson »)",
     "choix": [
       "Mésopotamie",
@@ -662,7 +662,7 @@
       "Inde"
     ],
     "bonneReponse": 3,
-    "explication": "Ce récit vient du Shatapatha Brahmana, texte védique, le plus ancien à raconter le déluge de Manu. Sa date est débattue ; certaines sources le situent vers le VIe siècle av. J.-C. Le poisson n'y est associé à aucun dieu. Plus tard, les Purana et le Mahabharata l'identifient à Matsya, avatar de Vishnou.",
+    "explication": "L'homme s'appelle Manu. Ce récit vient du Shatapatha Brahmana, texte védique, le plus ancien à raconter le déluge de Manu. Sa date est débattue ; certaines sources le situent vers le VIe siècle av. J.-C. Le poisson n'y est associé à aucun dieu. Plus tard, les Purana et le Mahabharata l'identifient à Matsya, avatar de Vishnou.",
     "sources": [
       {
         "titre": "Deluge, The (Encyclopædia Britannica, 11e éd., 1911)",

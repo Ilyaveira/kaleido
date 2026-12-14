@@ -514,18 +514,18 @@
     "format": "devine-pays",
     "categorie": "histoire",
     "sousCategorie": "XXe et XXIe siècles",
-    "difficulte": 1,
-    "consigne": "Dans quel pays appelle-t-on ainsi la guerre du Vietnam ?",
+    "difficulte": 2,
+    "consigne": "Quel pays donne officiellement ce nom à une guerre du XXe siècle ?",
     "extrait": "« Guerre de résistance contre l'Amérique pour le salut de la nation »",
     "original": "Kháng chiến chống Mỹ, cứu nước",
     "choix": [
       "Vietnam",
       "Chine",
-      "Cambodge",
-      "Laos"
+      "Corée du Nord",
+      "Cuba"
     ],
     "bonneReponse": 0,
-    "explication": "C'est le nom officiel au Vietnam, souvent abrégé en « Kháng chiến chống Mỹ » (guerre de résistance contre l'Amérique). Les sources vietnamiennes la datent de 1954 à 1975.",
+    "explication": "C'est le nom officiel de la guerre du Vietnam au Vietnam, souvent abrégé en « Kháng chiến chống Mỹ » (guerre de résistance contre l'Amérique). Les sources vietnamiennes la datent de 1954 à 1975. Ne pas confondre avec le nom chinois de la guerre de Corée : « guerre pour résister à l'Amérique et aider la Corée ».",
     "regards": [
       {
         "pays": "Vietnam",
@@ -564,8 +564,8 @@
     "format": "devine-pays",
     "categorie": "histoire",
     "sousCategorie": "XXe et XXIe siècles",
-    "difficulte": 1,
-    "consigne": "Dans quel pays appelle-t-on ainsi la guerre d'Indochine ?",
+    "difficulte": 2,
+    "consigne": "Quel pays donne ce nom à la guerre qui l'a opposé à la France au milieu du XXe siècle ?",
     "extrait": "« Guerre de résistance contre la France »",
     "original": "Kháng chiến chống Pháp",
     "choix": [
@@ -675,17 +675,17 @@
     "categorie": "histoire",
     "sousCategorie": "XIXe siècle",
     "difficulte": 2,
-    "consigne": "Dans quel pays appelle-t-on ainsi la guerre américano-mexicaine (1846-1848) ?",
-    "extrait": "« L'intervention états-unienne au Mexique »",
+    "consigne": "Quel pays appelle ainsi une guerre du XIXe siècle ?",
+    "extrait": "« L'intervention états-unienne »",
     "original": "Intervención estadounidense en México",
     "choix": [
       "Mexique",
       "Espagne",
-      "Cuba",
-      "Guatemala"
+      "Canada",
+      "Royaume-Uni"
     ],
     "bonneReponse": 0,
-    "explication": "Au Mexique, on parle d'« intervención estadounidense » ou « norteamericana ». Selon l'historienne Josefina Zoraida Vázquez, on parlait d'abord de « guerre du Texas » en 1846 ; l'expression d'« intervention » s'impose après le débarquement du général Scott à Veracruz. À l'issue de cette guerre, le Mexique cède une grande partie de son territoire.",
+    "explication": "C'est la guerre américano-mexicaine (1846-1848). Au Mexique, on parle d'« intervención estadounidense » ou « norteamericana ». Selon l'historienne Josefina Zoraida Vázquez, on parlait d'abord de « guerre du Texas » en 1846 ; l'expression d'« intervention » s'impose après le débarquement du général Scott à Veracruz. À l'issue de cette guerre, le Mexique cède une grande partie de son territoire.",
     "regards": [
       {
         "pays": "Mexique",

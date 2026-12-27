@@ -32,6 +32,8 @@ const SANS_CODE: Record<string, number> = {
   "Pays-Bas et Flandre belge": 0,
   "Portugal et Brésil": 1,
   "Royaume-Uni et États-Unis": 0,
+  "États baltes et Pologne": 2,
+  "Afrique (point de vue publié par Al Jazeera)": 5,
 };
 
 /** Index de la région d'un regard ; -1 pour le cœur (France, instances internationales, inconnu). */

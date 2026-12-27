@@ -60,6 +60,9 @@
     "categorie": "histoire",
     "sousCategorie": "Guerres mondiales",
     "difficulte": 2,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
     "question": "Quand commence « la » guerre, dans le récit national de chaque pays ?",
     "regards": [
       {
@@ -185,6 +188,9 @@
     "categorie": "histoire",
     "sousCategorie": "Guerres mondiales",
     "difficulte": 2,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
     "question": "Pourquoi la Russie célèbre-t-elle la victoire sur l'Allemagne nazie le 9 mai, et non le 8 ?",
     "choix": [
       "Parce que la capitulation a pris effet le 8 mai à 23 h 01, heure d'Europe centrale, alors qu'il était déjà le 9 mai à Moscou",
@@ -275,6 +281,9 @@
     "categorie": "histoire",
     "sousCategorie": "Guerres mondiales",
     "difficulte": 3,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
     "question": "En mai 1945, d'après un sondage Ifop, quelle nation les Français jugeaient-ils avoir le plus contribué à la défaite de l'Allemagne ?",
     "choix": [
       "L'URSS",
@@ -453,6 +462,9 @@
     "categorie": "histoire",
     "sousCategorie": "XXe et XXIe siècles",
     "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
     "affirmation": "En France, on a toujours officiellement parlé de « guerre d'Algérie ».",
     "enFrance": "« Guerre d'Algérie » est aujourd'hui l'expression courante en France.",
     "verdict": "faux",
@@ -515,6 +527,9 @@
     "categorie": "histoire",
     "sousCategorie": "XXe et XXIe siècles",
     "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
     "consigne": "Quel pays donne officiellement ce nom à une guerre du XXe siècle ?",
     "extrait": "« Guerre de résistance contre l'Amérique pour le salut de la nation »",
     "original": "Kháng chiến chống Mỹ, cứu nước",
@@ -565,6 +580,10 @@
     "categorie": "histoire",
     "sousCategorie": "XXe et XXIe siècles",
     "difficulte": 2,
+    "focus": [
+      "colonialisme",
+      "guerre-froide"
+    ],
     "consigne": "Quel pays donne ce nom à la guerre qui l'a opposé à la France au milieu du XXe siècle ?",
     "extrait": "« Guerre de résistance contre la France »",
     "original": "Kháng chiến chống Pháp",
@@ -613,6 +632,9 @@
     "categorie": "histoire",
     "sousCategorie": "XXe et XXIe siècles",
     "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
     "consigne": "Quel pays appelle ainsi la crise des missiles de Cuba (octobre 1962) ?",
     "extrait": "« La crise des Caraïbes »",
     "original": "Карибский кризис (Karibski krizis)",
@@ -723,6 +745,9 @@
     "categorie": "histoire",
     "sousCategorie": "Ancien Régime (1500-1789)",
     "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
     "consigne": "Dans quel pays appelle-t-on ainsi le volet nord-américain de la guerre de Sept Ans ?",
     "extrait": "« French and Indian War »",
     "choix": [
@@ -777,6 +802,10 @@
     "categorie": "histoire",
     "sousCategorie": "XXe et XXIe siècles",
     "difficulte": 2,
+    "focus": [
+      "colonialisme",
+      "guerre-froide"
+    ],
     "consigne": "Quel pays appelle ainsi la crise de Suez (1956) ?",
     "extrait": "« L'Agression tripartite »",
     "original": "العدوان الثلاثي (al-ʿUdwān al-Thulāthī)",
@@ -827,6 +856,9 @@
     "categorie": "histoire",
     "sousCategorie": "XXe et XXIe siècles",
     "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
     "consigne": "Dans quel pays appelle-t-on ainsi la guerre de Corée ?",
     "extrait": "« Guerre pour résister à l'Amérique et aider la Corée »",
     "original": "抗美援朝战争 (Kàng Měi Yuán Cháo zhànzhēng)",
@@ -903,6 +935,9 @@
     "categorie": "histoire",
     "sousCategorie": "XIXe siècle",
     "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
     "question": "En 1825, que la France exige-t-elle d'Haïti en échange de la reconnaissance de son indépendance ?",
     "choix": [
       "La cession de la presqu'île du Môle Saint-Nicolas",
@@ -1014,6 +1049,9 @@
     "categorie": "histoire",
     "sousCategorie": "XIXe siècle",
     "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
     "consigne": "Dans quel pays le chef de l'État décrit-il ainsi, en 2021, la période ouverte par une guerre de 1840 ?",
     "extrait": "« Le pays a subi une profonde humiliation, le peuple de grandes souffrances, et la civilisation a été plongée dans l'obscurité. »",
     "original": "国家蒙辱、人民蒙难、文明蒙尘 (guójiā méng rǔ, rénmín méng nàn, wénmíng méng chén)",
@@ -1346,6 +1384,9 @@
     "categorie": "histoire",
     "sousCategorie": "XXe et XXIe siècles",
     "difficulte": 1,
+    "focus": [
+      "guerre-froide"
+    ],
     "consigne": "Où appelait-on officiellement ainsi le mur de Berlin ?",
     "extrait": "« Rempart de protection antifasciste »",
     "original": "Antifaschistischer Schutzwall",
@@ -1650,6 +1691,9 @@
     "categorie": "histoire",
     "sousCategorie": "XXe et XXIe siècles",
     "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
     "question": "Quel jour chaque pays fête-t-il son indépendance de 1947 ?",
     "regards": [
       {
@@ -1731,5 +1775,2317 @@
         }
       ]
     }
+  },
+  {
+    "id": "vf-loi-2005-role-positif",
+    "format": "vrai-faux-selon",
+    "categorie": "histoire",
+    "sousCategorie": "Politique française",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
+    "affirmation": "Une loi française a demandé aux programmes scolaires de reconnaître le « rôle positif » de la présence française outre-mer.",
+    "enFrance": "On entend souvent que la France n'a jamais légiféré sur la manière d'enseigner la colonisation.",
+    "verdict": "vrai",
+    "explication": "L'article 4 de la loi du 23 février 2005 portant reconnaissance de la Nation en faveur des Français rapatriés disposait que « les programmes scolaires reconnaissent en particulier le rôle positif de la présence française outre-mer, notamment en Afrique du Nord ». Après une forte contestation d'historiens et une crise diplomatique avec l'Algérie, le Conseil constitutionnel a jugé que cet alinéa relevait du règlement, et il a été abrogé par un décret du 15 février 2006.",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "L'alinéa sur le « rôle positif » est voté en 2005, puis abrogé en 2006 après le déclassement prononcé par le Conseil constitutionnel ; le reste de la loi est toujours en vigueur.",
+        "sources": [
+          {
+            "titre": "Projet de loi portant reconnaissance de la Nation et contribution nationale en faveur des Français rapatriés (dossier législatif)",
+            "editeur": "Sénat",
+            "url": "https://www.senat.fr/dossierleg/pjl03-356.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Loi « histoire » et déclassement",
+            "editeur": "Petites affiches (Lextenso)",
+            "url": "https://www.labase-lextenso.fr/petites-affiches/2006-n34/loi-histoire-et-declassement-PA200603401",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Algérie",
+        "code": "DZ",
+        "recit": "La loi provoque en 2005 une vive protestation des autorités algériennes et contribue à l'abandon du projet de traité d'amitié franco-algérien ; à Alger, elle reste citée comme exemple d'une mémoire française qui glorifie la colonisation.",
+        "sources": [
+          {
+            "titre": "France-Algérie : le président Tebboune agite le 8 mai de tous les contentieux",
+            "editeur": "Financial Afrik",
+            "url": "https://www.financialafrik.com/2020/05/09/france-algerie-le-president-tebboune-agite-le-8-mai-de-tous-les-contentieux/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-mau-mau-reglement-2013",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
+    "question": "En 2013, qu'a fait le Royaume-Uni pour les Kényans torturés pendant la répression de la révolte des Mau Mau (1952-1960) ?",
+    "choix": [
+      "Il a versé 19,9 millions de livres à 5 228 victimes, en exprimant ses « sincères regrets » sans reconnaître de responsabilité juridique",
+      "Il a présenté des excuses officielles devant l'ONU et reconnu un génocide",
+      "Il a refusé toute indemnisation, faute de preuves",
+      "Il a restitué des terres confisquées aux familles Kikuyu"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le 6 juin 2013, le ministre des Affaires étrangères William Hague annonce aux Communes un règlement à l'amiable de 19,9 millions de livres pour 5 228 plaignants. Le gouvernement « regrette sincèrement que ces abus aient eu lieu », mais continue de nier toute responsabilité juridique « au nom du gouvernement et des contribuables britanniques ». Le procès avait été rendu possible par la découverte d'archives coloniales longtemps cachées.",
+    "ailleurs": [
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "La formule retenue est celle du regret, pas de l'aveu : « The British government sincerely regrets that these abuses took place », tout en refusant la responsabilité juridique.",
+        "sources": [
+          {
+            "titre": "Statement to Parliament on settlement of Mau Mau claims",
+            "editeur": "Foreign & Commonwealth Office (gov.uk)",
+            "url": "https://www.gov.uk/government/news/statement-to-parliament-on-settlement-of-mau-mau-claims",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          }
+        ]
+      },
+      {
+        "pays": "Kenya",
+        "code": "KE",
+        "recit": "La presse kényane salue une première, tout en soulignant que la somme reste modeste au regard des souffrances ; au Kenya, les Mau Mau sont honorés comme combattants de la liberté, et le 20 octobre est devenu en 2010 le « Mashujaa Day », jour des héros.",
+        "sources": [
+          {
+            "titre": "Britain to compensate Kenya Mau Mau for colonial-era abuse",
+            "editeur": "Daily Nation",
+            "url": "https://nation.africa/kenya/news/world/britain-to-compensate-kenya-mau-mau-for-colonial-era-abuse--867332",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Mau Mau: Breaking the silence of colonial torture",
+            "editeur": "Al Jazeera (tribune)",
+            "url": "https://www.aljazeera.com/opinions/2013/6/14/mau-mau-breaking-the-silence-of-colonial-torture",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-genocide-herero-nama",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XIXe siècle",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
+    "question": "Quel pays a reconnu en 2021 avoir commis un génocide contre les Herero et les Nama, au début du XXe siècle ?",
+    "choix": [
+      "L'Allemagne, en Namibie",
+      "Le Portugal, en Angola",
+      "La Belgique, au Congo",
+      "Le Royaume-Uni, en Afrique du Sud"
+    ],
+    "bonneReponse": 0,
+    "explication": "Entre 1904 et 1908, dans le Sud-Ouest africain allemand (actuelle Namibie), au moins 60 000 Herero et environ 10 000 Nama sont tués. Le 28 mai 2021, le ministre allemand des Affaires étrangères Heiko Maas qualifie officiellement ces crimes de génocide et annonce plus de 1,1 milliard d'euros d'aide au développement sur 30 ans, en précisant que ce n'est pas une « réparation » ouvrant droit à une indemnisation juridique.",
+    "ailleurs": [
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "Berlin reconnaît le génocide « d'un point de vue actuel » et parle d'un geste de réconciliation, pas de réparations.",
+        "sources": [
+          {
+            "titre": "Germany recognises colonial-era massacres in Namibia as genocide",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2021/5/28/germany-recognises-colonial-era-massacres-in-namibia-as-genocide",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          }
+        ]
+      },
+      {
+        "pays": "Namibie",
+        "code": "NA",
+        "recit": "La présidence namibienne y voit « un premier pas dans la bonne direction » et attend des excuses officielles ; le chef suprême herero Vekuii Rukoro dénonce un accord « bradé », négocié sans les communautés concernées.",
+        "sources": [
+          {
+            "titre": "Germany recognises colonial-era massacres in Namibia as genocide",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2021/5/28/germany-recognises-colonial-era-massacres-in-namibia-as-genocide",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "Germany recognizes colonial-era genocide in Namibia but survivors say it's not enough",
+            "editeur": "Global Voices",
+            "url": "https://globalvoices.org/2021/06/10/germany-recognizes-colonial-era-genocide-in-namibia-but-survivors-say-its-not-enough/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-1857-guerre-independance",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XIXe siècle",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
+    "consigne": "Dans quel pays appelle-t-on ainsi la grande révolte de 1857 contre la Compagnie des Indes orientales ?",
+    "extrait": "« Première guerre d'indépendance »",
+    "original": "प्रथम स्वतंत्रता संग्राम (pratham svatantratā saṅgrām)",
+    "choix": [
+      "Royaume-Uni",
+      "Inde",
+      "Bangladesh",
+      "Népal"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les Britanniques ont longtemps parlé de « Mutinerie indienne » ou de « Révolte des cipayes » (Sepoy Mutiny), insistant sur la rébellion de soldats. En 1909, le militant nationaliste V. D. Savarkar publie The Indian War of Independence of 1857, qui popularise l'idée d'une guerre de libération nationale. En Inde, « première guerre d'indépendance » est devenu l'expression courante et officielle ; les historiens discutent encore de sa portée réelle, la révolte étant restée surtout limitée au nord du sous-continent.",
+    "regards": [
+      {
+        "pays": "Inde",
+        "code": "IN",
+        "recit": "L'expression s'impose après l'indépendance ; le centenaire de 1957 et le 150e anniversaire de 2007 sont célébrés officiellement comme ceux de la « première guerre d'indépendance ».",
+        "sources": [
+          {
+            "titre": "Savarkar, The Indian War of Independence of 1857 (édition numérisée)",
+            "editeur": "Columbia University Libraries",
+            "url": "https://www.columbia.edu/cu/lweb/digital/collections/cul/texts/ldpd_6260651_000/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Names of the Indian Rebellion of 1857",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Names_of_the_Indian_Rebellion_of_1857",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le terme de « Mutiny » a dominé l'historiographie britannique de l'époque victorienne ; on lui préfère aujourd'hui « Indian Rebellion of 1857 » ou « Uprising ».",
+        "sources": [
+          {
+            "titre": "Names of the Indian Rebellion of 1857",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Names_of_the_Indian_Rebellion_of_1857",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-regrets-roi-philippe-congo",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
+    "question": "Le 30 juin 2020, pour les 60 ans de l'indépendance du Congo, qu'exprime le roi des Belges Philippe dans une lettre au président Félix Tshisekedi ?",
+    "choix": [
+      "Ses « plus profonds regrets » pour les blessures du passé, sans présenter d'excuses",
+      "Des excuses officielles au nom de l'État belge",
+      "La reconnaissance d'un génocide",
+      "Rien : la Belgique n'a jamais commenté la colonisation"
+    ],
+    "bonneReponse": 0,
+    "explication": "C'est la première fois qu'un souverain belge exprime publiquement des regrets pour les violences commises au temps de l'État indépendant du Congo, propriété personnelle de Léopold II (1885-1908), puis de la colonie belge. La lettre parle de « plus profonds regrets » mais pas d'excuses, ce que la presse belge a aussitôt relevé. Une commission parlementaire spéciale sur le passé colonial a ensuite travaillé de 2020 à 2022, sans parvenir à un accord sur des excuses.",
+    "ailleurs": [
+      {
+        "pays": "Belgique",
+        "code": "BE",
+        "recit": "Le geste est salué comme historique par la classe politique, mais la presse titre « des regrets, pas d'excuses » ; la Première ministre Sophie Wilmès appelle à « un parcours de vérité ».",
+        "sources": [
+          {
+            "titre": "Dans une lettre adressée à Félix Tshisekedi, le roi Philippe exprime ses « plus profonds regrets »",
+            "editeur": "La Libre Belgique",
+            "url": "https://www.lalibre.be/international/afrique/dans-une-lettre-adressee-a-felix-tshisekedi-le-roi-philippe-exprime-ses-plus-profonds-regrets-5efa3f319978e21bd0d7d85a",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Revue de presse : des regrets mais pas d'excuses",
+            "editeur": "RTBF",
+            "url": "https://www.rtbf.be/article/revue-de-presse-des-regrets-mais-pas-dexcuses-10532835",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "République démocratique du Congo",
+        "code": "CD",
+        "recit": "Félix Tshisekedi répond en appelant Belges et Congolais à écrire ensemble l'histoire de la colonisation ; une partie de la diaspora demande des gestes concrets.",
+        "sources": [
+          {
+            "titre": "En réponse aux regrets exprimés par le roi Philippe, Tshisekedi appelle Belges et Congolais à écrire ensemble l'histoire de la colonisation",
+            "editeur": "La Libre Belgique",
+            "url": "https://www.lalibre.be/international/afrique/en-reponse-aux-regrets-exprimes-par-le-roi-philippe-tshisekedi-appelle-belges-et-congolais-a-ecrire-ensemble-l-histoire-de-la-colonisation-5efb2c23d8ad585d0853bf23",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-8-mai-1945-algerie",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme",
+      "seconde-guerre-mondiale"
+    ],
+    "question": "En France, le 8 mai commémore la victoire de 1945. Que commémore l'Algérie le même jour, depuis 2020 ?",
+    "choix": [
+      "La « Journée nationale de la mémoire », en souvenir des massacres de Sétif, Guelma et Kherrata",
+      "Le débarquement allié en Afrique du Nord",
+      "L'indépendance du pays",
+      "La fin de la guerre d'Algérie"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le 8 mai 1945, à Sétif, un défilé célébrant la victoire où sont brandis des drapeaux nationalistes tourne à l'émeute ; une centaine d'Européens sont tués dans les jours qui suivent. La répression par l'armée, la police et des milices fait des milliers de morts dans le Constantinois. Le nombre reste discuté : les historiens avancent le plus souvent une fourchette de plusieurs milliers à environ 20 000 victimes, l'État algérien parle de 45 000. En 2020, le président Abdelmadjid Tebboune fait du 8 mai la « Journée nationale de la Mémoire ».",
+    "ailleurs": [
+      {
+        "pays": "Algérie",
+        "code": "DZ",
+        "recit": "Le 8 mai est commémoré par des « marches de la mémoire » à Sétif, Guelma et Kherrata ; les médias publics parlent de « génocide » et y voient le point de départ du nationalisme armé.",
+        "sources": [
+          {
+            "titre": "Le 8 mai consacré officiellement Journée de la mémoire en Algérie",
+            "editeur": "TSA Algérie",
+            "url": "https://www.tsa-algerie.com/le-8-mai-consacree-officiellement-journee-de-la-memoire-en-algerie/",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "Massacres du 8 mai 1945 : un génocide qui a fait tomber le dernier masque du colonialisme français",
+            "editeur": "Radio algérienne",
+            "url": "https://news.radioalgerie.dz/fr/node/64248",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le 8 mai est d'abord celui de la Victoire. En 2005, l'ambassadeur de France à Alger qualifie les massacres de Sétif de « tragédie inexcusable » ; le sujet reste peu présent dans les commémorations nationales.",
+        "sources": [
+          {
+            "titre": "Algeria to mark colonial-era massacre with inaugural 'Day of Memory'",
+            "editeur": "Middle East Eye",
+            "url": "https://www.middleeasteye.net/news/algeria-mark-colonial-era-massacre-inaugural-day-memory",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-thiaroye-massacre",
+    "format": "vrai-faux-selon",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme",
+      "seconde-guerre-mondiale"
+    ],
+    "affirmation": "La France a toujours qualifié de « massacre » la fusillade de tirailleurs africains à Thiaroye, au Sénégal, le 1er décembre 1944.",
+    "enFrance": "Thiaroye est longtemps resté absent des manuels ; on parlait au mieux de « mutinerie » réprimée.",
+    "verdict": "faux",
+    "explication": "Des tirailleurs rapatriés, dont beaucoup d'anciens prisonniers de guerre, réclamaient le paiement de leurs soldes ; l'armée française ouvre le feu. Le bilan officiel de l'époque est de 35 morts, des historiens estiment qu'il y en eut beaucoup plus, jusqu'à plusieurs centaines. Les présidents français ont employé des mots successifs : « pages sombres » en 2004, « répression sanglante » en 2012, « épouvantables et insupportables » en 2014. Le mot « massacre » n'apparaît que dans une lettre d'Emmanuel Macron du 28 novembre 2024.",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "La lettre du 28 novembre 2024 au président Bassirou Diomaye Faye écrit que la confrontation entre des soldats qui réclamaient leur solde et des troupes françaises a « abouti à un massacre ».",
+        "sources": [
+          {
+            "titre": "Thiaroye 44 : l'évolution de la parole officielle des autorités françaises",
+            "editeur": "Le Soleil (Sénégal)",
+            "url": "https://lesoleil.sn/actualites/thiaroye-44-levolution-de-la-parole-officielle-des-autorites-francaises/",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "For the first time, France's Macron calls 1944 killings of West African troops by French a massacre",
+            "editeur": "ABC News / AP",
+            "url": "https://abcnews.go.com/International/wireStory/time-frances-macron-calls-1944-killings-west-african-116310705",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          }
+        ]
+      },
+      {
+        "pays": "Sénégal",
+        "code": "SN",
+        "recit": "Le Sénégal commémore officiellement les 80 ans de Thiaroye en 2024 ; le président Faye salue la reconnaissance et demande l'ouverture complète des archives pour établir le nombre de victimes.",
+        "sources": [
+          {
+            "titre": "Sénégal : Macron reconnaît un « massacre » par les forces coloniales en 1944, dit le président sénégalais à l'AFP",
+            "editeur": "Dakaractu",
+            "url": "https://www.dakaractu.com/Senegal-Macron-reconnait-un-massacre-par-les-forces-coloniales-en-1944-dit-le-president-senegalais-a-l-AFP_a256225.amp.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-independance-indonesie",
+    "format": "qui-dit-quoi",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
+    "question": "De quand date l'indépendance de l'Indonésie ?",
+    "regards": [
+      {
+        "pays": "Indonésie",
+        "code": "ID",
+        "reponse": "17 août 1945",
+        "recit": "Sukarno et Hatta proclament l'indépendance le 17 août 1945, deux jours après la capitulation japonaise. Le 17 août est la fête nationale ; la guerre qui suit contre les Pays-Bas est appelée « révolution nationale ».",
+        "sources": [
+          {
+            "titre": "Dutch PM recognizes 1945 as Indonesia's independence",
+            "editeur": "The Jakarta Post",
+            "url": "https://www.thejakartapost.com/paper/2023/06/16/dutch-pm-recognizes-1945-as-indonesias-independence.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pays-Bas",
+        "code": "NL",
+        "reponse": "27 décembre 1949",
+        "recit": "La date officielle néerlandaise était celle du transfert de souveraineté, le 27 décembre 1949, après quatre ans de guerre. En juin 2023, le Premier ministre Mark Rutte reconnaît « pleinement et sans réserve » le 17 août 1945, mais son porte-parole précise que cela n'a pas de portée juridique.",
+        "sources": [
+          {
+            "titre": "NL recognises August 1945 as Indonesian independence date",
+            "editeur": "DutchNews.nl",
+            "url": "https://www.dutchnews.nl/2023/06/nl-recognises-august-1945-as-indonesian-independence-date/",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "Nederland erkent 17 augustus 1945 als onafhankelijkheidsdag Indonesië",
+            "editeur": "NOS",
+            "url": "https://nos.nl/l/2478878",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Les deux dates sont des faits établis. Le désaccord porte sur le critère : proclamation par le peuple colonisé ou transfert de souveraineté par la puissance coloniale. Reconnaître 1945, c'est aussi qualifier la guerre de 1945-1949 de guerre contre un État indépendant, et non d'« actions de police », l'expression néerlandaise de l'époque.",
+      "sources": [
+        {
+          "titre": "NL recognises August 1945 as Indonesian independence date",
+          "editeur": "DutchNews.nl",
+          "url": "https://www.dutchnews.nl/2023/06/nl-recognises-august-1945-as-indonesian-independence-date/",
+          "consulte": "2026-12-27",
+          "verification": "page"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-koh-i-noor",
+    "format": "qui-dit-quoi",
+    "categorie": "histoire",
+    "sousCategorie": "Institutions et politique internationale",
+    "difficulte": 3,
+    "focus": [
+      "colonialisme"
+    ],
+    "question": "À qui revient le diamant Koh-i-Noor, serti dans une couronne de la famille royale britannique ?",
+    "regards": [
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "reponse": "À la Couronne britannique, en vertu du traité de Lahore (1849)",
+        "recit": "Le diamant a été remis à la reine Victoria après l'annexion du Pendjab : l'article 3 du traité de Lahore de 1849 prévoit sa cession par le jeune maharaja Duleep Singh. Les gouvernements britanniques successifs ont refusé de le restituer.",
+        "sources": [
+          {
+            "titre": "The True Story of the Koh-i-Noor Diamond—and Why the British Won't Give It Back",
+            "editeur": "Smithsonian Magazine",
+            "url": "https://www.smithsonianmag.com/history/true-story-koh-i-noor-diamondand-why-british-wont-give-it-back-180964660",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Inde",
+        "code": "IN",
+        "reponse": "À l'Inde, d'où il a été pris",
+        "recit": "L'Inde a demandé son retour à plusieurs reprises. En 2016, le solliciteur général déclare devant la Cour suprême qu'il n'a été « ni volé ni pris de force », avant que le gouvernement ne corrige en affirmant vouloir le récupérer « à l'amiable ».",
+        "sources": [
+          {
+            "titre": "Kohinoor diamond: The treasure India cherishes",
+            "editeur": "Business Standard",
+            "url": "https://www.business-standard.com/article/current-affairs/kohinoor-diamond-the-treasure-india-cherishes-116041800871_1.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Only a spineless government can timidly declare the Kohinoor was a gift (tribune)",
+            "editeur": "The Wire",
+            "url": "https://thewire.in/history/only-a-spineless-government-can-timidly-declare-the-kohinoor-was-a-gift-to-indias-colonial-rulers",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pakistan",
+        "code": "PK",
+        "reponse": "Au Pakistan, Lahore ayant été la capitale de l'empire sikh",
+        "recit": "En 2016, un avocat saisit la Haute Cour de Lahore pour obtenir le retour du diamant ; le gouvernement pakistanais répond devant la cour qu'il a été cédé par accord en 1849.",
+        "sources": [
+          {
+            "titre": "Koh-i-Noor was given to UK after agreement, LHC told",
+            "editeur": "Dawn",
+            "url": "https://www.dawn.com/news/1254727",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "debattu",
+      "texte": "Les faits sont connus : le diamant est passé par les empires moghol, perse, afghan et sikh avant d'être cédé à la Compagnie des Indes en 1849, par un traité imposé à un enfant de dix ans après une défaite militaire. La question n'est pas factuelle mais juridique et morale : un traité signé dans ces conditions vaut-il titre de propriété ? L'Afghanistan et l'Iran l'ont aussi revendiqué.",
+      "sources": [
+        {
+          "titre": "The True Story of the Koh-i-Noor Diamond—and Why the British Won't Give It Back",
+          "editeur": "Smithsonian Magazine",
+          "url": "https://www.smithsonianmag.com/history/true-story-koh-i-noor-diamondand-why-british-wont-give-it-back-180964660",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Koh-i-Noor",
+          "editeur": "World History Encyclopedia",
+          "url": "https://worldhistory.org/Koh-i-Noor",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dp-coree-periode-occupation",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
+    "consigne": "Dans quel pays désigne-t-on ainsi la période 1910-1945 ?",
+    "extrait": "« Période de l'occupation forcée par l'impérialisme japonais »",
+    "original": "일제강점기 (ilje gangjeomgi)",
+    "choix": [
+      "Japon",
+      "Corée du Sud",
+      "Taïwan",
+      "Chine"
+    ],
+    "bonneReponse": 1,
+    "explication": "En Corée du Sud, l'expression « ilje gangjeomgi » s'est imposée pour la période ouverte par l'annexion de 1910 : elle insiste sur le caractère forcé et illégitime de la domination, quand l'expression plus neutre « époque de la domination japonaise » est jugée complaisante. Au Japon, on parle couramment de « période de gouvernement japonais » (日本統治時代, Nihon tōchi jidai).",
+    "sources": [
+      {
+        "titre": "Korea under Japanese rule",
+        "editeur": "Wikipédia (en)",
+        "url": "https://en.wikipedia.org/wiki/Korea_under_Japanese_rule",
+        "consulte": "2026-12-27",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "dp-hong-kong-retour",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
+    "consigne": "Où recommande-t-on officiellement cette expression pour désigner le 1er juillet 1997 à Hong Kong, plutôt que « rétrocession » ou « handover » ?",
+    "extrait": "« Retour à la mère patrie »",
+    "original": "回归祖国 (huíguī zǔguó)",
+    "choix": [
+      "Royaume-Uni",
+      "Gouvernement de Hong Kong et Chine",
+      "Taïwan",
+      "Singapour"
+    ],
+    "bonneReponse": 1,
+    "explication": "Une circulaire de la fonction publique hongkongaise de février 2015 recommande en anglais « return to China/the Motherland » ou « resume the exercise of sovereignty ». En 2018, le numéro deux du gouvernement, Matthew Cheung, estime que « handover » est un terme commode qui ne rend pas la « substance » de l'événement. Pour Pékin, la Chine n'a jamais perdu sa souveraineté, les traités du XIXe siècle étant « inégaux » ; en 2022, de nouveaux manuels affirment même que Hong Kong n'a jamais été une colonie. Le Royaume-Uni parle de « handover » ou de « transfer of sovereignty ».",
+    "regards": [
+      {
+        "pays": "Chine (Hong Kong)",
+        "code": "HK",
+        "recit": "Le gouvernement de Hong Kong a progressivement retiré « handover » de ses documents au profit de « return ».",
+        "sources": [
+          {
+            "titre": "Calling 1997 event 'handover' belies 'substance of momentous occasion', Hong Kong No 2 official Matthew Cheung says",
+            "editeur": "South China Morning Post",
+            "url": "https://amp.scmp.com/news/hong-kong/politics/article/2144478/calling-1997-event-handover-belies-substance-momentous",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "Hong Kong was ruled by Britain during occupation but was never its colony, education authorities say",
+            "editeur": "South China Morning Post",
+            "url": "https://amp.scmp.com/news/hong-kong/education/article/3187485/hong-kong-was-ruled-britain-during-occupation-was-never",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-madagascar-1947",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 3,
+    "focus": [
+      "colonialisme"
+    ],
+    "question": "Que commémore Madagascar chaque 29 mars ?",
+    "choix": [
+      "L'insurrection de 1947 contre la colonisation française et ses victimes",
+      "L'indépendance du pays",
+      "L'abolition de la monarchie merina",
+      "Le départ des dernières troupes françaises"
+    ],
+    "bonneReponse": 0,
+    "explication": "Dans la nuit du 29 au 30 mars 1947, une insurrection éclate dans l'est de l'île. La répression française dure jusqu'en 1948 ; le nombre de morts, de faim et de maladie surtout, est très discuté, de l'ordre de plusieurs dizaines de milliers selon les historiens. En 2005, Jacques Chirac évoque des « répressions inacceptables ». En avril 2025, Emmanuel Macron annonce une commission mixte franco-malgache d'historiens sur 1947 et dit vouloir créer les conditions d'un « pardon ».",
+    "ailleurs": [
+      {
+        "pays": "Madagascar",
+        "code": "MG",
+        "recit": "Le 29 mars est un jour férié de commémoration nationale des martyrs ; l'insurrection est présentée comme un « symbole de l'identité malgache ».",
+        "sources": [
+          {
+            "titre": "L'insurrection du 29 mars 1947 érigée en « symbole de l'identité malgache »",
+            "editeur": "AllAfrica / RFI",
+            "url": "https://fr.allafrica.com/stories/202403300114.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "L'insurrection du 29 mars 1947, mémoire collective de la Grande Île",
+            "editeur": "AllAfrica",
+            "url": "https://fr.allafrica.com/stories/202503290046.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le président Macron parle d'« atrocités », d'« une plaie très forte » dans l'histoire de Madagascar et d'un moment d'histoire commune « qu'il faut rouvrir ».",
+        "sources": [
+          {
+            "titre": "Emmanuel Macron, interview du 24 avril 2025 (politique étrangère)",
+            "editeur": "Vie publique",
+            "url": "https://www.vie-publique.fr/discours/298339-emmanuel-macron-24042025-politique-etrangere",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "À Madagascar, Macron veut créer les « conditions » du « pardon » de la colonisation",
+            "editeur": "Le360 / AFP",
+            "url": "https://afrique.le360.ma/afrique-de-lest/madagascar/a-madagascar-macron-veut-creer-les-conditions-du-pardon-de-la-colonisation_DXNX5QJP3NF7JL57VWK5YBRZYU/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-conference-berlin-partage",
+    "format": "vrai-faux-selon",
+    "categorie": "histoire",
+    "sousCategorie": "XIXe siècle",
+    "difficulte": 3,
+    "focus": [
+      "colonialisme"
+    ],
+    "affirmation": "À la conférence de Berlin (1884-1885), les Européens ont découpé la carte de l'Afrique et tracé ses frontières.",
+    "enFrance": "L'image d'Européens se partageant l'Afrique règle à la main autour d'une carte est très répandue.",
+    "verdict": "nuance",
+    "explication": "L'Acte général de Berlin (26 février 1885) n'attribue presque aucun territoire. Il fixe des règles : liberté du commerce dans le bassin du Congo, libre navigation sur le Congo et le Niger, et obligation, pour revendiquer une côte, de l'occuper effectivement et de le notifier aux autres puissances. La plupart des frontières sont tracées ensuite, pendant une trentaine d'années, par des centaines d'accords bilatéraux et de conquêtes. Mais la conférence a bien donné le cadre et accéléré la course aux territoires, sans qu'aucun Africain n'y soit invité : c'est pourquoi elle reste le symbole du partage.",
+    "regards": [
+      {
+        "pays": "Afrique (point de vue publié par Al Jazeera)",
+        "recit": "Pour beaucoup d'auteurs africains, Berlin reste « la conférence qui a divisé l'Afrique », le moment où son sort a été décidé sans elle.",
+        "sources": [
+          {
+            "titre": "Berlin 1884: Remembering the conference that divided Africa (tribune)",
+            "editeur": "Al Jazeera",
+            "url": "https://aljazeera.com/indepth/opinion/berlin-1884-remembering-conference-divided-africa-191115110808625.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Gabon",
+        "code": "GA",
+        "recit": "La presse gabonaise a publié une mise au point sur le « mythe du dépeçage » : les articles 34 et 35 de l'Acte ne visent que les côtes et l'occupation effective, et les frontières viennent de traités ultérieurs.",
+        "sources": [
+          {
+            "titre": "Berlin 1885 : le mythe du dépeçage de l'Afrique",
+            "editeur": "Gabonreview",
+            "url": "https://www.gabonreview.com/berlin-1885-le-mythe-du-depecage-de-lafrique/",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Conférence de Berlin",
+        "editeur": "World History Encyclopedia",
+        "url": "https://www.worldhistory.org/trans/fr/1-25963/conference-de-berlin/",
+        "consulte": "2026-12-27",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-katyn-aveu-1990",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "question": "Jusqu'en 1990, à qui l'URSS attribuait-elle officiellement le massacre de milliers d'officiers polonais à Katyn, en 1940 ?",
+    "choix": [
+      "À l'Allemagne nazie",
+      "À la résistance polonaise elle-même",
+      "À l'armée finlandaise",
+      "Elle niait qu'il ait eu lieu, sans désigner de coupable"
+    ],
+    "bonneReponse": 0,
+    "explication": "Au printemps 1940, le NKVD exécute environ 22 000 prisonniers polonais, officiers, policiers et membres de l'élite, dont plus de 4 000 dans la forêt de Katyn. Quand les Allemands découvrent les fosses en 1943, Moscou accuse les nazis, version maintenue pendant près de cinquante ans, y compris au procès de Nuremberg. Le 13 avril 1990, l'agence TASS reconnaît la responsabilité de Beria et du NKVD et exprime le « profond regret » de l'URSS pour « l'un des crimes les plus odieux de l'ère stalinienne ».",
+    "ailleurs": [
+      {
+        "pays": "Pologne",
+        "code": "PL",
+        "recit": "Évoquer Katyn est tabou en Pologne communiste ; le 13 avril est devenu en 2007 la Journée de la mémoire des victimes du crime de Katyn, et la catastrophe aérienne de Smolensk en 2010 a eu lieu sur le chemin d'une commémoration.",
+        "sources": [
+          {
+            "titre": "30 lat temu ZSRS przyznał się do zbrodni katyńskiej",
+            "editeur": "Dzieje.pl (Muzeum Historii Polski / PAP)",
+            "url": "https://dzieje.pl/aktualnosci/30-lat-temu-zsrs-przyznal-sie-do-zbrodni-katynskiej",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "recit": "Le 13 avril 1990, TASS désigne Beria et ses subordonnés. Depuis, la reconnaissance a connu des reculs : l'enquête russe close en 2004 a refusé de qualifier les faits de génocide.",
+        "sources": [
+          {
+            "titre": "Soviets admit, apologize for Katyn massacre",
+            "editeur": "UPI (archives, 13 avril 1990)",
+            "url": "https://www.upi.com/Archives/1990/04/13/Soviets-admit-apologize-for-Katyn-massacre/9889639979200/",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "On This Day: April 13, 1990",
+            "editeur": "The Moscow Times",
+            "url": "https://www.themoscowtimes.com/2019/04/13/on-this-day-april-13-1990-a65218",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-grande-guerre-asie-orientale",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "consigne": "Quel pays a officiellement baptisé ainsi la guerre qu'il menait dans le Pacifique et en Asie à partir de décembre 1941 ?",
+    "extrait": "« Guerre de la Grande Asie orientale »",
+    "original": "大東亜戦争 (Daitōa sensō)",
+    "choix": [
+      "Chine",
+      "Japon",
+      "États-Unis",
+      "Thaïlande"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le gouvernement japonais adopte ce nom au début de la guerre, en 1941 : il présente le conflit comme une lutte pour libérer l'Asie de l'Occident et bâtir une « sphère de coprospérité ». En décembre 1945, la presse, sous l'autorité de l'occupant américain, le remplace par « guerre du Pacifique » (太平洋戦争), un nom qui adopte le point de vue américain et laisse de côté le front chinois. Aujourd'hui, des historiens japonais préfèrent « guerre de l'Asie-Pacifique », et l'ancien nom reste employé par la droite nationaliste.",
+    "regards": [
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Le 7 décembre 1945, les journaux remplacent « Grande Asie orientale » par « Pacifique » ; le lendemain commence la publication d'une « Histoire de la guerre du Pacifique » rédigée par les services américains.",
+        "sources": [
+          {
+            "titre": "あの戦争の呼び名が、いつ「太平洋戦争」になったか知っていますか",
+            "editeur": "Gendai Business (Kōdansha)",
+            "url": "https://gendai.media/articles/-/57034",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "太平洋戦争／アジア太平洋戦争",
+            "editeur": "Sekaishi no mado",
+            "url": "https://y-history.net/appendix/wh1505-056.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-nankin-victimes",
+    "format": "qui-dit-quoi",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 3,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "question": "Combien de personnes ont été tuées lors du massacre de Nankin, après la prise de la ville par l'armée japonaise en décembre 1937 ?",
+    "regards": [
+      {
+        "pays": "Chine",
+        "code": "CN",
+        "reponse": "Plus de 300 000",
+        "recit": "Le chiffre de 300 000 victimes, retenu par le tribunal militaire de Nankin en 1947, est gravé à l'entrée du mémorial. Depuis une décision de l'Assemblée populaire nationale de février 2014, le 13 décembre est la journée nationale de commémoration.",
+        "sources": [
+          {
+            "titre": "China memorial days to mark massacre, war with Japan",
+            "editeur": "Radio Free Asia",
+            "url": "https://rfa.org/english/news/china/memorial-02282014101248.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "China holds national commemoration for Nanjing Massacre victims",
+            "editeur": "People's Daily",
+            "url": "https://en.people.cn/n3/2023/1213/c90000-20109660.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "reponse": "Un nombre « difficile à déterminer »",
+        "recit": "Le ministère japonais des Affaires étrangères admet qu'on ne peut nier le meurtre de non-combattants, des pillages et d'autres actes après l'entrée de l'armée à Nankin, mais juge qu'il existe de nombreuses estimations et qu'il est difficile de dire laquelle est la bonne.",
+        "sources": [
+          {
+            "titre": "History Issues Q&A (Q6)",
+            "editeur": "Ministère japonais des Affaires étrangères",
+            "url": "https://www.mofa.go.jp/policy/q_a/faq16.html",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "debattu",
+      "texte": "Le massacre lui-même est établi par de nombreux témoignages, y compris d'Occidentaux présents et de soldats japonais. Le désaccord porte sur le bilan : le tribunal de Tokyo (1948) parlait de plus de 200 000 morts, des historiens japonais avancent des fourchettes allant de quelques dizaines de milliers à plus de 200 000, selon la période, la zone et la distinction entre civils et prisonniers prise en compte.",
+      "sources": [
+        {
+          "titre": "Kasahara Tokushi, Reconciling Narratives of the Nanjing Massacre in Japanese and Chinese Textbooks",
+          "editeur": "United States Institute of Peace",
+          "url": "https://www.usip.org/sites/default/files/file/kasahara.pdf",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        },
+        {
+          "titre": "The Nanking Atrocity: An Interpretive Overview",
+          "editeur": "Cambridge University Press",
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/70DD7B6E62656489E166F97537F35E8F/S1557466007022279a.pdf/the-nanking-atrocity-an-interpretive-overview.pdf",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qdq-capitulation-japon",
+    "format": "qui-dit-quoi",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 3,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "question": "Qu'est-ce qui a surtout poussé le Japon à capituler en août 1945 ?",
+    "regards": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "Les bombes atomiques d'Hiroshima et de Nagasaki",
+        "recit": "Le récit dominant, dès l'article de l'ancien secrétaire à la Guerre Henry Stimson en 1947, est que les bombes ont mis fin à la guerre et évité une invasion très meurtrière.",
+        "sources": [
+          {
+            "titre": "Would Japan have surrendered without the atomic bombings?",
+            "editeur": "Stars and Stripes",
+            "url": "https://www.stripes.com/special-reports/world-war-ii-the-final-chapter/2015-08-05/would-japan-have-surrendered-without-the-atomic-bombings",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "reponse": "L'entrée en guerre de l'URSS",
+        "recit": "L'historiographie soviétique puis russe insiste sur l'offensive en Mandchourie lancée le 9 août 1945 ; une partie des historiens occidentaux, à la suite de Tsuyoshi Hasegawa (Racing the Enemy, 2005), juge aussi que ce choc a pesé plus lourd que les bombes.",
+        "sources": [
+          {
+            "titre": "Historians rethink Soviet role in Japan defeat",
+            "editeur": "The Moscow Times",
+            "url": "https://www.themoscowtimes.com/archive/historians-rethink-soviet-role-in-japan-defeat",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "60th anniversary of end of WWII: UCSB historian says research shows Soviet entry, not American bombs, forced surrender",
+            "editeur": "UC Santa Barbara",
+            "url": "https://news.ucsb.edu/2005/011992/60th-anniversary-end-wwii-approaches-ucsb-historian-says-research-shows-american-bombs",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "debattu",
+      "texte": "Les faits sont connus : bombe sur Hiroshima le 6 août, déclaration de guerre soviétique le 8 et offensive le 9, bombe sur Nagasaki le 9, décision impériale dans la nuit du 9 au 10. Les historiens s'opposent sur leur poids relatif dans la décision des dirigeants japonais, qui espéraient jusque-là une médiation soviétique.",
+      "sources": [
+        {
+          "titre": "The Atomic Bombs and the Soviet Invasion: What Drove Japan's Decision to Surrender?",
+          "editeur": "The Asia-Pacific Journal (Cambridge)",
+          "url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/0E9580B3E03434472A15432EB6D8AE05/S1557466007021742a.pdf/the-atomic-bombs-and-the-soviet-invasion-what-drove-japans-decision-to-surrender.pdf",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        },
+        {
+          "titre": "What ended World War II?",
+          "editeur": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/ideas/2011/08/15/the-deterrent-that-wasn/ye2XDdXK3qOcYmcQz9EDfJ/story.html",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qcm-la-nueve-paris",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "question": "Le 24 août 1944 au soir, les premiers soldats de la 2e division blindée à entrer dans Paris étaient en majorité…",
+    "choix": [
+      "Des républicains espagnols",
+      "Des Américains",
+      "Des tirailleurs sénégalais",
+      "Des Polonais"
+    ],
+    "bonneReponse": 0,
+    "explication": "La 9e compagnie du régiment de marche du Tchad, surnommée « la Nueve », comptait 146 Espagnols sur 160 hommes, réfugiés après la guerre civile. Commandée par le capitaine Raymond Dronne avec le lieutenant Amado Granell, elle entre par la porte d'Italie vers 20 heures et atteint l'Hôtel de Ville peu avant 21 h 30, à bord de half-tracks baptisés « Guadalajara », « Teruel », « Guernica » ou « Ebro ». Leur rôle a été longtemps effacé du récit gaullien d'un Paris « libéré par lui-même ».",
+    "ailleurs": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "La reconnaissance officielle vient soixante ans plus tard : plaque inaugurée le 25 août 2004, jardin de l'Hôtel de Ville renommé « jardin des Combattants de la Nueve » en 2015.",
+        "sources": [
+          {
+            "titre": "La Nueve, ces républicains espagnols qui ont libéré Paris",
+            "editeur": "Ville de Paris",
+            "url": "https://www.paris.fr/pages/la-nueve-ces-republicains-espagnols-qui-ont-libere-paris-7066",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          }
+        ]
+      },
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "recit": "Pour l'Espagne démocratique, la Nueve est devenue un symbole de la mémoire républicaine ; le gouvernement espagnol lui rend hommage à Paris pour le 80e anniversaire, en août 2024.",
+        "sources": [
+          {
+            "titre": "El Gobierno rinde homenaje a La Nueve en París",
+            "editeur": "La Moncloa (gouvernement espagnol)",
+            "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/politica-territorial-memoria-democratica/Paginas/2024/250824-gobierno-homenaje-la-nueve-paris.aspx",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-vel-dhiv-responsabilite",
+    "format": "vrai-faux-selon",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "affirmation": "La France a reconnu sa responsabilité dans la déportation des Juifs dès la Libération.",
+    "enFrance": "Pendant des décennies, la position officielle a été que « Vichy n'était pas la France » : la République, rétablie, n'avait pas à répondre des actes de « l'autorité de fait ».",
+    "verdict": "faux",
+    "explication": "Cette ligne est celle du général de Gaulle, et François Mitterrand la défend encore en 1992-1994. Le 16 juillet 1995, au mémorial de la rafle du Vélodrome d'Hiver, Jacques Chirac déclare que « la folie criminelle de l'occupant a été secondée par des Français, par l'État français » et que « la France, ce jour-là, accomplissait l'irréparable ». En 2017, Emmanuel Macron ajoute : « C'est bien la France qui organisa la rafle. »",
+    "regards": [
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le discours de 1995 marque la rupture ; une ancienne plume de Jacques Chirac, Christine Albanel, l'a qualifié d'« historique au-delà même de ce que nous pensions ».",
+        "sources": [
+          {
+            "titre": "Allocution de M. Jacques Chirac sur la responsabilité de l'État français dans la déportation des Juifs (16 juillet 1995)",
+            "editeur": "Élysée",
+            "url": "https://www.elysee.fr/jacques-chirac/1995/07/16/allocution-de-m-jacques-chirac-president-de-la-republique-sur-la-responsabilite-de-letat-francais-dans-la-deportation-des-juifs-durant-la-deuxieme-guerre-mondiale-et-sur-les-valeurs-de-liberte-de-justice-et-de-tolerance-qui-fondent-lidentite-franca",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Le discours du Vel d'Hiv : un moment fort de la présidence Chirac",
+            "editeur": "Public Sénat",
+            "url": "https://www.publicsenat.fr/article/politique/le-discours-du-vel-d-hiv-un-moment-fort-de-la-presidence-chirac-145873",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Israël",
+        "code": "IL",
+        "recit": "En Israël, le discours de 1995 est accueilli comme un tournant de la mémoire française de la Shoah, régulièrement rappelé lors des visites officielles.",
+        "sources": [
+          {
+            "titre": "Le discours du Vel d'Hiv, un moment fort de la présidence Chirac",
+            "editeur": "The Times of Israel (édition française)",
+            "url": "https://fr.timesofisrael.com/le-discours-du-vel-dhiv-un-moment-fort-de-la-presidence-chirac/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dp-guerre-de-continuation",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 3,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "consigne": "Dans quel pays appelle-t-on ainsi la guerre menée contre l'URSS de 1941 à 1944, aux côtés de l'Allemagne ?",
+    "extrait": "« Guerre de continuation »",
+    "original": "Jatkosota",
+    "choix": [
+      "Roumanie",
+      "Hongrie",
+      "Finlande",
+      "Estonie"
+    ],
+    "bonneReponse": 2,
+    "explication": "La Finlande présente ce conflit comme la suite de la « guerre d'Hiver » (1939-1940), où l'URSS l'avait attaquée et amputée de la Carélie. Le nom souligne une guerre séparée, menée pour reprendre les territoires perdus, et non une alliance formelle avec Hitler : la Finlande n'a jamais signé le pacte tripartite. Les historiens discutent depuis de la part de « cobelligérance » avec l'Allemagne, l'armée finlandaise ayant dépassé l'ancienne frontière et participé au siège de Leningrad.",
+    "regards": [
+      {
+        "pays": "Finlande",
+        "code": "FI",
+        "recit": "La thèse de la « guerre séparée » a longtemps dominé l'historiographie finlandaise, avant d'être nuancée par des travaux sur la coopération militaire avec l'Allemagne.",
+        "sources": [
+          {
+            "titre": "Mitä tiedämme Suomen ja Saksan sotilaallisista ja poliittisista suhteista toisessa maailmansodassa?",
+            "editeur": "Université de Jyväskylä (JYX)",
+            "url": "https://jyx.jyu.fi/jyx/Record/jyx_123456789_107846",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Continuation War",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Continuation_War",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-dunkerque-francais",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "question": "Sur les 338 226 soldats évacués de Dunkerque en 1940, combien n'étaient pas britanniques, en majorité des Français ?",
+    "choix": [
+      "Plus de 110 000",
+      "Environ 1 000",
+      "Aucun : seuls les Britanniques ont été évacués",
+      "La moitié exactement"
+    ],
+    "bonneReponse": 0,
+    "explication": "Selon English Heritage, l'opération Dynamo (26 mai-4 juin 1940) évacue 338 226 hommes, dont 224 320 Britanniques : plus de 110 000 évacués sont donc d'autres nationalités, surtout français. Des dizaines de milliers de soldats français, qui tenaient le périmètre de défense, sont faits prisonniers après le départ des derniers navires. Au Royaume-Uni, l'épisode est entré dans la mémoire nationale comme le « miracle de Dunkerque » ; en France, on parle plutôt de la « bataille de Dunkerque ».",
+    "ailleurs": [
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Présentée comme un « miracle » pour soutenir le moral, l'évacuation a donné l'expression « Dunkirk spirit », l'esprit de résistance face à l'adversité.",
+        "sources": [
+          {
+            "titre": "Operation Dynamo: things you need to know",
+            "editeur": "English Heritage",
+            "url": "https://www.english-heritage.org.uk/visit/places/dover-castle/history-and-stories/operation-dynamo-things-you-need-to-know/",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "La mémoire française retient surtout le sacrifice de l'arrière-garde qui a permis l'évacuation, et la capture de nombreux soldats le 4 juin.",
+        "sources": [
+          {
+            "titre": "Battle of Dunkirk",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Battle_of_Dunkirk",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-famine-bengale-1943",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "focus": [
+      "seconde-guerre-mondiale",
+      "colonialisme"
+    ],
+    "question": "Combien de personnes sont mortes lors de la famine du Bengale de 1943, en Inde britannique ?",
+    "choix": [
+      "Environ 2 à 3 millions",
+      "Environ 30 000",
+      "Environ 300 000",
+      "Aucune : la famine a été évitée"
+    ],
+    "bonneReponse": 0,
+    "explication": "La famine fait de l'ordre de 2 à 3 millions de morts selon les estimations. Ses causes sont débattues : mauvaise récolte et cyclone de 1942, perte du riz birman après l'invasion japonaise, inflation, mais aussi choix des autorités coloniales et du cabinet de guerre de Churchill (refus ou retard d'importations, priorité aux besoins militaires). Une étude de 2019 sur les données climatiques conclut que la sécheresse n'en est pas la cause principale et pointe les politiques menées.",
+    "ailleurs": [
+      {
+        "pays": "Inde",
+        "code": "IN",
+        "recit": "En Inde, la famine est souvent présentée comme un crime de la politique coloniale, et Churchill comme son principal responsable ; l'économiste Amartya Sen, qui l'a vécue enfant, en a fait l'exemple d'une famine causée par l'accès à la nourriture plus que par sa quantité.",
+        "sources": [
+          {
+            "titre": "Churchill's Bengal Famine",
+            "editeur": "Open Magazine",
+            "url": "https://openthemagazine.com/columns/churchills-bengal-famine/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Churchill's policies to blame for 1943 Bengal famine: study",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/amp/news/2019/4/1/churchills-policies-to-blame-for-1943-bengal-famine-study",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le débat reste vif : l'International Churchill Society conteste qu'il ait causé la famine, tandis que des historiens soulignent la responsabilité de son gouvernement.",
+        "sources": [
+          {
+            "titre": "Did Churchill cause the Bengal famine of 1943, as has been claimed?",
+            "editeur": "International Churchill Society",
+            "url": "https://winstonchurchill.org/churchill-central/storyelement/did-churchill-cause-the-bengal-famine-of-1943-as-has-been-claimed/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Did Churchill let them starve?",
+            "editeur": "The New York Review of Books",
+            "url": "https://www.nybooks.com/articles/2010/12/23/did-churchill-let-them-starve/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-23-aout-memoire-europeenne",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 3,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "question": "Pourquoi le Parlement européen a-t-il choisi le 23 août comme Journée européenne de commémoration des victimes des régimes totalitaires ?",
+    "choix": [
+      "C'est l'anniversaire du pacte germano-soviétique de 1939",
+      "C'est la date de la libération de Paris",
+      "C'est la date de la chute du mur de Berlin",
+      "C'est l'anniversaire de la mort de Staline"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le 23 août 1939, l'Allemagne nazie et l'URSS signent un pacte de non-agression dont un protocole secret partage l'Europe orientale. En 2009, le Parlement européen fait du 23 août la journée des victimes du stalinisme et du nazisme. Sa résolution du 19 septembre 2019 affirme que ce pacte a « ouvert la voie » à la Seconde Guerre mondiale. La Russie rejette cette lecture qui met les deux régimes sur le même plan.",
+    "ailleurs": [
+      {
+        "pays": "États baltes et Pologne",
+        "recit": "Le 23 août est commémoré comme le « jour du ruban noir » ; en 1989, la « voie balte », chaîne humaine de près de 2 millions de personnes, avait marqué le 50e anniversaire du pacte.",
+        "sources": [
+          {
+            "titre": "Europe Day of Remembrance for victims of Stalinism and Nazism",
+            "editeur": "Radio Free Europe / Radio Liberty",
+            "url": "https://www.rferl.org/a/europe-day-remembrance-victims-of-stalinism-nazism/24685533.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "recit": "Moscou juge la résolution de 2019 « révisionniste » ; Vladimir Poutine défend le pacte comme une réponse aux accords de Munich de 1938, où la France et le Royaume-Uni avaient cédé à Hitler.",
+        "sources": [
+          {
+            "titre": "European Parliament resolution of 19 September 2019 on the importance of European remembrance for the future of Europe",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/European_Parliament_resolution_of_19_September_2019_on_the_importance_of_European_remembrance_for_the_future_of_Europe",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Résolution sur l'importance de la mémoire européenne pour l'avenir de l'Europe (2019)",
+        "editeur": "Parlement européen (Observatoire législatif)",
+        "url": "https://oeil.europarl.europa.eu/oeil/fr/document-summary?id=1592277",
+        "consulte": "2026-12-27",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qcm-femmes-reconfort-accord-2015",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 3,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "question": "Qu'a prévu l'accord de décembre 2015 entre le Japon et la Corée du Sud sur les « femmes de réconfort », victimes d'esclavage sexuel de l'armée japonaise ?",
+    "choix": [
+      "Un milliard de yens versé à une fondation, la question étant déclarée réglée « définitivement et irréversiblement »",
+      "Un procès des derniers responsables encore vivants",
+      "La reconnaissance d'un génocide par le Parlement japonais",
+      "Rien : les deux pays ne se sont jamais entendus"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le Japon exprime des excuses et verse un milliard de yens à la Fondation pour la réconciliation et la guérison en 2016. Mais l'accord, négocié sans les victimes, est très contesté en Corée : le gouvernement de Moon Jae-in annonce la dissolution de la fondation en novembre 2018. Tokyo considère que l'accord reste valable et engage Séoul.",
+    "ailleurs": [
+      {
+        "pays": "Japon",
+        "code": "JP",
+        "recit": "Le ministère des Affaires étrangères rappelle que les deux gouvernements ont confirmé que la question était « réglée définitivement et irréversiblement » et que la Corée doit appliquer l'accord.",
+        "sources": [
+          {
+            "titre": "Issues regarding History",
+            "editeur": "Ministère japonais des Affaires étrangères",
+            "url": "https://www.mofa.go.jp/policy/postwar/page22e_000883.html",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          }
+        ]
+      },
+      {
+        "pays": "Corée du Sud",
+        "code": "KR",
+        "recit": "Pour les associations de victimes, l'accord manquait de reconnaissance juridique ; elles parlent d'« esclaves sexuelles de l'armée japonaise » plutôt que de « femmes de réconfort ».",
+        "sources": [
+          {
+            "titre": "Gov't dismantles 'comfort women' foundation",
+            "editeur": "The Korea Times",
+            "url": "https://www.koreatimes.co.kr/southkorea/politics/20181121/govt-dismantles-comfort-women-foundation",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "South Korea disbands 'comfort women' foundation",
+            "editeur": "UPI",
+            "url": "https://www.upi.com/Top_News/World-News/2018/11/20/South-Korea-disbands-comfort-women-foundation/2581542772145/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-weizsacker-8-mai-1985",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "question": "Quel président ouest-allemand a déclaré, le 8 mai 1985 devant le Bundestag, que le 8 mai 1945 avait été « un jour de libération » pour les Allemands aussi ?",
+    "choix": [
+      "Richard von Weizsäcker",
+      "Helmut Kohl",
+      "Willy Brandt",
+      "Konrad Adenauer"
+    ],
+    "bonneReponse": 0,
+    "explication": "Richard von Weizsäcker, président de la République fédérale, affirme que le 8 mai « nous a tous libérés du système de tyrannie national-socialiste », tout en rappelant les souffrances qui ont suivi. Le discours rompt avec la lecture de la défaite comme « effondrement » ou « catastrophe » et devient une référence de la culture mémorielle allemande. En RDA, le 8 mai était déjà célébré comme « jour de la libération », dans le cadre du récit antifasciste officiel du régime.",
+    "ailleurs": [
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "Le Bundestag a de nouveau célébré ce discours en 2025, pour ses quarante ans ; l'Agence fédérale pour l'éducation civique le présente comme un tournant.",
+        "sources": [
+          {
+            "titre": "8. Mai 1985",
+            "editeur": "Bundeszentrale für politische Bildung",
+            "url": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132022/8-mai-1985/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Gedenkstunde : Rede Weizsäcker",
+            "editeur": "Deutscher Bundestag",
+            "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw19-de-gedenkstunde-rede-weizsaecker-1062288",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-dresde-bilan-commission",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 3,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "question": "Combien de morts a fait le bombardement de Dresde de février 1945, selon la commission d'historiens réunie par la ville ?",
+    "choix": [
+      "Jusqu'à 25 000",
+      "Environ 250 000",
+      "Environ 500 000",
+      "Environ 2 500"
+    ],
+    "bonneReponse": 0,
+    "explication": "Les raids britanniques et américains des 13 au 15 février 1945 détruisent le centre de Dresde. Des chiffres de 200 000 à 500 000 morts, voire plus, ont circulé pendant des décennies : diffusés par la propagande nazie, puis repris pendant la guerre froide et par l'extrême droite. La commission d'historiens mandatée par la ville conclut en mars 2010 à « jusqu'à 25 000 » morts, en accord avec les décomptes officiels de 1945-1946.",
+    "ailleurs": [
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "La ville de Dresde a publié le rapport et ses sources pour couper court aux chiffres « spéculatifs » invoqués lors des marches d'extrême droite du 13 février.",
+        "sources": [
+          {
+            "titre": "Historical commission",
+            "editeur": "Ville de Dresde",
+            "url": "https://dresden.de/en/city/07/03/historical_commission.php",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "Bombardierung von Dresden 1945",
+            "editeur": "Deutsches Historisches Museum (LeMO)",
+            "url": "https://www.dhm.de/lemo/kapitel/zweiter-weltkrieg/kriegsverlauf/bombardierung-von-dresden-1945.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Au Royaume-Uni, Dresde est devenu le symbole des débats sur les bombardements de zone menés par le Bomber Command d'Arthur Harris.",
+        "sources": [
+          {
+            "titre": "Report: Dresden bombing deaths overestimated",
+            "editeur": "NBC News / AP",
+            "url": "https://www.nbcnews.com/id/wbna26977893",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-feb-bresil-italie",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 2,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "question": "Quel pays d'Amérique latine a envoyé un corps expéditionnaire d'environ 25 000 soldats combattre en Europe, en Italie, en 1944-1945 ?",
+    "choix": [
+      "Le Brésil",
+      "Le Mexique",
+      "L'Argentine",
+      "Cuba"
+    ],
+    "bonneReponse": 0,
+    "explication": "La Força Expedicionária Brasileira (FEB) combat en Italie aux côtés des Alliés, avec pour emblème un serpent fumant la pipe : on disait au Brésil que le pays n'entrerait en guerre « que le jour où un serpent fumerait ». Sa victoire la plus célébrée est la prise du Monte Castello, le 21 février 1945, après quatre assauts manqués. Le Mexique, lui, a envoyé un escadron aérien, l'escadron 201, aux Philippines.",
+    "ailleurs": [
+      {
+        "pays": "Brésil",
+        "code": "BR",
+        "recit": "Les « pracinhas » sont célébrés comme héros nationaux, mais l'Agence du Sénat rappelle que beaucoup de vétérans ont vécu des années d'abandon après leur retour, avant des lois de 1967 et la Constitution de 1988.",
+        "sources": [
+          {
+            "titre": "Veteranos da FEB viveram anos de abandono após vitória em Monte Castelo",
+            "editeur": "Agência Senado",
+            "url": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/veteranos-da-feb-viveram-anos-de-abandono-apos-vitoria-em-monte-castelo",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "Por quem a cobra fumou",
+            "editeur": "Revista Pesquisa FAPESP",
+            "url": "https://revistapesquisa.fapesp.br/por-quem-a-cobra-fumou/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-camps-polonais-loi",
+    "format": "vrai-faux-selon",
+    "categorie": "histoire",
+    "sousCategorie": "Guerres mondiales",
+    "difficulte": 3,
+    "focus": [
+      "seconde-guerre-mondiale"
+    ],
+    "affirmation": "En Pologne, parler de « camps de la mort polonais » est passible de prison.",
+    "enFrance": "Une loi polonaise de 2018 a été présentée en France comme punissant de prison ceux qui associent la Pologne à la Shoah.",
+    "verdict": "nuance",
+    "explication": "La loi de janvier 2018 sur l'Institut de la mémoire nationale prévoyait jusqu'à trois ans de prison pour qui attribuerait « publiquement et contre les faits » à la nation polonaise des crimes nazis. Après des protestations d'Israël, des États-Unis et d'historiens, le Parlement polonais supprime les sanctions pénales le 27 juin 2018. Il reste une voie civile, qui permet de poursuivre en justice pour atteinte à la « réputation » de la Pologne. Les camps d'extermination comme Auschwitz ou Treblinka ont été construits et dirigés par l'Allemagne nazie en Pologne occupée.",
+    "regards": [
+      {
+        "pays": "Pologne",
+        "code": "PL",
+        "recit": "Le gouvernement défendait la loi contre l'expression « camps polonais », qui ferait de la Pologne, victime de l'occupation, une coupable.",
+        "sources": [
+          {
+            "titre": "Poland amends controversial Holocaust law, nixing penalties",
+            "editeur": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/poland-amends-controversial-holocaust-law-nixing-penalties/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Israël",
+        "code": "IL",
+        "recit": "Yad Vashem a critiqué la loi puis la déclaration commune israélo-polonaise de juin 2018, y voyant un risque de minimiser la participation de Polonais à des crimes contre les Juifs.",
+        "sources": [
+          {
+            "titre": "Yad Vashem responds to the joint statement of the prime ministers of Poland and Israel (5 juillet 2018)",
+            "editeur": "Yad Vashem",
+            "url": "https://www.yadvashem.org/press-release/05-july-2018-07-34.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-declenchement-guerre-coree",
+    "format": "qui-dit-quoi",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
+    "question": "Qui a déclenché la guerre de Corée, le 25 juin 1950 ?",
+    "regards": [
+      {
+        "pays": "Corée du Nord",
+        "code": "KP",
+        "reponse": "Le Sud, à l'instigation des États-Unis",
+        "recit": "Pyongyang soutient toujours que le Sud a attaqué le premier et que l'armée populaire a riposté ; la guerre est appelée « guerre de libération de la patrie » et le 27 juillet, date de l'armistice, est fêté comme « jour de la victoire ».",
+        "sources": [
+          {
+            "titre": "Who Started the Korean War?",
+            "editeur": "History Today",
+            "url": "https://www.historytoday.com/archive/who-started-korea",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Corée du Sud",
+        "code": "KR",
+        "reponse": "Le Nord, par une invasion préparée avec Moscou",
+        "recit": "Le 25 juin est commémoré comme le jour de l'invasion nord-coréenne ; on parle couramment de la « guerre du 6.25 » (육이오 전쟁, yugio jeonjaeng).",
+        "sources": [
+          {
+            "titre": "Invasion of North Korea",
+            "editeur": "Ministère sud-coréen des Anciens combattants",
+            "url": "https://mpva.go.kr/english/contents.do?key=973",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Les archives soviétiques ouvertes dans les années 1990 montrent que Kim Il-sung a obtenu l'accord de Staline au printemps 1950, puis celui de Mao, pour une offensive générale contre le Sud, préparée avec des conseillers soviétiques. Des accrochages frontaliers avaient eu lieu des deux côtés en 1949, mais l'attaque du 25 juin est bien une offensive planifiée du Nord.",
+      "sources": [
+        {
+          "titre": "Did Stalin Lure the United States into the Korean War? New Evidence on the Origins of the Korean War",
+          "editeur": "Wilson Center (Cold War International History Project)",
+          "url": "https://www.wilsoncenter.org/publication/did-stalin-lure-the-united-states-the-korean-war-new-evidence-the-origins-the-korean-war",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Documents show Kim, Stalin, Mao plotted war",
+          "editeur": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/archive/documents-show-kim-stalin-mao-plotted-war",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dp-hongrie-1956",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
+    "consigne": "Quel régime désignait ainsi l'insurrection d'octobre 1956 à Budapest, écrasée par les chars soviétiques ?",
+    "extrait": "« Contre-révolution »",
+    "original": "ellenforradalom",
+    "choix": [
+      "La Hongrie communiste de János Kádár",
+      "La Hongrie démocratique d'aujourd'hui",
+      "L'Autriche voisine",
+      "Les États-Unis"
+    ],
+    "bonneReponse": 0,
+    "explication": "Pendant trente ans, le régime installé par Moscou parle de « contre-révolution » menée par des « réactionnaires » et des « criminels de droit commun ». En 1989, le mot « soulèvement populaire » est repris par des dirigeants réformateurs, et la République est proclamée le 23 octobre 1989. Aujourd'hui, le 23 octobre est fête nationale, celle de la « révolution et lutte pour la liberté de 1956 » (1956-os forradalom és szabadságharc).",
+    "regards": [
+      {
+        "pays": "Hongrie",
+        "code": "HU",
+        "recit": "Une loi de 1991 fait du 23 octobre une fête nationale, statut confirmé par la Loi fondamentale de 2012.",
+        "sources": [
+          {
+            "titre": "About the Memorial Day",
+            "editeur": "Gouvernement hongrois",
+            "url": "https://oktober23.kormany.hu/about-the-memorial-day",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "Az 1956-os forradalom és szabadságharc hőseire emlékezünk",
+            "editeur": "Ambassade de Hongrie à Copenhague",
+            "url": "https://koppenhaga.mfa.gov.hu/hu/articles/az-1956-os-forradalom-es-szabadsagharc-hoseire-emlekezuenk",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-prague-1968-roumanie",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
+    "question": "En août 1968, quel pays membre du pacte de Varsovie refuse de participer à l'invasion de la Tchécoslovaquie et la condamne publiquement ?",
+    "choix": [
+      "La Roumanie",
+      "La Pologne",
+      "La Hongrie",
+      "La Bulgarie"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le 21 août 1968, au lendemain de l'entrée des troupes de l'URSS, de la Pologne, de la Hongrie et de la Bulgarie, Nicolae Ceaușescu dénonce l'invasion devant une foule immense à Bucarest et la qualifie de « grande erreur ». Ce discours lui vaut un prestige durable en Occident, alors même qu'il installe une dictature de plus en plus dure. L'Albanie, déjà en rupture avec Moscou, quitte le pacte en septembre. La RDA, préparée à l'opération, n'y envoie finalement presque pas de soldats.",
+    "ailleurs": [
+      {
+        "pays": "Roumanie",
+        "code": "RO",
+        "recit": "Le discours du 21 août 1968 reste présenté comme le jour où la Roumanie « commence à compter » à l'étranger, et comme le sommet de la popularité de Ceaușescu.",
+        "sources": [
+          {
+            "titre": "21 august 1968, ziua în care România începe să conteze pe plan extern",
+            "editeur": "Adevărul",
+            "url": "https://adevarul.ro/politica/video-21-august-1968-ziua-in-care-romania-incepe-1730426.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Ceaușescu's speech of 21 August 1968",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Ceau%C8%99escu%27s_speech_of_21_August_1968",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Tchéquie",
+        "code": "CZ",
+        "recit": "Le 21 août est commémoré comme le début de l'occupation, qui dure jusqu'en 1991 et met fin au « socialisme à visage humain » du Printemps de Prague.",
+        "sources": [
+          {
+            "titre": "Ceaușescu's speech of 1968",
+            "editeur": "European Network Remembrance and Solidarity",
+            "url": "https://enrs.eu/news/ceausescu-s-speech-of-1968",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-chili-1973-etats-unis",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
+    "question": "Qu'ont reconnu les États-Unis, après déclassification, sur leur rôle au Chili avant le coup d'État du 11 septembre 1973 ?",
+    "choix": [
+      "La CIA a financé l'opposition et cherché à empêcher puis à déstabiliser le gouvernement Allende",
+      "Ils ont organisé et commandé eux-mêmes le coup d'État",
+      "Ils n'avaient aucun contact avec l'opposition chilienne",
+      "Ils avaient tenté de protéger Allende"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le rapport de la CIA au Congrès de 2000 (dit rapport Hinchey) et les archives déclassifiées montrent que Washington a tenté en 1970 d'empêcher l'investiture de Salvador Allende, puis financé partis et médias d'opposition. Richard Nixon avait demandé de « faire hurler l'économie ». La CIA affirme ne pas avoir participé directement au coup de 1973, mais reconnaît avoir connu les projets des militaires et soutenu ensuite la junte. Au Chili, le 11 septembre ouvre la dictature d'Augusto Pinochet (1973-1990).",
+    "ailleurs": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Le rapport « CIA Activities in Chile » (2000) reconnaît les opérations clandestines tout en niant une participation directe au coup.",
+        "sources": [
+          {
+            "titre": "CIA Activities in Chile (rapport au Congrès, 2000)",
+            "editeur": "Federation of American Scientists (copie du rapport)",
+            "url": "https://irp.fas.org/cia/product/chile/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Chile's Coup at 50",
+            "editeur": "National Security Archive",
+            "url": "https://nsarchive.gwu.edu/briefing-book/chile/2023-09-08/chiles-coup-50-countdown-toward-coup",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Chili",
+        "code": "CL",
+        "recit": "Pour le 50e anniversaire, en 2023, le gouvernement de Gabriel Boric demande la déclassification des derniers documents américains ; la mémoire du coup reste profondément divisée dans le pays.",
+        "sources": [
+          {
+            "titre": "Chile: The Secrets the US Government Continues to Hide",
+            "editeur": "National Security Archive",
+            "url": "https://nsarchive.gwu.edu/media/chile-secrets-us-government-continues-hide",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-indonesie-1965",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 3,
+    "focus": [
+      "guerre-froide"
+    ],
+    "question": "Après la tentative de putsch du 30 septembre 1965 en Indonésie, quel film les écoliers indonésiens ont-ils dû regarder chaque année jusqu'en 1998 ?",
+    "choix": [
+      "Un film de propagande attribuant le putsch au Parti communiste, qui passe sous silence les massacres qui ont suivi",
+      "Un documentaire sur les massacres de communistes",
+      "Un film américain sur la guerre du Vietnam",
+      "Aucun : le sujet était interdit à l'école"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le film « Pengkhianatan G30S/PKI » (La trahison du mouvement du 30 septembre/PKI, 1984) présente la version du régime de Suharto : un complot communiste. Il ne montre pas les massacres de 1965-1966, qui firent de 500 000 à un million de morts selon les estimations, communistes réels ou supposés, souvent avec l'appui de l'armée. Sa diffusion obligatoire cesse après la chute de Suharto en 1998. En janvier 2023, le président Joko Widodo dit « regretter profondément » de graves violations des droits humains, dont celles de 1965-1966.",
+    "ailleurs": [
+      {
+        "pays": "Indonésie",
+        "code": "ID",
+        "recit": "Le 1er octobre reste le « jour de la sainteté du Pancasila », qui célèbre l'échec du putsch ; le sujet des massacres demeure sensible et peu enseigné.",
+        "sources": [
+          {
+            "titre": "Indonesian president says 'strongly regrets' past rights abuses",
+            "editeur": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2023/1/11/indonesia-president-says-strongly-regrets-past-rights-abuses",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Anti-communist movie has dubious legacy among Indonesia's youth",
+            "editeur": "The Jakarta Post",
+            "url": "https://www.thejakartapost.com/life/2021/09/28/anti-communist-movie-has-dubious-legacy-among-indonesias-youth",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "Des documents diplomatiques américains déclassifiés en 2017 montrent que l'ambassade suivait de près les massacres sans s'y opposer ; Human Rights Watch demande toujours justice pour les victimes.",
+        "sources": [
+          {
+            "titre": "Indonesia's mass killings, 60 years on, still demand justice",
+            "editeur": "Human Rights Watch",
+            "url": "https://www.hrw.org/news/2025/09/30/indonesias-mass-killings-60-years-on-still-demand-justice",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-tiers-monde-sauvy",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "guerre-froide",
+      "colonialisme"
+    ],
+    "question": "L'expression « tiers-monde », forgée en 1952 pour les pays ni du bloc occidental ni du bloc soviétique, est une référence à…",
+    "choix": [
+      "Au tiers état de la Révolution française",
+      "À un tiers de la population mondiale",
+      "Au troisième continent découvert par les Européens",
+      "À la troisième Internationale communiste"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le démographe français Alfred Sauvy conclut un article de L'Observateur du 14 août 1952 par une phrase célèbre : « ce tiers monde ignoré, exploité, méprisé comme le tiers état, veut, lui aussi, être quelque chose », en écho à Sieyès. À la conférence de Bandung (1955) puis avec le mouvement des non-alignés (Belgrade, 1961), des pays d'Asie et d'Afrique, Inde, Indonésie, Égypte ou Yougoslavie, refusent de choisir un camp.",
+    "ailleurs": [
+      {
+        "pays": "Inde",
+        "code": "IN",
+        "recit": "Jawaharlal Nehru théorise le non-alignement ; l'Inde préfère parler de pays « non alignés » ou « en développement » que de « tiers-monde », terme devenu péjoratif.",
+        "sources": [
+          {
+            "titre": "Tiers-monde",
+            "editeur": "Encyclopédie Larousse",
+            "url": "https://www.larousse.fr/encyclopedie/divers/tiers-monde/97289",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "Le Collège de France rappelle que Sauvy est à l'origine de l'expression, l'une des rares créations françaises passées dans toutes les langues de la géopolitique.",
+        "sources": [
+          {
+            "titre": "Alfred Sauvy, biographie",
+            "editeur": "Collège de France",
+            "url": "https://www.college-de-france.fr/fr/chaire/alfred-sauvy-demographie-sociale-la-vie-des-populations-chaire-statutaire/biography",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-3-octobre-pas-9-novembre",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
+    "question": "Pourquoi la fête nationale allemande est-elle le 3 octobre (réunification de 1990) plutôt que le 9 novembre (chute du mur en 1989) ?",
+    "choix": [
+      "Parce que le 9 novembre est aussi la date de la nuit de Cristal, le pogrom de 1938",
+      "Parce que le mur est tombé un dimanche",
+      "Parce que la RDA avait déjà une fête le 9 novembre",
+      "Parce que le 3 octobre est la date de naissance de Bismarck"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le 9 novembre est une date chargée de l'histoire allemande : proclamation de la République en 1918, putsch de Hitler à Munich en 1923, pogrom de la nuit du 9 au 10 novembre 1938, ouverture du mur en 1989. En faire une fête aurait célébré le jour d'un des pires crimes antisémites du régime nazi. Le traité d'unification retient donc le 3 octobre, jour où la RDA adhère à la République fédérale.",
+    "ailleurs": [
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "On appelle le 9 novembre le « Schicksalstag », le jour du destin : il est commémoré, pas fêté.",
+        "sources": [
+          {
+            "titre": "Deutsche Geschichte: 9. November, Pogromnacht und Mauerfall",
+            "editeur": "deutschland.de (ministère fédéral des Affaires étrangères)",
+            "url": "https://www.deutschland.de/de/topic/politik/deutsche-geschichte-9-november-pogromnacht-und-mauerfall",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Feiern und Gedenken",
+            "editeur": "Bundeszentrale für politische Bildung",
+            "url": "https://www.bpb.de/shop/zeitschriften/apuz/210540/feiern-und-gedenken",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qdq-fin-guerre-froide",
+    "format": "qui-dit-quoi",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 3,
+    "focus": [
+      "guerre-froide"
+    ],
+    "question": "Comment raconte-t-on la fin de la guerre froide et de l'URSS ?",
+    "regards": [
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "Une victoire de l'Occident, due à la fermeté de Reagan",
+        "recit": "Le récit conservateur américain met en avant la course aux armements et la pression de Ronald Reagan (« Mr. Gorbachev, tear down this wall! », 1987) ; dans son discours sur l'état de l'Union du 28 janvier 1992, George H. W. Bush déclare que, « par la grâce de Dieu, l'Amérique a gagné la guerre froide ».",
+        "sources": [
+          {
+            "titre": "Address Before a Joint Session of the Congress on the State of the Union (28 janvier 1992)",
+            "editeur": "The American Presidency Project (UC Santa Barbara)",
+            "url": "https://www.presidency.ucsb.edu/documents/address-before-joint-session-the-congress-the-state-the-union-0",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "reponse": "La « plus grande catastrophe géopolitique du siècle »",
+        "recit": "Dans son discours annuel du 25 avril 2005, Vladimir Poutine qualifie l'effondrement de l'URSS de « plus grande catastrophe géopolitique du siècle » et de « véritable tragédie » pour les Russes restés hors des frontières.",
+        "sources": [
+          {
+            "titre": "Putin: Soviet collapse a 'genuine tragedy'",
+            "editeur": "NBC News / AP",
+            "url": "https://www.nbcnews.com/id/7632057/ns/world_news/t/putin-soviet-collapse-genuine-tragedy",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Putin calls Soviet collapse a geopolitical catastrophe",
+            "editeur": "Radio Free Europe / Radio Liberty",
+            "url": "https://rferl.org/a/1058688.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Pologne",
+        "code": "PL",
+        "reponse": "Une libération venue de l'intérieur, avec Solidarność",
+        "recit": "En Pologne, le récit insiste sur les grèves de 1980, le syndicat Solidarność, le rôle du pape Jean-Paul II et les élections semi-libres du 4 juin 1989, avant même la chute du mur ; le 4 juin est devenu la « Journée de la liberté et des droits civiques ».",
+        "sources": [
+          {
+            "titre": "29 lat temu wybory do Sejmu i Senatu zapoczątkowały upadek komunizmu w Polsce",
+            "editeur": "Dzieje.pl (Muzeum Historii Polski / PAP)",
+            "url": "https://dzieje.pl/aktualnosci/29-lat-temu-wybory-do-sejmu-i-senatu-zapoczatkowaly-upadek-komunizmu-w-polsce",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "4 czerwca Dniem Wolności i Praw Obywatelskich",
+            "editeur": "Dzieje.pl",
+            "url": "https://dzieje.pl/aktualnosci/4-czerwca-dniem-wolnosci-i-praw-obywatelskich-0",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "debattu",
+      "texte": "Les événements sont connus : réformes de Gorbatchev, révolutions de 1989 en Europe de l'Est, chute du mur, dissolution de l'URSS le 26 décembre 1991. Les historiens débattent du poids relatif de la pression américaine, de la crise économique soviétique, des choix de Gorbatchev et des mouvements populaires.",
+      "sources": [
+        {
+          "titre": "Putin: Soviet collapse a 'genuine tragedy'",
+          "editeur": "NBC News / AP",
+          "url": "https://www.nbcnews.com/id/7632057/ns/world_news/t/putin-soviet-collapse-genuine-tragedy",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dp-playa-giron",
+    "format": "devine-pays",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
+    "consigne": "Dans quel pays appelle-t-on ainsi l'échec du débarquement de la baie des Cochons, en avril 1961 ?",
+    "extrait": "« La première défaite de l'impérialisme yankee en Amérique latine »",
+    "original": "la primera derrota del imperialismo yanqui en América Latina",
+    "choix": [
+      "États-Unis",
+      "Cuba",
+      "Mexique",
+      "Nicaragua"
+    ],
+    "bonneReponse": 1,
+    "explication": "Du 17 au 19 avril 1961, environ 1 400 exilés cubains entraînés et armés par la CIA débarquent à Playa Girón ; ils sont défaits en trois jours. À Cuba, on parle de la « victoire de Playa Girón », célébrée chaque année, et la formule de Fidel Castro est restée dans les manuels. Aux États-Unis, la « Bay of Pigs invasion » est le symbole d'un fiasco du début de la présidence Kennedy.",
+    "regards": [
+      {
+        "pays": "Cuba",
+        "code": "CU",
+        "recit": "L'encyclopédie officielle EcuRed parle de « victoire de Playa Girón » et d'« invasion mercenaire ».",
+        "sources": [
+          {
+            "titre": "Invasión por Playa Girón",
+            "editeur": "EcuRed",
+            "url": "https://www.ecured.cu/Victoria_de_Playa_Gir%C3%B3n",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "titre": "Cuba : el fracaso perfecto de la invasión de Bahía de Cochinos",
+        "editeur": "El Mostrador",
+        "url": "https://www.elmostrador.cl/noticias/mundo/2011/04/16/cuba-el-fracaso-perfecto-de-la-invasion-de-bahia-de-cochinos/",
+        "consulte": "2026-12-27",
+        "verification": "extrait"
+      }
+    ]
+  },
+  {
+    "id": "qdq-cuito-cuanavale",
+    "format": "qui-dit-quoi",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 3,
+    "focus": [
+      "guerre-froide",
+      "colonialisme"
+    ],
+    "question": "Qui a gagné la bataille de Cuito Cuanavale, en Angola (1987-1988), la plus grande d'Afrique depuis la Seconde Guerre mondiale ?",
+    "regards": [
+      {
+        "pays": "Afrique du Sud",
+        "code": "ZA",
+        "reponse": "Personne : l'armée sud-africaine n'a pas été battue",
+        "recit": "De nombreux vétérans de l'armée sud-africaine (SADF) affirment ne jamais avoir été vaincus ; ils rappellent avoir perdu 79 hommes et infligé des pertes bien plus lourdes.",
+        "sources": [
+          {
+            "titre": "It's 30 years since Cuito Cuanavale: how the battle redefined southern Africa",
+            "editeur": "The Conversation",
+            "url": "https://theconversation.com/its-30-years-since-cuito-cuanavale-how-the-battle-redefined-southern-africa-78134",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          }
+        ]
+      },
+      {
+        "pays": "Cuba",
+        "code": "CU",
+        "reponse": "Cuba et l'Angola, par une victoire décisive",
+        "recit": "Cuba et le gouvernement angolais y voient une défaite décisive de l'armée de l'apartheid. Nelson Mandela, à La Havane en 1991 : « La défaite décisive de l'armée raciste à Cuito Cuanavale a été une victoire pour toute l'Afrique. »",
+        "sources": [
+          {
+            "titre": "It's 30 years since Cuito Cuanavale: how the battle redefined southern Africa",
+            "editeur": "The Conversation",
+            "url": "https://theconversation.com/its-30-years-since-cuito-cuanavale-how-the-battle-redefined-southern-africa-78134",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          },
+          {
+            "titre": "The battle over Cuito Cuanavale still rages",
+            "editeur": "Mail & Guardian",
+            "url": "https://mg.co.za/2022-02-25-the-battle-over-cuito-cuanavale-still-rages/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "debattu",
+      "texte": "Sur le terrain, la bataille s'achève plutôt sur une impasse : les forces sud-africaines et l'UNITA ne prennent pas la ville, les forces angolaises et cubaines ne poursuivent pas leur offensive. Mais elle pèse sur les accords de décembre 1988 : retrait des troupes sud-africaines et cubaines d'Angola, indépendance de la Namibie en mars 1990. La notion de « victoire » dépend de ce qu'on mesure : le champ de bataille ou ses conséquences politiques.",
+      "sources": [
+        {
+          "titre": "Contested Narratives: South African and Cuban military action in Angola (1987-1988)",
+          "editeur": "Defense Technical Information Center",
+          "url": "https://apps.dtic.mil/sti/html/tr/AD1022293/index.html",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Battle of Cuito Cuanavale 1988",
+          "editeur": "South African History Online",
+          "url": "https://sahistory.org.za/article/battle-cuito-cuanavale-1988",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        }
+      ]
+    }
+  },
+  {
+    "id": "qcm-rideau-de-fer-staline",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
+    "question": "Après le discours de Winston Churchill sur le « rideau de fer » à Fulton (5 mars 1946), à qui Staline le compare-t-il dans la Pravda ?",
+    "choix": [
+      "À Hitler",
+      "À Napoléon",
+      "À Mussolini",
+      "Au tsar Nicolas II"
+    ],
+    "bonneReponse": 0,
+    "explication": "Churchill déclare que « de Stettin dans la Baltique à Trieste dans l'Adriatique, un rideau de fer est descendu sur le continent ». Le 14 mars 1946, dans un entretien à la Pravda, Staline le qualifie de « fauteur de guerre » et le compare à Hitler, l'accusant de prôner la domination des nations anglophones comme Hitler celle de la « race » allemande. Le discours est souvent cité comme l'un des actes de naissance de la guerre froide.",
+    "ailleurs": [
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le blog historique du gouvernement britannique rappelle que le discours, prononcé par un Churchill alors chef de l'opposition, fut d'abord accueilli avec réserve, y compris aux États-Unis.",
+        "sources": [
+          {
+            "titre": "What's the context? Winston Churchill's 'Sinews of Peace' speech, Fulton, 5 March 1946",
+            "editeur": "History of Government (gov.uk)",
+            "url": "https://history.blog.gov.uk/2021/03/05/whats-the-context-winston-churchills-sinews-of-peace-speech-fulton-5-march-1946",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "URSS",
+        "code": "RU",
+        "recit": "Dans la réponse de Staline, l'URSS ne fait que se protéger après avoir été envahie à travers la Pologne et la Roumanie, et c'est Churchill qui appelle à la guerre.",
+        "sources": [
+          {
+            "titre": "Stalin on Churchill's Iron Curtain Speech",
+            "editeur": "Seventeen Moments in Soviet History (Michigan State University)",
+            "url": "https://soviethistory.msu.edu/1947/cold-war/cold-war-texts/stalin-on-churchills-iron-curtain-speech/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "J. V. Stalin, Interview to Pravda (mars 1946)",
+            "editeur": "Marxists Internet Archive",
+            "url": "https://www.marxists.org/reference/archive/stalin/works/1946/03/x01.htm",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-iran-1953-cia",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 2,
+    "focus": [
+      "guerre-froide"
+    ],
+    "question": "En 2013, qu'a reconnu la CIA dans des documents déclassifiés à propos du renversement du Premier ministre iranien Mohammad Mossadegh en 1953 ?",
+    "choix": [
+      "Avoir organisé le coup d'État, avec l'aide britannique",
+      "N'avoir joué aucun rôle",
+      "Avoir tenté de protéger Mossadegh",
+      "Avoir seulement été informée après coup"
+    ],
+    "bonneReponse": 0,
+    "explication": "Mossadegh avait nationalisé le pétrole iranien en 1951, au détriment de la compagnie britannique Anglo-Iranian (future BP). Selon les documents publiés en août 2013 par les National Security Archives, le coup a été mené « sous la direction de la CIA » dans le cadre de la politique étrangère américaine. Il rétablit le pouvoir du chah jusqu'à la révolution de 1979, et pèse depuis dans la défiance iranienne envers les États-Unis.",
+    "ailleurs": [
+      {
+        "pays": "Iran",
+        "code": "IR",
+        "recit": "Le coup est appelé « coup du 28 mordad » (date du calendrier iranien) et présenté par la République islamique comme une preuve de l'ingérence américaine.",
+        "sources": [
+          {
+            "titre": "CIA admits organising 1953 Iran coup",
+            "editeur": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2013/8/20/cia-admits-organising-1953-iran-coup",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "recit": "En 2000, la secrétaire d'État Madeleine Albright avait déjà reconnu le rôle américain ; les documents de 2013 en donnent le détail.",
+        "sources": [
+          {
+            "titre": "CIA Confirms Role in 1953 Iran Coup",
+            "editeur": "National Security Archive",
+            "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB435/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "CIA Admits It Was Behind Iran's Coup",
+            "editeur": "Foreign Policy",
+            "url": "https://foreignpolicy.com/articles/2013/08/18/cia_admits_it_was_behind_irans_coup",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Royaume-Uni",
+        "code": "GB",
+        "recit": "Le Royaume-Uni, qui avait conçu le projet avec la CIA, a cherché à empêcher la publication de documents sur son propre rôle.",
+        "sources": [
+          {
+            "titre": "UK tried to block disclosure of its role",
+            "editeur": "Dawn",
+            "url": "https://www.dawn.com/news/1037298/uk-tried-to-block-disclosure-of-its-role",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vf-finlandisation",
+    "format": "vrai-faux-selon",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 3,
+    "focus": [
+      "guerre-froide"
+    ],
+    "affirmation": "Les Finlandais revendiquent le mot « finlandisation » pour décrire leur politique pendant la guerre froide.",
+    "enFrance": "« Finlandisation » s'emploie en France pour désigner un pays qui garde son indépendance formelle mais se soumet à la volonté d'un grand voisin.",
+    "verdict": "faux",
+    "explication": "Le terme est popularisé en Allemagne de l'Ouest dans les années 1960-1970, de façon péjorative, pour critiquer l'Ostpolitik. En Finlande, la politique du président Urho Kekkonen (1956-1982) est officiellement la « ligne Paasikivi-Kekkonen », une neutralité prudente envers l'URSS. Le mot finnois « suomettuminen » existe, mais il désigne surtout, a posteriori et de façon critique, l'autocensure de la presse et de la vie politique envers Moscou. En 2022, les Finlandais ont refusé l'idée d'une « finlandisation » de l'Ukraine.",
+    "regards": [
+      {
+        "pays": "Finlande",
+        "code": "FI",
+        "recit": "Les responsables finlandais rejettent ce mot, qu'ils jugent humiliant ; la Finlande a rejoint l'OTAN en 2023.",
+        "sources": [
+          {
+            "titre": "Why Finland rejects 'Finlandisation' for Ukraine",
+            "editeur": "Kyiv Post",
+            "url": "https://www.kyivpost.com/europe/could-finlandisation-save-ukraine-from-invasion.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Finlandization",
+            "editeur": "Wikipédia (en)",
+            "url": "https://en.wikipedia.org/wiki/Finlandization",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "Le mot « Finnlandisierung » sert dans le débat ouest-allemand d'épouvantail contre un rapprochement avec l'Est.",
+        "sources": [
+          {
+            "titre": "The Good, the Bad and the Ugly: « Finlandisierung » im Kalten Krieg",
+            "editeur": "Zeithistorische Forschungen",
+            "url": "https://zeithistorische-forschungen.de/node/6086",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qcm-afghanistan-1989-condamnation",
+    "format": "qcm",
+    "categorie": "histoire",
+    "sousCategorie": "XXe et XXIe siècles",
+    "difficulte": 3,
+    "focus": [
+      "guerre-froide"
+    ],
+    "question": "En décembre 1989, comment le Congrès des députés du peuple de l'URSS juge-t-il l'intervention soviétique en Afghanistan (1979-1989) ?",
+    "choix": [
+      "Il la condamne, moralement et politiquement",
+      "Il la célèbre comme une victoire",
+      "Il refuse d'en débattre",
+      "Il décide d'envoyer de nouvelles troupes"
+    ],
+    "bonneReponse": 0,
+    "explication": "L'intervention de décembre 1979, présentée comme l'envoi d'un « contingent limité » répondant à l'appel d'un gouvernement ami, coûte la vie à environ 15 000 soldats soviétiques et à des centaines de milliers d'Afghans. Gorbatchev la qualifie de « plaie saignante » et le retrait s'achève le 15 février 1989. En décembre 1989, le Congrès condamne la décision, prise par un cercle restreint de dirigeants. En 2019, des députés russes ont tenté de faire annuler cette condamnation.",
+    "ailleurs": [
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "recit": "Trente ans après le retrait, le récit officiel russe tend à réhabiliter la guerre comme un « devoir international » accompli.",
+        "sources": [
+          {
+            "titre": "30 years later, Russia aims to rewrite the Soviet war in Afghanistan",
+            "editeur": "Radio Free Europe / Radio Liberty",
+            "url": "https://www.rferl.org/a/years-later-russia-aims-to-rewrite-the-soviet-war-in-afghanistan/29773471.html",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Afghanistan",
+        "code": "AF",
+        "recit": "Le 15 février, jour du retrait soviétique, est fêté en Afghanistan comme jour de la libération.",
+        "sources": [
+          {
+            "titre": "Russia seeks to vindicate Afghan war, 30 years after pullout",
+            "editeur": "The News International / AFP",
+            "url": "https://www.thenews.com.pk/latest/431167-russia-seeks-to-vindicate-afghan-war-30-years-after-pullout",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
   }
 ]

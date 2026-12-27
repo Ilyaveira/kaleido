@@ -228,3 +228,11 @@ button { font: inherit; }
 .titre-entree { display: flex; flex-direction: column; gap: 2px; }
 .titre-entree small { color: var(--doux); font-size: .78rem; }
 .fiche { display: flex; flex-direction: column; gap: 12px; padding: 0 14px 14px; }
+
+/* Rosace */
+.rosace-toile { width: 100%; aspect-ratio: 1; display: block; border-radius: var(--rayon); background: #0b0a10; cursor: pointer; touch-action: manipulation; }
+.rosace .aide { text-align: left; }
+.rosace-detail { display: flex; flex-direction: column; gap: 8px; }
+.rosace-detail:empty { display: none; }
+.rosace-meta { font-size: .8rem; color: var(--doux); }
+.rosace-titre { font-weight: 600; }

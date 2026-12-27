@@ -33,6 +33,8 @@ interface QuestionBase {
   categorie: string;
   sousCategorie: string;
   difficulte: 1 | 2 | 3;
+  /** Focus transversaux (data/taxonomie.json, clé focus) : une question peut en avoir plusieurs. */
+  focus?: string[];
   /** Pour en savoir plus (sources générales, en plus de celles des regards). */
   sources?: Source[];
 }
@@ -94,6 +96,12 @@ export interface QuestionQuiDitQuoi extends QuestionBase {
 }
 
 export type Question = QuestionQcm | QuestionVraiFaux | QuestionDevinePays | QuestionQuiDitQuoi;
+
+export interface Focus {
+  id: string;
+  emoji: string;
+  nom: string;
+}
 
 export interface Categorie {
   id: string;

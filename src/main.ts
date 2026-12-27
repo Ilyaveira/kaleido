@@ -1,7 +1,8 @@
 import "./style.css";
-import { categorieParId, categories, LIBELLES_FORMAT, questions } from "./data";
+import { categorieParId, categories, focus, LIBELLES_FORMAT, questions } from "./data";
 import { drapeau, h } from "./dom";
 import { bilan, enregistrer, journal, suivi, toutEffacer } from "./memoire";
+import { rosace } from "./rosace";
 import { melanger, tirer } from "./tirage";
 import type {
   Format,
@@ -20,6 +21,8 @@ const app = document.querySelector<HTMLDivElement>("#app")!;
 const filtres = {
   formats: new Set<Format>(Object.keys(LIBELLES_FORMAT) as Format[]),
   categories: new Set<string>(categories.map((c) => c.id)),
+  /** Focus choisis ; vide = pas de restriction. */
+  focus: new Set<string>(),
 };
 
 /** Une session de jeu sans longueur fixe : on s'arrête quand on veut. */
@@ -40,7 +43,12 @@ const garder = <T,>(n: T | null | false | undefined): n is T => n !== null && n 
 // ───────────────────────── Accueil ─────────────────────────
 
 function poolFiltre(): Question[] {
-  return questions.filter((q) => filtres.formats.has(q.format) && filtres.categories.has(q.categorie));
+  return questions.filter(
+    (q) =>
+      filtres.formats.has(q.format) &&
+      filtres.categories.has(q.categorie) &&
+      (filtres.focus.size === 0 || (q.focus ?? []).some((f) => filtres.focus.has(f))),
+  );
 }
 
 function aRevoir(): Question[] {
@@ -59,6 +67,13 @@ function basculer<T>(ens: Set<T>, val: T): void {
   if (ens.has(val)) {
     if (ens.size > 1) ens.delete(val);
   } else ens.add(val);
+  vueAccueil();
+}
+
+/** Les focus se cumulent et peuvent tous être retirés (contrairement aux formats et thèmes). */
+function basculerFocus(id: string): void {
+  if (filtres.focus.has(id)) filtres.focus.delete(id);
+  else filtres.focus.add(id);
   vueAccueil();
 }
 
@@ -81,6 +96,7 @@ function vueAccueil(): void {
       h("div", {}, h("strong", {}, String(b.vues)), h("span", {}, "déjà vues")),
       h("div", {}, h("strong", {}, b.vues ? `${Math.round((100 * b.justes) / b.vues)} %` : "–"), h("span", {}, "réussite")),
     ),
+    rosace(intitule, rejouerUne),
     h(
       "section",
       { class: "carte" },
@@ -101,6 +117,16 @@ function vueAccueil(): void {
           return puce(`${c.emoji} ${c.nom} · ${n}`, filtres.categories.has(c.id), () => basculer(filtres.categories, c.id), n === 0);
         }),
       ),
+      h("h2", {}, "Focus"),
+      h(
+        "div",
+        { class: "puces" },
+        focus.map((f) => {
+          const n = questions.filter((q) => q.focus?.includes(f.id)).length;
+          return puce(`${f.emoji} ${f.nom} · ${n}`, filtres.focus.has(f.id), () => basculerFocus(f.id), n === 0);
+        }),
+      ),
+      h("p", { class: "aide" }, filtres.focus.size ? "Seules les questions des focus choisis seront tirées." : "Aucun focus choisi : toutes les questions des thèmes cochés."),
     ),
     h(
       "div",

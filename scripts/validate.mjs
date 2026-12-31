@@ -91,6 +91,11 @@ for (const fichier of readdirSync(dossier).filter((f) => f.endsWith(".json")).so
     else if (!cat.sousCategories.includes(q.sousCategorie))
       erreurs.push(`${ou} : sous-catégorie « ${q.sousCategorie} » absente de ${cat.nom}`);
     if (![1, 2, 3].includes(q.difficulte)) erreurs.push(`${ou} : difficulte 1, 2 ou 3 attendue`);
+    if (q.focus !== undefined) {
+      const connus = (taxonomie.focus ?? []).map((f) => f.id);
+      if (!Array.isArray(q.focus) || q.focus.length === 0) erreurs.push(`${ou} : focus doit être une liste non vide`);
+      else for (const f of q.focus) if (!connus.includes(f)) erreurs.push(`${ou} : focus inconnu (${f})`);
+    }
     if (q.sources !== undefined) verifierSources(q.sources, `${ou} (sources générales)`);
 
     switch (q.format) {

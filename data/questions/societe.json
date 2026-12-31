@@ -2130,5 +2130,112 @@
         ]
       }
     ]
+  },
+  {
+    "id": "qdq-12-octobre-nom",
+    "format": "qui-dit-quoi",
+    "categorie": "societe",
+    "sousCategorie": "Fêtes, traditions et religions",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
+    "question": "Comment s'appelle officiellement le jour férié du 12 octobre, anniversaire de l'arrivée de Christophe Colomb aux Amériques en 1492 ?",
+    "regards": [
+      {
+        "pays": "Espagne",
+        "code": "ES",
+        "reponse": "Fête nationale de l'Espagne",
+        "recit": "La loi 18/1987 fait du 12 octobre la Fiesta Nacional de España, symbole de la projection de l'Espagne dans la communauté hispanique ; on parle aussi de « Día de la Hispanidad ».",
+        "sources": [
+          {
+            "titre": "Ley 18/1987, de 7 de octubre, que establece el día de la Fiesta Nacional de España en el 12 de octubre",
+            "editeur": "Boletín Oficial del Estado",
+            "url": "https://boe.es/buscar/pdf/1987/BOE-A-1987-22831-consolidado.pdf",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Venezuela",
+        "code": "VE",
+        "reponse": "Jour de la résistance indigène",
+        "recit": "Le décret n° 2.028 du 10 octobre 2002, signé par Hugo Chávez, remplace le « Día de la Raza », fête nationale depuis 1921, par le « Día de la Resistencia Indígena ».",
+        "sources": [
+          {
+            "titre": "Decreto N° 2.028 (Gaceta Oficial n° 5.605 Extraordinario)",
+            "editeur": "Justia Venezuela",
+            "url": "https://venezuela.justia.com/federales/decretos/decreto-n-2-028/gdoc",
+            "consulte": "2026-12-27",
+            "verification": "page"
+          }
+        ]
+      },
+      {
+        "pays": "Argentine",
+        "code": "AR",
+        "reponse": "Jour du respect de la diversité culturelle",
+        "recit": "Le décret 1584/2010 renomme le « Día de la Raza » en « Día del Respeto a la Diversidad Cultural », pour promouvoir la réflexion historique et le dialogue interculturel.",
+        "sources": [
+          {
+            "titre": "Decreto N° 1584/2010",
+            "editeur": "Ministère public de Mendoza (texte du décret)",
+            "url": "https://dav.jusmendoza.gob.ar/moodle/pluginfile.php/1878/mod_page/content/72/Decreto%20N%C2%BA%201584-2010.%20Decreto%20de%20necesidad.pdf",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "12 de octubre: Día del Respeto a la Diversidad Cultural",
+            "editeur": "Gouvernement argentin",
+            "url": "https://www.argentina.gob.ar/node/281846",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "Columbus Day, et Indigenous Peoples' Day par proclamation",
+        "recit": "Le deuxième lundi d'octobre reste le Columbus Day fédéral ; en 2021, Joe Biden est le premier président à proclamer aussi un « Indigenous Peoples' Day » le même jour.",
+        "sources": [
+          {
+            "titre": "A Proclamation on Indigenous Peoples' Day, 2021",
+            "editeur": "Maison-Blanche (archives)",
+            "url": "https://bidenwhitehouse.archives.gov/briefing-room/presidential-actions/2021/10/08/a-proclamation-indigenous-peoples-day-2021",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Biden is first president to mark Indigenous Peoples' Day",
+            "editeur": "PBS NewsHour / AP",
+            "url": "https://www.pbs.org/newshour/politics/biden-is-first-president-to-mark-indigenous-peoples-day",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "etabli",
+      "texte": "Ces noms sont fixés par des textes officiels vérifiables. Ils ne portent pas sur un fait discuté, mais sur la manière de nommer la même date : rencontre, conquête ou résistance.",
+      "sources": [
+        {
+          "titre": "Ley 18/1987",
+          "editeur": "Boletín Oficial del Estado",
+          "url": "https://boe.es/buscar/pdf/1987/BOE-A-1987-22831-consolidado.pdf",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        },
+        {
+          "titre": "Decreto N° 2.028",
+          "editeur": "Justia Venezuela",
+          "url": "https://venezuela.justia.com/federales/decretos/decreto-n-2-028/gdoc",
+          "consulte": "2026-12-27",
+          "verification": "page"
+        }
+      ]
+    }
   }
 ]

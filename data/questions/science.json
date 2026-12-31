@@ -2127,5 +2127,68 @@
         }
       ]
     }
+  },
+  {
+    "id": "qdq-course-espace-gagnant",
+    "format": "qui-dit-quoi",
+    "categorie": "science",
+    "sousCategorie": "Astronomie",
+    "difficulte": 1,
+    "focus": [
+      "guerre-froide"
+    ],
+    "question": "Qui a gagné la course à l'espace ?",
+    "regards": [
+      {
+        "pays": "Russie",
+        "code": "RU",
+        "reponse": "L'URSS, première partout jusqu'en 1965",
+        "recit": "Le récit soviétique puis russe met en avant une série de premières : Spoutnik (4 octobre 1957), le premier être vivant en orbite (Laïka, 1957), le premier homme (Gagarine, 12 avril 1961), la première femme (Terechkova, 1963), la première sortie dans l'espace (Leonov, 1965). Le 12 avril est la Journée de la cosmonautique.",
+        "sources": [
+          {
+            "titre": "Space race timeline",
+            "editeur": "Royal Museums Greenwich",
+            "url": "https://www.rmg.co.uk/stories/topics/space-race-timeline",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "États-Unis",
+        "code": "US",
+        "reponse": "Les États-Unis, premiers sur la Lune",
+        "recit": "Le récit américain fait de l'alunissage d'Apollo 11, le 20 juillet 1969, l'objectif fixé par Kennedy en 1961 et la ligne d'arrivée de la course ; l'URSS n'a jamais envoyé d'homme sur la Lune.",
+        "sources": [
+          {
+            "titre": "What exactly was the Space Race? Why did we care so much?",
+            "editeur": "Smithsonian National Air and Space Museum",
+            "url": "https://www.airandspace.si.edu/explore/stories/space-race",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ],
+    "preuves": {
+      "statut": "definition",
+      "texte": "Les dates ne sont pas contestées. La réponse dépend de la ligne d'arrivée choisie : les premières orbitales, presque toutes soviétiques, ou l'arrivée humaine sur la Lune, américaine.",
+      "sources": [
+        {
+          "titre": "Space race timeline",
+          "editeur": "Royal Museums Greenwich",
+          "url": "https://www.rmg.co.uk/stories/topics/space-race-timeline",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        },
+        {
+          "titre": "What was the space race?",
+          "editeur": "Space.com",
+          "url": "https://www.space.com/space-race",
+          "consulte": "2026-12-27",
+          "verification": "extrait"
+        }
+      ]
+    }
   }
 ]

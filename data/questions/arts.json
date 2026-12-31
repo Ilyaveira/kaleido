@@ -1230,5 +1230,89 @@
         "verification": "extrait"
       }
     ]
+  },
+  {
+    "id": "qcm-restitution-tresors-abomey",
+    "format": "qcm",
+    "categorie": "arts",
+    "sousCategorie": "Peinture, sculpture et architecture",
+    "difficulte": 2,
+    "focus": [
+      "colonialisme"
+    ],
+    "question": "En novembre 2021, combien d'œuvres des trésors royaux d'Abomey la France a-t-elle restituées au Bénin, après une loi votée spécialement ?",
+    "choix": [
+      "26",
+      "1",
+      "300",
+      "Aucune : la loi française l'interdit"
+    ],
+    "bonneReponse": 0,
+    "explication": "Les collections publiques françaises sont « inaliénables » : il a fallu la loi du 24 décembre 2020 pour sortir du domaine public 26 œuvres pillées par les troupes du général Dodds lors de la prise d'Abomey en 1892, dont les statues royales et le trône du roi Béhanzin, conservées au musée du quai Branly. Elles sont arrivées au Bénin le 10 novembre 2021. Le Bénin en réclame d'autres, comme la statue du dieu Gou.",
+    "ailleurs": [
+      {
+        "pays": "Bénin",
+        "code": "BJ",
+        "recit": "Le retour est accueilli par une cérémonie nationale et une exposition au palais de la Marina à Cotonou ; le gouvernement béninois y voit le début, pas la fin, des restitutions.",
+        "sources": [
+          {
+            "titre": "Effervescence au Bénin pour le retour des 26 œuvres restituées par la France",
+            "editeur": "Euronews",
+            "url": "https://fr.euronews.com/2021/11/11/effervescence-au-benin-pour-le-retour-des-26-uvres-restituees-par-la-france",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Restitution des trésors royaux",
+            "editeur": "Gouvernement du Bénin",
+            "url": "https://www.gouv.bj/article/1546/",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "France",
+        "code": "FR",
+        "recit": "La présidence parle d'un « moment historique » ; la restitution suit le discours de Ouagadougou de 2017 et le rapport Sarr-Savoy de 2018, mais chaque retour exige encore une loi particulière.",
+        "sources": [
+          {
+            "titre": "Les 26 œuvres des trésors royaux d'Abomey sont revenues au Bénin",
+            "editeur": "Élysée",
+            "url": "https://www.elysee.fr/emmanuel-macron/2021/11/14/les-26-oeuvres-des-tresors-royaux-dabomey-sont-revenues-au-benin",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "Restitution of 26 works to the Republic of Benin",
+            "editeur": "Musée du quai Branly",
+            "url": "https://quaibranly.fr/en/collections/living-collections/news/restitution-of-26-works-to-the-republic-of-benin",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      },
+      {
+        "pays": "Allemagne",
+        "code": "DE",
+        "recit": "Par une déclaration commune du 1er juillet 2022, l'Allemagne s'engage à transférer au Nigeria la propriété de quelque 1 100 « bronzes du Bénin » conservés dans ses musées, pillés en 1897 par les Britanniques dans l'ancien royaume du Bénin (sud du Nigeria actuel).",
+        "sources": [
+          {
+            "titre": "Joint Declaration on the Return of Benin Bronzes (1er juillet 2022)",
+            "editeur": "Déléguée du gouvernement fédéral allemand à la Culture",
+            "url": "https://kulturstaatsministerin.de/fileadmin/user_upload/Downloads/Aufarbeiten/2022-07-01-Joint-Declaration-Benin-Bronzes.pdf",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          },
+          {
+            "titre": "The Benin Bronzes are returning home: Germany and Nigeria sign historic restitution agreement",
+            "editeur": "The Art Newspaper",
+            "url": "https://www.theartnewspaper.com/2022/07/04/the-benin-bronzes-are-returning-home-germany-and-nigeria-sign-historic-restitution-agreement",
+            "consulte": "2026-12-27",
+            "verification": "extrait"
+          }
+        ]
+      }
+    ]
   }
 ]

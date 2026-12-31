@@ -8,5 +8,10 @@
     { "id": "gastronomie", "emoji": "🍽️", "nom": "Gastronomie", "sousCategories": ["Cuisine française", "Cuisines du monde", "Fromages et produits laitiers", "Viandes, charcuterie et poissons", "Fruits et légumes", "Pâtisserie et sucreries", "Vins et boissons", "Épices et condiments"] },
     { "id": "science", "emoji": "🧪", "nom": "Science / Technologie", "sousCategories": ["Corps humain et santé", "Animaux", "Plantes et nature", "Astronomie", "Physique et chimie", "Mathématiques", "Informatique", "Inventions et scientifiques", "Terre et climat"] },
     { "id": "societe", "emoji": "🎲", "nom": "Sociales et divers", "sousCategories": ["Langue française", "Prénoms", "Métiers", "Mode et luxe", "Vie quotidienne", "Fêtes, traditions et religions", "Transports", "Symboles et codes"] }
+  ],
+  "focus": [
+    { "id": "colonialisme", "emoji": "🧭", "nom": "Colonisation et décolonisation" },
+    { "id": "seconde-guerre-mondiale", "emoji": "🕯️", "nom": "Seconde Guerre mondiale" },
+    { "id": "guerre-froide", "emoji": "🧱", "nom": "Guerre froide" }
   ]
 }
